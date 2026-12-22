@@ -175,3 +175,12 @@ This is why an atom at $(0, 0, 0)$ already accounts for all eight corners $(0,0,
   - Distorted oxides (`t-ZrO2`, `Pbcn TiO2`, `C2/m TiO2`, `I4/m TiO2`) show why continuous **Hoppe ECoN** and `EconNN` complement a strict $+10\%$ first-shell cutoff.
   - Three metallic/intermetallic entries (`Al`, `MgAl3`, `Mg3Al`) carry negative upstream DFT `shear_modulus_vrh_gpa` values; AlloyScope preserves raw records transparently while guarding Pugh's ratio ($K/G$) to require $K, G > 0$.
 - See `docs/architecture_and_scientific_audit.md` for full architecture, unit definitions, and audit results.
+
+
+---
+
+## 8. Phase 7: Materials Informatics & Machine Learning Concepts
+- **Compositional + Structural Featurization:** Composition-weighted elemental properties (Pauling electronegativity mean/std, atomic number, atomic radius, periodic row/group, metal fraction) complement Phase 3 crystal geometry ($d_{\text{NN}}$, CN, ECoN, atomic number density, space group, crystal system).
+- **Preventing Target Leakage:** Never include sibling DFT outputs in inputs (for example, do not feed `shear_modulus` to predict `bulk_modulus`, `energy_above_hull` to predict `formation_energy`, or `is_metal` to predict `band_gap`).
+- **DFT Elastic-Tensor Singularities:** Real high-throughput DFT databases occasionally produce diverged elastic tensor fits (e.g., $|K| > 10^6\text{ GPa}$ or $K \le 0$). Guarding physical bounds (`0 < K, G <= 600 GPa`) prevents single outliers from corrupting regression metrics and plots.
+- **Permutation Importance on Holdout Data:** Measures actual predictive importance by shuffling one feature column at a time on unseen test materials and measuring the drop in $R^2$.

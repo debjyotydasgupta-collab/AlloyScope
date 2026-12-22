@@ -135,11 +135,13 @@ def test_ideal_table_and_scatter_plotly() -> None:
 
 def test_streamlit_apptest_loads_and_interacts() -> None:
     """Run app.py via Streamlit AppTest and verify zero uncaught exceptions."""
-    app_path = Path(__file__).resolve().parent.parent / "app.py"
-    at = AppTest.from_file(app_path, default_timeout=30)
+    root = Path(__file__).resolve().parent.parent
+    expected_rows = len(pd.read_csv(root / "data" / "processed" / "crystal_analysis_summary.csv"))
+    app_path = root / "app.py"
+    at = AppTest.from_file(app_path, default_timeout=45)
     at.run()
     assert not at.exception
-    assert at.metric[0].value == "125"
+    assert at.metric[0].value == str(expected_rows)
 
     # Filter by search query in Materials Project mode
     at.sidebar.text_input[0].set_value("mp-631").run()

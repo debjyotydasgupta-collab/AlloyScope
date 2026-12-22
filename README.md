@@ -109,10 +109,14 @@ Over its full development lifecycle, AlloyScope will provide:
   .\.venv\Scripts\python.exe -m src.visualization --generate-all --material-id mp-631
   ```
 
-### Phase 5 — Interactive Streamlit Dashboard
-- **Launch the AlloyScope web application:**
+### Phase 5 & 7 — Interactive Streamlit Dashboard & ML Benchmarks
+- **Launch the AlloyScope web application (5 interactive tabs including ML Property Predictor):**
   ```powershell
   .\.venv\Scripts\python.exe -m streamlit run app.py
+  ```
+- **Run the Phase 7 ML benchmark across all 4 models and 3 targets (`data/processed/ml_benchmark_metrics.csv`):**
+  ```powershell
+  .\.venv\Scripts\python.exe -m src.ml_models
   ```
 
 ### Validation & Notebooks
@@ -126,6 +130,7 @@ Over its full development lifecycle, AlloyScope will provide:
   .\.venv\Scripts\python.exe -m jupyter notebook notebooks\02_materials_data_acquisition.ipynb
   .\.venv\Scripts\python.exe -m jupyter notebook notebooks\03_crystal_structure_analysis.ipynb
   .\.venv\Scripts\python.exe -m jupyter notebook notebooks\04_visualisation_and_property_analysis.ipynb
+  .\.venv\Scripts\python.exe -m jupyter notebook notebooks\05_ml_property_prediction.ipynb
   ```
 
 ---
@@ -134,40 +139,43 @@ Over its full development lifecycle, AlloyScope will provide:
 
 ```text
 AlloyScope/
-├── app.py                          # Interactive Streamlit dashboard (Phase 5)
+├── app.py                          # Interactive 5-tab Streamlit dashboard
 ├── data/
 │   ├── raw/                        # Raw API payloads & cache JSON (Phase 2)
-│   ├── processed/                  # Cleaned CSVs & structural analysis table
+│   ├── processed/                  # Cleaned CSVs, analysis & ML metrics
 │   └── structures/                 # Exported CIF & JSON structures (Phase 2)
 ├── notebooks/
 │   ├── 01_crystallography_basics.ipynb
 │   ├── 02_materials_data_acquisition.ipynb
 │   ├── 03_crystal_structure_analysis.ipynb
-│   └── 04_visualisation_and_property_analysis.ipynb
+│   ├── 04_visualisation_and_property_analysis.ipynb
+│   └── 05_ml_property_prediction.ipynb
 ├── src/
 │   ├── __init__.py
 │   ├── config.py                   # Project paths & MP_API_KEY loader
 │   ├── crystal_basics.py           # Idealised SC/BCC/FCC models & coordinate math
-│   ├── mp_client.py                # Rate-limit-aware MPRester client & presets
+│   ├── mp_client.py                # Rate-limit-aware MPRester client & 7 presets
 │   ├── data_acquisition.py         # Raw/CIF/JSON persistence & DataFrame cleaning
 │   ├── crystal_analysis.py         # Symmetry, PBC distance matrix, CN, ECoN & APF
 │   ├── property_analysis.py        # Correlations, Pugh ratios, comparisons & exports
 │   ├── visualization.py            # Matplotlib figures & interactive 3D Plotly crystals
-│   └── dashboard_helpers.py        # Filtering, neighbour cutoff & download helpers
+│   ├── dashboard_helpers.py        # Filtering, neighbour cutoff, ML plots & exports
+│   └── ml_models.py                # Compositional/structural ML pipelines (Phase 7)
 ├── tests/
 │   ├── test_crystal_basics.py      # Phase 1 crystallography tests
 │   ├── test_data_acquisition.py    # Phase 2 mocked API & cleaning tests
 │   ├── test_crystal_analysis.py    # Phase 3 symmetry, MIC, CN & APF tests
 │   ├── test_visualisation_and_properties.py  # Phase 4 visuals & export tests
 │   ├── test_streamlit_app.py       # Phase 5 helper & Streamlit AppTest suite
-│   └── test_end_to_end.py          # Phase 6 full pipeline & consistency tests
+│   ├── test_end_to_end.py          # Phase 6 full pipeline & consistency tests
+│   └── test_ml_models.py           # Phase 7 ML featurization & CV tests
 ├── outputs/
 │   ├── figures/                    # Exported Matplotlib PNGs & 3D Plotly HTMLs
 │   └── tables/                     # Exported summary & comparison CSVs
 ├── docs/
-│   ├── architecture_and_scientific_audit.md  # Units, architecture & Phase 6 audit
+│   ├── architecture_and_scientific_audit.md  # Units, architecture & audit
 │   ├── learning_notes.md           # Scientific & Python reference notes
-│   └── project_roadmap.md          # Six-phase project plan
+│   └── project_roadmap.md          # Seven-phase project plan
 ├── .env.example                    # Template for MP_API_KEY (never commit .env)
 ├── .gitignore
 ├── requirements.txt                # Tested pinned package versions
@@ -181,8 +189,8 @@ AlloyScope/
 **Phase 1 — Environment Setup and Crystallography Fundamentals (Completed)**
 - Isolated `.venv`, offline configuration (`src/config.py`), reusable SC/BCC/FCC crystallography module (`src/crystal_basics.py`), interactive notebook `01_crystallography_basics.ipynb`, and `pytest` checks.
 
-**Phase 2 — Materials Data Acquisition (Completed & Verified Live)**
-- Rate-limit-aware, cache-backed `MPRester` wrapper (`src/mp_client.py`) and cleaning/export pipeline (`src/data_acquisition.py`) with 125 unique Materials Project structures retrieved across pure metals, binary/ternary alloys, intermetallics, carbides, and oxides.
+**Phase 2 — Materials Data Acquisition (Completed & Expanded to 488 Materials)**
+- Rate-limit-aware, cache-backed `MPRester` wrapper (`src/mp_client.py`) and cleaning/export pipeline (`src/data_acquisition.py`) with 488 unique Materials Project structures retrieved across pure metals, binary/ternary alloys, intermetallics, carbides, nitrides, and oxides.
 
 **Phase 3 — Computational Crystal Structure Analysis (Completed)**
 - Symmetry and Bravais lattice inspection (`SpacegroupAnalyzer`), explicit NumPy Minimum Image Convention (MIC) periodic distance matrix verified against `pymatgen`, radial coordination shells, Hoppe ECoN, hard-sphere APF for elemental crystals, batch analysis (`data/processed/crystal_analysis_summary.csv`), notebook `03_crystal_structure_analysis.ipynb`, and `tests/test_crystal_analysis.py`.
@@ -191,10 +199,13 @@ AlloyScope/
 - Structure–property correlations, Pugh ductility ratios ($K/G$), multi-material comparisons, and CSV/CIF exports (`src/property_analysis.py`), plus publication-quality Matplotlib plots and interactive 3D Plotly crystal visualisations (`src/visualization.py`), notebook `04_visualisation_and_property_analysis.ipynb`, and `tests/test_visualisation_and_properties.py`.
 
 **Phase 5 — Streamlit Application Development (Completed)**
-- Interactive web dashboard (`app.py` + `src/dashboard_helpers.py`) uniting crystal-system/category filtering, 3D Plotly unit-cell & supercell rendering, periodic nearest-neighbour cutoff inspection, structure–property scatter analysis, side-by-side material comparisons, and one-click CSV/CIF exports, verified with `tests/test_streamlit_app.py`.
+- Interactive 5-tab web dashboard (`app.py` + `src/dashboard_helpers.py`) uniting crystal-system/category filtering, 3D Plotly unit-cell & supercell rendering, periodic nearest-neighbour cutoff inspection, structure–property scatter analysis, side-by-side material comparisons, ML property prediction, and one-click CSV/CIF exports, verified with `tests/test_streamlit_app.py`.
 
 **Phase 6 — Validation and Documentation (Completed)**
-- End-to-end integration and real-dataset scientific consistency tests (`tests/test_end_to_end.py`), quantitative audit of units, distorted oxide polyhedra, and negative DFT shear-modulus edge cases ([docs/architecture_and_scientific_audit.md](docs/architecture_and_scientific_audit.md)), and complete user/developer documentation.
+- End-to-end integration and real-dataset scientific consistency tests (`tests/test_end_to_end.py`), quantitative audit of units, distorted oxide polyhedra, and singular DFT elastic moduli ([docs/architecture_and_scientific_audit.md](docs/architecture_and_scientific_audit.md)), and complete user/developer documentation.
+
+**Phase 7 — Expanded Dataset & Machine Learning Suite (Completed)**
+- Expanded curated dataset to 488 materials (7 categories) and implemented leakage-free `scikit-learn` pipelines (`src/ml_models.py`) combining compositional + crystallographic descriptors to predict Bulk Modulus ($K_{\text{VRH}}$), Formation Energy ($\Delta E_f$), and DFT Band Gap ($E_g$), integrated into Tab 5 of `app.py`, notebook `05_ml_property_prediction.ipynb`, and `tests/test_ml_models.py`.
 
 ---
 
@@ -207,3 +218,4 @@ See [docs/project_roadmap.md](docs/project_roadmap.md) for full phase milestones
 - **Phase 4:** Scientific Visualisation and Property Analysis *(Completed)*
 - **Phase 5:** Streamlit Application Development *(Completed)*
 - **Phase 6:** Validation and Documentation *(Completed)*
+- **Phase 7:** Expanded Dataset & Machine Learning Property Suite *(Completed)*

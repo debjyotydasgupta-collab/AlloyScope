@@ -257,3 +257,110 @@ def compute_pair_correlation_stats(
     pearson_r = float(pair[x_col].corr(pair[y_col], method="pearson"))
     spearman_rho = float(pair[x_col].corr(pair[y_col], method="spearman"))
     return n, pearson_r, spearman_rho
+
+
+def build_ml_parity_plotly(
+    predictions_df: pd.DataFrame,
+    target_label: str,
+    model_name: str,
+    holdout_r2: float,
+    holdout_mae: float,
+) -> go.Figure:
+    """Create an interactive Predicted vs. DFT parity plot for train & test splits."""
+    fig = go.Figure()
+    if predictions_df.empty:
+        return fig
+
+    min_val = float(min(predictions_df["actual"].min(), predictions_df["predicted"].min()))
+    max_val = float(max(predictions_df["actual"].max(), predictions_df["predicted"].max()))
+    pad = 0.05 * (max_val - min_val if max_val > min_val else 1.0)
+
+    fig.add_trace(
+        go.Scatter(
+            x=[min_val - pad, max_val + pad],
+            y=[min_val - pad, max_val + pad],
+            mode="lines",
+            name="Ideal Parity (y = x)",
+            line=dict(color="#334155", dash="dash", width=1.8),
+            hoverinfo="skip",
+        )
+    )
+
+    split_styles = {
+        "Train": dict(color="#64748b", symbol="circle", size=7, opacity=0.45),
+        "Test (Holdout)": dict(color="#2563eb", symbol="diamond", size=10, opacity=0.92),
+    }
+
+    for split_name, style in split_styles.items():
+        sub = predictions_df[predictions_df["split"] == split_name]
+        if sub.empty:
+            continue
+        hover = [
+            (
+                f"<b>{row['material_id']} — {row['formula']}</b> ({split_name})<br>"
+                f"Category: {row.get('material_category', 'N/A')}<br>"
+                f"DFT Actual: {row['actual']:.4g}<br>"
+                f"ML Predicted: {row['predicted']:.4g}<br>"
+                f"Residual: {row['residual']:+.4g}"
+            )
+            for _, row in sub.iterrows()
+        ]
+        fig.add_trace(
+            go.Scatter(
+                x=sub["actual"],
+                y=sub["predicted"],
+                mode="markers",
+                name=f"{split_name} (n={len(sub)})",
+                text=hover,
+                hoverinfo="text",
+                marker=dict(
+                    color=style["color"],
+                    symbol=style["symbol"],
+                    size=style["size"],
+                    opacity=style["opacity"],
+                    line=dict(color="#0f172a", width=0.6),
+                ),
+            )
+        )
+
+    fig.update_layout(
+        title=(
+            f"{model_name}: {target_label}<br>"
+            f"<sup>Holdout R² = {holdout_r2:.3f} | Holdout MAE = {holdout_mae:.3f}</sup>"
+        ),
+        xaxis_title=f"Materials Project DFT {target_label}",
+        yaxis_title=f"ML Predicted {target_label}",
+        height=470,
+        margin=dict(l=20, r=20, t=60, b=30),
+        legend=dict(orientation="h", yanchor="bottom", y=-0.22, xanchor="left", x=0),
+    )
+    return fig
+
+
+def build_feature_importance_plotly(
+    importances_df: pd.DataFrame,
+    top_n: int = 12,
+) -> go.Figure:
+    """Plot top permutation feature importances from a held-out ML evaluation."""
+    fig = go.Figure()
+    if importances_df.empty:
+        return fig
+
+    top_df = importances_df.head(top_n).iloc[::-1]
+    fig.add_trace(
+        go.Bar(
+            x=top_df["importance_mean"],
+            y=top_df["feature"],
+            orientation="h",
+            error_x=dict(type="data", array=top_df["importance_std"], visible=True),
+            marker=dict(color="#2563eb", opacity=0.85),
+        )
+    )
+    fig.update_layout(
+        title=f"Top {len(top_df)} Permutation Feature Importances (Holdout R² Drop)",
+        xaxis_title="Mean Importance (Decrease in R² on Shuffle)",
+        yaxis_title="Input Descriptor",
+        height=470,
+        margin=dict(l=20, r=20, t=55, b=30),
+    )
+    return fig

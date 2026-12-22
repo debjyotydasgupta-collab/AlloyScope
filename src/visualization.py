@@ -29,6 +29,7 @@ CATEGORY_COLORS: dict[str, str] = {
     "Ternary Alloys": "#17becf",
     "Intermetallics": "#9467bd",
     "Ceramics & Carbides": "#d62728",
+    "Ceramics & Nitrides": "#8c564b",
     "Ceramics & Oxides": "#ff7f0e",
 }
 

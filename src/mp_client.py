@@ -132,44 +132,107 @@ CURATED_QUERY_PRESETS: dict[str, MaterialQuerySpec] = {
     "pure_metals": MaterialQuerySpec(
         name="pure_metals",
         category="Pure Metals",
-        description="Representative elemental metallic phases (Fe, Cu, Al, Ti, Ni, W).",
-        chemsys=("Fe", "Cu", "Al", "Ti", "Ni", "W"),
+        description=(
+            "Representative elemental metallic and metalloid phases "
+            "(Fe, Cu, Al, Ti, Ni, W, Cr, Co, Mo, V, Nb, Ta, Zr, Mg, Zn, Si, Mn, Sn, Ag, Au)."
+        ),
+        chemsys=(
+            "Fe", "Cu", "Al", "Ti", "Ni", "W", "Cr", "Co", "Mo", "V",
+            "Nb", "Ta", "Zr", "Mg", "Zn", "Si", "Mn", "Sn", "Ag", "Au",
+        ),
         energy_above_hull=(0.0, 0.05),
+        chunk_size=120,
     ),
     "binary_alloys": MaterialQuerySpec(
         name="binary_alloys",
         category="Binary Alloys",
-        description="Classic binary metallic systems (Fe-Ni, Ti-Al, Cu-Zn, Al-Mg).",
-        chemsys=("Fe-Ni", "Ti-Al", "Cu-Zn", "Al-Mg"),
+        description=(
+            "Engineering binary metallic systems (Fe-Ni, Fe-Cr, Fe-Co, Fe-Al, Fe-Mo, "
+            "Fe-V, Ti-Al, Ti-V, Ti-Nb, Ni-Al, Ni-Cr, Ni-Ti, Cu-Zn, Cu-Sn, Cu-Al, Al-Mg, "
+            "Al-Si, Al-Cr, Mg-Zn, Mo-Nb, Co-Cr, Zr-Ti)."
+        ),
+        chemsys=(
+            "Fe-Ni", "Fe-Cr", "Fe-Co", "Fe-Al", "Fe-Mo", "Fe-V",
+            "Ti-Al", "Ti-V", "Ti-Nb", "Ni-Al", "Ni-Cr", "Ni-Ti",
+            "Cu-Zn", "Cu-Sn", "Cu-Al", "Al-Mg", "Al-Si", "Al-Cr",
+            "Mg-Zn", "Mo-Nb", "Co-Cr", "Zr-Ti",
+        ),
         energy_above_hull=(0.0, 0.05),
+        chunk_size=200,
     ),
     "ternary_alloys": MaterialQuerySpec(
         name="ternary_alloys",
         category="Ternary Alloys",
-        description="Stainless-steel and titanium aerospace systems (Fe-Cr-Ni, Ti-Al-V).",
-        chemsys=("Fe-Cr-Ni", "Ti-Al-V"),
-        energy_above_hull=(0.0, 0.05),
+        description=(
+            "Stainless steel, superalloy, and titanium ternary systems "
+            "(Fe-Cr-Ni, Ti-Al-V, Ti-Al-Cr, Ni-Cr-Al, Ni-Fe-Al, Fe-Ni-Co, "
+            "Al-Mg-Si, Al-Cu-Mg, Fe-Mn-Si, Co-Cr-Ni, Nb-Ti-V, Ti-Nb-Zr)."
+        ),
+        chemsys=(
+            "Fe-Cr-Ni", "Ti-Al-V", "Ti-Al-Cr", "Ni-Cr-Al", "Ni-Fe-Al",
+            "Fe-Ni-Co", "Al-Mg-Si", "Al-Cu-Mg", "Fe-Mn-Si", "Co-Cr-Ni",
+            "Nb-Ti-V", "Ti-Nb-Zr",
+        ),
+        energy_above_hull=(0.0, 0.08),
+        chunk_size=150,
     ),
     "intermetallics": MaterialQuerySpec(
         name="intermetallics",
         category="Intermetallics",
-        description="Ordered structural intermetallic compounds (Ni3Al, TiAl, Fe3Al, Cu3Au).",
-        formulas=("Ni3Al", "TiAl", "Fe3Al", "Cu3Au"),
+        description=(
+            "Ordered structural intermetallics and silicides "
+            "(Ni3Al, TiAl, Ti3Al, Fe3Al, FeAl, NiAl, CoAl, Cu3Au, Fe3Si, Ti5Si3, MoSi2, Nb3Sn, Mg2Si, Al3Ti, Al3Ni)."
+        ),
+        formulas=(
+            "Ni3Al", "TiAl", "Ti3Al", "Fe3Al", "FeAl", "NiAl", "CoAl", "Cu3Au",
+            "Fe3Si", "Ti5Si3", "MoSi2", "Nb3Sn", "Mg2Si", "Al3Ti", "Al3Ni",
+        ),
         energy_above_hull=(0.0, 0.05),
+        chunk_size=100,
     ),
     "carbides": MaterialQuerySpec(
         name="carbides",
         category="Ceramics & Carbides",
-        description="Refractory engineering carbides (TiC, SiC, WC, ZrC).",
-        formulas=("TiC", "SiC", "WC", "ZrC"),
+        description=(
+            "Refractory and structural carbides "
+            "(TiC, SiC, WC, ZrC, VC, NbC, TaC, Cr3C2, B4C, Fe3C, Mo2C, HfC)."
+        ),
+        formulas=(
+            "TiC", "SiC", "WC", "ZrC", "VC", "NbC",
+            "TaC", "Cr3C2", "B4C", "Fe3C", "Mo2C", "HfC",
+        ),
         energy_above_hull=(0.0, 0.05),
+        chunk_size=100,
+    ),
+    "nitrides": MaterialQuerySpec(
+        name="nitrides",
+        category="Ceramics & Nitrides",
+        description=(
+            "Hard refractory and wide-gap engineering nitrides "
+            "(TiN, Si3N4, AlN, BN, ZrN, VN, CrN, GaN, TaN, HfN)."
+        ),
+        formulas=(
+            "TiN", "Si3N4", "AlN", "BN", "ZrN",
+            "VN", "CrN", "GaN", "TaN", "HfN",
+        ),
+        energy_above_hull=(0.0, 0.05),
+        chunk_size=100,
     ),
     "oxides": MaterialQuerySpec(
         name="oxides",
         category="Ceramics & Oxides",
-        description="Structural and functional oxides (Al2O3, TiO2, ZrO2, MgO, Fe2O3).",
-        formulas=("Al2O3", "TiO2", "ZrO2", "MgO", "Fe2O3"),
+        description=(
+            "Structural, refractory, and functional oxides "
+            "(Al2O3, TiO2, ZrO2, MgO, Fe2O3, Fe3O4, Cr2O3, SiO2, ZnO, NiO, "
+            "Cu2O, CuO, CaO, Y2O3, MgAl2O4, BaTiO3, SrTiO3, MnO2, V2O5)."
+        ),
+        formulas=(
+            "Al2O3", "TiO2", "ZrO2", "MgO", "Fe2O3", "Fe3O4", "Cr2O3", "SiO2",
+            "ZnO", "NiO", "Cu2O", "CuO", "CaO", "Y2O3", "MgAl2O4", "BaTiO3",
+            "SrTiO3", "MnO2", "V2O5",
+        ),
         energy_above_hull=(0.0, 0.05),
+        chunk_size=200,
     ),
 }
 

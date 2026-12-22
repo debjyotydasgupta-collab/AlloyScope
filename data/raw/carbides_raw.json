@@ -1,18 +1,26 @@
 {
   "query_name": "carbides",
   "category": "Ceramics & Carbides",
-  "fetched_at_utc": "2026-12-22T16:38:55.929841+00:00",
-  "from_cache": false,
+  "fetched_at_utc": "2026-12-22T17:55:35.656446+00:00",
+  "from_cache": true,
   "query_params": {
     "name": "carbides",
     "category": "Ceramics & Carbides",
-    "description": "Refractory engineering carbides (TiC, SiC, WC, ZrC).",
+    "description": "Refractory and structural carbides (TiC, SiC, WC, ZrC, VC, NbC, TaC, Cr3C2, B4C, Fe3C, Mo2C, HfC).",
     "chemsys": null,
     "formulas": [
       "TiC",
       "SiC",
       "WC",
-      "ZrC"
+      "ZrC",
+      "VC",
+      "NbC",
+      "TaC",
+      "Cr3C2",
+      "B4C",
+      "Fe3C",
+      "Mo2C",
+      "HfC"
     ],
     "elements": null,
     "exclude_elements": null,
@@ -51,10 +59,2063 @@
       "structure"
     ]
   },
-  "record_count": 30,
+  "record_count": 37,
   "records": [
     {
-      "density_atomic": 10.318664655868094,
+      "elements": [
+        "B",
+        "C"
+      ],
+      "total_magnetization": 0.0,
+      "chemsys": "B-C",
+      "formula_pretty": "B4C",
+      "structure": {
+        "@module": "pymatgen.core.structure",
+        "@class": "Structure",
+        "charge": 0.0,
+        "lattice": {
+          "matrix": [
+            [
+              -1.24835924,
+              -4.48885674,
+              -1.93870647
+            ],
+            [
+              -4.72062656,
+              -0.12331366,
+              -2.16479745
+            ],
+            [
+              -0.01733734,
+              -0.12330732,
+              -5.19328647
+            ]
+          ],
+          "pbc": [
+            true,
+            true,
+            true
+          ],
+          "a": 5.04646593183355,
+          "b": 5.194792524947125,
+          "c": 5.1947790749952905,
+          "alpha": 65.15271732206465,
+          "beta": 66.04617267581239,
+          "gamma": 66.04606696649225,
+          "volume": 108.28781431659964
+        },
+        "properties": {},
+        "sites": [
+          {
+            "species": [
+              {
+                "element": "B",
+                "occu": 1.0
+              }
+            ],
+            "abc": [
+              0.83739316,
+              0.50818714,
+              0.50832026
+            ],
+            "properties": {
+              "magmom": 0.0
+            },
+            "label": "B",
+            "xyz": [
+              -3.453142120509745,
+              -3.8842839554565343,
+              -5.363434490705421
+            ]
+          },
+          {
+            "species": [
+              {
+                "element": "B",
+                "occu": 1.0
+              }
+            ],
+            "abc": [
+              0.48467638,
+              0.17578767,
+              0.4979428
+            ],
+            "properties": {
+              "magmom": 0.0
+            },
+            "label": "B",
+            "xyz": [
+              -1.4435111849294187,
+              -2.2587198482336697,
+              -3.9061495395935366
+            ]
+          },
+          {
+            "species": [
+              {
+                "element": "B",
+                "occu": 1.0
+              }
+            ],
+            "abc": [
+              0.50469531,
+              0.83109682,
+              0.50613717
+            ],
+            "properties": {
+              "magmom": 0.0
+            },
+            "label": "B",
+            "xyz": [
+              -4.562113848249632,
+              -2.4304009526135353,
+              -5.406127656439855
+            ]
+          },
+          {
+            "species": [
+              {
+                "element": "B",
+                "occu": 1.0
+              }
+            ],
+            "abc": [
+              0.48467604,
+              0.49781151,
+              0.17591985
+            ],
+            "properties": {
+              "magmom": 0.0
+            },
+            "label": "B",
+            "xyz": [
+              -2.9580820311725144,
+              -2.2587204733970383,
+              -2.930907838840058
+            ]
+          },
+          {
+            "species": [
+              {
+                "element": "B",
+                "occu": 1.0
+              }
+            ],
+            "abc": [
+              0.5046956,
+              0.50600438,
+              0.83122934
+            ],
+            "properties": {
+              "magmom": -0.0
+            },
+            "label": "B",
+            "xyz": [
+              -3.0331104370372324,
+              -2.430400160002944,
+              -6.390665701502394
+            ]
+          },
+          {
+            "species": [
+              {
+                "element": "B",
+                "occu": 1.0
+              }
+            ],
+            "abc": [
+              0.18075553,
+              0.69337798,
+              0.69350738
+            ],
+            "properties": {
+              "magmom": -0.0
+            },
+            "label": "B",
+            "xyz": [
+              -3.5108499178033155,
+              -0.9824031920380007,
+              -5.453037291888579
+            ]
+          },
+          {
+            "species": [
+              {
+                "element": "B",
+                "occu": 1.0
+              }
+            ],
+            "abc": [
+              0.81175301,
+              0.31002864,
+              0.31016019
+            ],
+            "properties": {
+              "magmom": -0.0
+            },
+            "label": "B",
+            "xyz": [
+              -2.482266155644486,
+              -3.7203187582566004,
+              -3.8556507400875724
+            ]
+          },
+          {
+            "species": [
+              {
+                "element": "B",
+                "occu": 1.0
+              }
+            ],
+            "abc": [
+              0.69481862,
+              0.18808678,
+              0.69702729
+            ],
+            "properties": {
+              "magmom": -0.0
+            },
+            "label": "B",
+            "xyz": [
+              -1.7673552927699343,
+              -3.2280834818006765,
+              -5.374081530170949
+            ]
+          },
+          {
+            "species": [
+              {
+                "element": "B",
+                "occu": 1.0
+              }
+            ],
+            "abc": [
+              0.29914309,
+              0.8175482,
+              0.3039635
+            ],
+            "properties": {
+              "magmom": -0.0
+            },
+            "label": "B",
+            "xyz": [
+              -4.238047706030934,
+              -1.4811062611021588,
+              -3.9283464345747277
+            ]
+          },
+          {
+            "species": [
+              {
+                "element": "B",
+                "occu": 1.0
+              }
+            ],
+            "abc": [
+              0.69481868,
+              0.69689492,
+              0.18821656
+            ],
+            "properties": {
+              "magmom": 0.0
+            },
+            "label": "B",
+            "xyz": [
+              -4.160427162678029,
+              -3.2280866576097296,
+              -3.833148330604757
+            ]
+          },
+          {
+            "species": [
+              {
+                "element": "B",
+                "occu": 1.0
+              }
+            ],
+            "abc": [
+              0.29914286,
+              0.30383447,
+              0.81767766
+            ],
+            "properties": {
+              "magmom": 0.0
+            },
+            "label": "B",
+            "xyz": [
+              -1.8219031778883743,
+              -1.4811020247422078,
+              -5.484124612513666
+            ]
+          },
+          {
+            "species": [
+              {
+                "element": "B",
+                "occu": 1.0
+              }
+            ],
+            "abc": [
+              0.98897429,
+              0.99947612,
+              0.99960816
+            ],
+            "properties": {
+              "magmom": -0.0
+            },
+            "label": "B",
+            "xyz": [
+              -5.970079257738381,
+              -4.685871969052745,
+              -9.272245743228146
+            ]
+          },
+          {
+            "species": [
+              {
+                "element": "C",
+                "occu": 1.0
+              }
+            ],
+            "abc": [
+              0.1750519,
+              0.49695927,
+              0.49709092
+            ],
+            "properties": {
+              "magmom": -0.0
+            },
+            "label": "C",
+            "xyz": [
+              -2.57310502033572,
+              -0.9083597167609687,
+              -3.9967259607615073
+            ]
+          },
+          {
+            "species": [
+              {
+                "element": "C",
+                "occu": 1.0
+              }
+            ],
+            "abc": [
+              0.88191391,
+              0.87574306,
+              0.87587383
+            ],
+            "properties": {
+              "magmom": -0.0
+            },
+            "label": "C",
+            "xyz": [
+              -5.250186649592514,
+              -4.174777935586889,
+              -8.154242257209276
+            ]
+          },
+          {
+            "species": [
+              {
+                "element": "C",
+                "occu": 1.0
+              }
+            ],
+            "abc": [
+              0.10357464,
+              0.12051503,
+              0.12064412
+            ],
+            "properties": {
+              "magmom": 0.0
+            },
+            "label": "C",
+            "xyz": [
+              -0.7002964584983112,
+              -0.4946691734023418,
+              -1.0882309304076507
+            ]
+          }
+        ]
+      },
+      "formation_energy_per_atom": -0.13057265133333354,
+      "band_gap": 3.2421999999999995,
+      "density": 2.541908948957029,
+      "is_stable": true,
+      "energy_above_hull": 0.0,
+      "deprecated": false,
+      "nsites": 15,
+      "density_atomic": 7.219187621106642,
+      "is_magnetic": false,
+      "material_id": "mp-1238815",
+      "bulk_modulus": {
+        "voigt": 238.936,
+        "reuss": 237.111,
+        "vrh": 238.023
+      },
+      "theoretical": true,
+      "symmetry": {
+        "crystal_system": "Monoclinic",
+        "symbol": "Cm",
+        "hall": "C -2y",
+        "number": 8,
+        "point_group": "m",
+        "symprec": 0.1,
+        "angle_tolerance": 5.0,
+        "version": "2.7.0"
+      },
+      "is_gap_direct": false,
+      "is_metal": false,
+      "shear_modulus": {
+        "voigt": 193.522,
+        "reuss": 176.149,
+        "vrh": 184.835
+      },
+      "volume": 108.28781431659964,
+      "nelements": 2,
+      "fields_not_requested": [
+        "num_magnetic_sites",
+        "n",
+        "ordering",
+        "warnings",
+        "types_of_magnetic_species",
+        "weighted_surface_energy",
+        "property_name",
+        "energy_per_atom",
+        "possible_species",
+        "vbm",
+        "origins",
+        "bandstructure",
+        "last_updated",
+        "e_ij_max",
+        "has_reconstructed",
+        "dos",
+        "builder_meta",
+        "dos_energy_down",
+        "e_total",
+        "shape_factor",
+        "composition_reduced",
+        "dos_energy_up",
+        "prop_origins",
+        "cbm",
+        "deprecation_reasons",
+        "e_ionic",
+        "homogeneous_poisson",
+        "grain_boundaries",
+        "e_electronic",
+        "equilibrium_reaction_energy_per_atom",
+        "composition",
+        "universal_anisotropy",
+        "uncorrected_energy_per_atom",
+        "surface_anisotropy",
+        "has_props",
+        "phonon_IDs",
+        "total_magnetization_normalized_formula_units",
+        "database_IDs",
+        "efermi",
+        "weighted_work_function",
+        "decomposes_to",
+        "formula_anonymous",
+        "weighted_surface_energy_EV_PER_ANG2",
+        "xas",
+        "task_ids",
+        "total_magnetization_normalized_vol",
+        "num_unique_magnetic_sites"
+      ],
+      "unavailable_fields": []
+    },
+    {
+      "elements": [
+        "C",
+        "Cr"
+      ],
+      "total_magnetization": 0.0030153,
+      "chemsys": "C-Cr",
+      "formula_pretty": "Cr3C2",
+      "structure": {
+        "@module": "pymatgen.core.structure",
+        "@class": "Structure",
+        "charge": 0.0,
+        "lattice": {
+          "matrix": [
+            [
+              2.78828942,
+              1e-08,
+              1.1e-07
+            ],
+            [
+              5e-08,
+              5.44085956,
+              5.938e-05
+            ],
+            [
+              4.3e-07,
+              0.0001232,
+              11.38863471
+            ]
+          ],
+          "pbc": [
+            true,
+            true,
+            true
+          ],
+          "a": 2.788289420000002,
+          "b": 5.440859560324029,
+          "c": 11.388634710666384,
+          "alpha": 89.99875487567103,
+          "beta": 89.99999557632522,
+          "gamma": 89.99999926795572,
+          "volume": 172.7734597493512
+        },
+        "properties": {},
+        "sites": [
+          {
+            "species": [
+              {
+                "element": "Cr",
+                "occu": 1.0
+              }
+            ],
+            "abc": [
+              0.74999817,
+              0.01327428,
+              0.59684625
+            ],
+            "properties": {},
+            "label": "Cr",
+            "xyz": [
+              2.091212219737963,
+              0.07229703219809851,
+              6.797264790009883
+            ]
+          },
+          {
+            "species": [
+              {
+                "element": "Cr",
+                "occu": 1.0
+              }
+            ],
+            "abc": [
+              0.24999938,
+              0.98674907,
+              0.40318263
+            ],
+            "properties": {},
+            "label": "Cr",
+            "xyz": [
+              0.6970708489665439,
+              5.368812785430619,
+              4.591758315146795
+            ]
+          },
+          {
+            "species": [
+              {
+                "element": "Cr",
+                "occu": 1.0
+              }
+            ],
+            "abc": [
+              0.75000111,
+              0.51325126,
+              0.90314946
+            ],
+            "properties": {},
+            "label": "Cr",
+            "xyz": [
+              2.091220574018087,
+              2.7926393001665284,
+              10.285669847833697
+            ]
+          },
+          {
+            "species": [
+              {
+                "element": "Cr",
+                "occu": 1.0
+              }
+            ],
+            "abc": [
+              0.25000061,
+              0.48674251,
+              0.09684232
+            ],
+            "properties": {},
+            "label": "Cr",
+            "xyz": [
+              0.6970741218358694,
+              2.6483095722657257,
+              1.102930737219238
+            ]
+          },
+          {
+            "species": [
+              {
+                "element": "Cr",
+                "occu": 1.0
+              }
+            ],
+            "abc": [
+              0.25000028,
+              0.81325347,
+              0.77405059
+            ],
+            "properties": {},
+            "label": "Cr",
+            "xyz": [
+              0.6970735092254648,
+              4.424893282485365,
+              8.815427735061059
+            ]
+          },
+          {
+            "species": [
+              {
+                "element": "Cr",
+                "occu": 1.0
+              }
+            ],
+            "abc": [
+              0.74999918,
+              0.18675806,
+              0.22591728
+            ],
+            "properties": {},
+            "label": "Cr",
+            "xyz": [
+              2.0912148850850087,
+              1.0161522166669414,
+              2.5729005487903014
+            ]
+          },
+          {
+            "species": [
+              {
+                "element": "Cr",
+                "occu": 1.0
+              }
+            ],
+            "abc": [
+              0.25000048,
+              0.31318499,
+              0.7259339
+            ],
+            "properties": {},
+            "label": "Cr",
+            "xyz": [
+              0.6970740211897481,
+              1.7040849844464891,
+              8.267414635130429
+            ]
+          },
+          {
+            "species": [
+              {
+                "element": "Cr",
+                "occu": 1.0
+              }
+            ],
+            "abc": [
+              0.75000021,
+              0.68681692,
+              0.27407881
+            ],
+            "properties": {},
+            "label": "Cr",
+            "xyz": [
+              2.0912178027355126,
+              3.7369081791611496,
+              3.121424314530228
+            ]
+          },
+          {
+            "species": [
+              {
+                "element": "Cr",
+                "occu": 1.0
+              }
+            ],
+            "abc": [
+              0.25000119,
+              0.13259615,
+              0.9314269
+            ],
+            "properties": {},
+            "label": "Cr",
+            "xyz": [
+              0.6970760802077842,
+              0.7215517846407858,
+              10.607688624227217
+            ]
+          },
+          {
+            "species": [
+              {
+                "element": "Cr",
+                "occu": 1.0
+              }
+            ],
+            "abc": [
+              0.75000085,
+              0.86737993,
+              0.06854778
+            ],
+            "properties": {},
+            "label": "Cr",
+            "xyz": [
+              2.091219507890549,
+              4.719300836879135,
+              0.7807172141217806
+            ]
+          },
+          {
+            "species": [
+              {
+                "element": "Cr",
+                "occu": 1.0
+              }
+            ],
+            "abc": [
+              0.24999958,
+              0.63266065,
+              0.56853701
+            ],
+            "properties": {},
+            "label": "Cr",
+            "xyz": [
+              0.6970714600223904,
+              3.4422877920479418,
+              6.474897920894968
+            ]
+          },
+          {
+            "species": [
+              {
+                "element": "Cr",
+                "occu": 1.0
+              }
+            ],
+            "abc": [
+              0.74999807,
+              0.36736559,
+              0.43149129
+            ],
+            "properties": {},
+            "label": "Cr",
+            "xyz": [
+              2.0912118875109535,
+              1.998837749593449,
+              4.914118579025198
+            ]
+          },
+          {
+            "species": [
+              {
+                "element": "C",
+                "occu": 1.0
+              }
+            ],
+            "abc": [
+              0.75000027,
+              0.59937635,
+              0.70293891
+            ],
+            "properties": {},
+            "label": "C",
+            "xyz": [
+              2.0912181500706923,
+              3.2612091535091206,
+              8.005550142903259
+            ]
+          },
+          {
+            "species": [
+              {
+                "element": "C",
+                "occu": 1.0
+              }
+            ],
+            "abc": [
+              0.24999938,
+              0.40062456,
+              0.29706495
+            ],
+            "properties": {},
+            "label": "C",
+            "xyz": [
+              0.6970707740297161,
+              2.1797785681486275,
+              3.3831880172807187
+            ]
+          },
+          {
+            "species": [
+              {
+                "element": "C",
+                "occu": 1.0
+              }
+            ],
+            "abc": [
+              0.75000106,
+              0.0993546,
+              0.79708076
+            ],
+            "properties": {},
+            "label": "C",
+            "xyz": [
+              2.0912203682992416,
+              0.5406726330896187,
+              9.077667592185445
+            ]
+          },
+          {
+            "species": [
+              {
+                "element": "C",
+                "occu": 1.0
+              }
+            ],
+            "abc": [
+              0.25000034,
+              0.90060789,
+              0.20290456
+            ],
+            "properties": {},
+            "label": "C",
+            "xyz": [
+              0.6970734352977581,
+              4.900106048459724,
+              2.3108594204298236
+            ]
+          },
+          {
+            "species": [
+              {
+                "element": "C",
+                "occu": 1.0
+              }
+            ],
+            "abc": [
+              0.25000116,
+              0.76077398,
+              0.95188833
+            ],
+            "properties": {},
+            "label": "C",
+            "xyz": [
+              0.6970760367664081,
+              4.139381657224516,
+              10.840753677340993
+            ]
+          },
+          {
+            "species": [
+              {
+                "element": "C",
+                "occu": 1.0
+              }
+            ],
+            "abc": [
+              0.75000146,
+              0.2392228,
+              0.04810544
+            ],
+            "properties": {},
+            "label": "C",
+            "xyz": [
+              2.0912211685490325,
+              1.3015835924401906,
+              0.5478695712738471
+            ]
+          },
+          {
+            "species": [
+              {
+                "element": "C",
+                "occu": 1.0
+              }
+            ],
+            "abc": [
+              0.24999858,
+              0.26077876,
+              0.54810002
+            ],
+            "properties": {},
+            "label": "C",
+            "xyz": [
+              0.6970686443509702,
+              1.4189281378133953,
+              6.242126424866306
+            ]
+          },
+          {
+            "species": [
+              {
+                "element": "C",
+                "occu": 1.0
+              }
+            ],
+            "abc": [
+              0.74999864,
+              0.73922918,
+              0.45191381
+            ],
+            "properties": {},
+            "label": "C",
+            "xyz": [
+              2.091213504210786,
+              4.02209783431534,
+              5.146725280422904
+            ]
+          }
+        ]
+      },
+      "formation_energy_per_atom": -0.09858621249999829,
+      "band_gap": 0.0,
+      "density": 6.920348531961163,
+      "is_stable": true,
+      "energy_above_hull": 0.0,
+      "deprecated": false,
+      "nsites": 20,
+      "density_atomic": 8.638672987467562,
+      "is_magnetic": false,
+      "material_id": "mp-20937",
+      "bulk_modulus": {
+        "voigt": 320.091,
+        "reuss": 319.267,
+        "vrh": 319.679
+      },
+      "theoretical": false,
+      "symmetry": {
+        "crystal_system": "Orthorhombic",
+        "symbol": "Pnma",
+        "hall": "-P 2ac 2n",
+        "number": 62,
+        "point_group": "mmm",
+        "symprec": 0.1,
+        "angle_tolerance": 5.0,
+        "version": "2.7.0"
+      },
+      "is_gap_direct": false,
+      "is_metal": true,
+      "shear_modulus": {
+        "voigt": 175.764,
+        "reuss": 160.242,
+        "vrh": 168.003
+      },
+      "volume": 172.77345974935122,
+      "nelements": 2,
+      "fields_not_requested": [
+        "num_magnetic_sites",
+        "n",
+        "ordering",
+        "warnings",
+        "types_of_magnetic_species",
+        "weighted_surface_energy",
+        "property_name",
+        "energy_per_atom",
+        "possible_species",
+        "vbm",
+        "origins",
+        "bandstructure",
+        "last_updated",
+        "e_ij_max",
+        "has_reconstructed",
+        "dos",
+        "builder_meta",
+        "dos_energy_down",
+        "e_total",
+        "shape_factor",
+        "composition_reduced",
+        "dos_energy_up",
+        "prop_origins",
+        "cbm",
+        "deprecation_reasons",
+        "e_ionic",
+        "homogeneous_poisson",
+        "grain_boundaries",
+        "e_electronic",
+        "equilibrium_reaction_energy_per_atom",
+        "composition",
+        "universal_anisotropy",
+        "uncorrected_energy_per_atom",
+        "surface_anisotropy",
+        "has_props",
+        "phonon_IDs",
+        "total_magnetization_normalized_formula_units",
+        "database_IDs",
+        "efermi",
+        "weighted_work_function",
+        "decomposes_to",
+        "formula_anonymous",
+        "weighted_surface_energy_EV_PER_ANG2",
+        "xas",
+        "task_ids",
+        "total_magnetization_normalized_vol",
+        "num_unique_magnetic_sites"
+      ],
+      "unavailable_fields": []
+    },
+    {
+      "elements": [
+        "C",
+        "Cr"
+      ],
+      "total_magnetization": 0.0,
+      "chemsys": "C-Cr",
+      "formula_pretty": "Cr3C2",
+      "structure": {
+        "@module": "pymatgen.core.structure",
+        "@class": "Structure",
+        "charge": 0.0,
+        "lattice": {
+          "matrix": [
+            [
+              2.81054521,
+              -0.0,
+              0.0
+            ],
+            [
+              -1.40527261,
+              4.5913918,
+              -0.0
+            ],
+            [
+              0.0,
+              0.0,
+              6.84213668
+            ]
+          ],
+          "pbc": [
+            true,
+            true,
+            true
+          ],
+          "a": 2.81054521,
+          "b": 4.801631990222018,
+          "c": 6.84213668,
+          "alpha": 90.0,
+          "beta": 90.0,
+          "gamma": 107.01761046857341,
+          "volume": 88.29308172827773
+        },
+        "properties": {},
+        "sites": [
+          {
+            "species": [
+              {
+                "element": "Cr",
+                "occu": 1.0
+              }
+            ],
+            "abc": [
+              0.40083045,
+              0.8016629,
+              0.75
+            ],
+            "properties": {},
+            "label": "Cr",
+            "xyz": [
+              -2.8145535244661346e-06,
+              3.68074846542422,
+              5.1316025100000004
+            ]
+          },
+          {
+            "species": [
+              {
+                "element": "Cr",
+                "occu": 1.0
+              }
+            ],
+            "abc": [
+              0.14312833,
+              0.28625666,
+              0.92950338
+            ],
+            "properties": {},
+            "label": "Cr",
+            "xyz": [
+              -1.4312833140905923e-09,
+              1.314316481419388,
+              6.359789170481979
+            ]
+          },
+          {
+            "species": [
+              {
+                "element": "Cr",
+                "occu": 1.0
+              }
+            ],
+            "abc": [
+              0.59916955,
+              0.1983371,
+              0.25
+            ],
+            "properties": {},
+            "label": "Cr",
+            "xyz": [
+              1.4052754145535247,
+              0.91064333457578,
+              1.71053417
+            ]
+          },
+          {
+            "species": [
+              {
+                "element": "Cr",
+                "occu": 1.0
+              }
+            ],
+            "abc": [
+              0.85687167,
+              0.71374334,
+              0.07049662
+            ],
+            "properties": {},
+            "label": "Cr",
+            "xyz": [
+              1.4052726014312835,
+              3.277075318580612,
+              0.4823475095180216
+            ]
+          },
+          {
+            "species": [
+              {
+                "element": "Cr",
+                "occu": 1.0
+              }
+            ],
+            "abc": [
+              0.14312833,
+              0.28625666,
+              0.57049662
+            ],
+            "properties": {},
+            "label": "Cr",
+            "xyz": [
+              -1.4312833140905923e-09,
+              1.314316481419388,
+              3.903415849518022
+            ]
+          },
+          {
+            "species": [
+              {
+                "element": "Cr",
+                "occu": 1.0
+              }
+            ],
+            "abc": [
+              0.85687167,
+              0.71374334,
+              0.42950338
+            ],
+            "properties": {},
+            "label": "Cr",
+            "xyz": [
+              1.4052726014312835,
+              3.277075318580612,
+              2.9387208304819783
+            ]
+          },
+          {
+            "species": [
+              {
+                "element": "C",
+                "occu": 1.0
+              }
+            ],
+            "abc": [
+              0.75583405,
+              0.5116681,
+              0.75
+            ],
+            "properties": {},
+            "label": "C",
+            "xyz": [
+              1.4052726024416597,
+              2.34926871866158,
+              5.1316025100000004
+            ]
+          },
+          {
+            "species": [
+              {
+                "element": "C",
+                "occu": 1.0
+              }
+            ],
+            "abc": [
+              0.24416595,
+              0.4883319,
+              0.25
+            ],
+            "properties": {},
+            "label": "C",
+            "xyz": [
+              -2.4416594301968075e-09,
+              2.24212308133842,
+              1.71053417
+            ]
+          },
+          {
+            "species": [
+              {
+                "element": "C",
+                "occu": 1.0
+              }
+            ],
+            "abc": [
+              0.5,
+              -0.0,
+              0.0
+            ],
+            "properties": {},
+            "label": "C",
+            "xyz": [
+              1.405272605,
+              0.0,
+              0.0
+            ]
+          },
+          {
+            "species": [
+              {
+                "element": "C",
+                "occu": 1.0
+              }
+            ],
+            "abc": [
+              0.5,
+              -0.0,
+              0.5
+            ],
+            "properties": {},
+            "label": "C",
+            "xyz": [
+              1.405272605,
+              0.0,
+              3.42106834
+            ]
+          }
+        ]
+      },
+      "formation_energy_per_atom": -0.06401494849999664,
+      "band_gap": 0.0,
+      "density": 6.770930038538572,
+      "is_stable": false,
+      "energy_above_hull": 0.03457126400000199,
+      "deprecated": false,
+      "nsites": 10,
+      "density_atomic": 8.829308172827773,
+      "is_magnetic": false,
+      "material_id": "mp-570112",
+      "bulk_modulus": {
+        "voigt": 309.724,
+        "reuss": 309.551,
+        "vrh": 309.637
+      },
+      "theoretical": false,
+      "symmetry": {
+        "crystal_system": "Orthorhombic",
+        "symbol": "Cmcm",
+        "hall": "-C 2c 2",
+        "number": 63,
+        "point_group": "mmm",
+        "symprec": 0.1,
+        "angle_tolerance": 5.0,
+        "version": "2.7.0"
+      },
+      "is_gap_direct": false,
+      "is_metal": true,
+      "shear_modulus": {
+        "voigt": 148.777,
+        "reuss": 139.387,
+        "vrh": 144.082
+      },
+      "volume": 88.29308172827773,
+      "nelements": 2,
+      "fields_not_requested": [
+        "num_magnetic_sites",
+        "n",
+        "ordering",
+        "warnings",
+        "types_of_magnetic_species",
+        "weighted_surface_energy",
+        "property_name",
+        "energy_per_atom",
+        "possible_species",
+        "vbm",
+        "origins",
+        "bandstructure",
+        "last_updated",
+        "e_ij_max",
+        "has_reconstructed",
+        "dos",
+        "builder_meta",
+        "dos_energy_down",
+        "e_total",
+        "shape_factor",
+        "composition_reduced",
+        "dos_energy_up",
+        "prop_origins",
+        "cbm",
+        "deprecation_reasons",
+        "e_ionic",
+        "homogeneous_poisson",
+        "grain_boundaries",
+        "e_electronic",
+        "equilibrium_reaction_energy_per_atom",
+        "composition",
+        "universal_anisotropy",
+        "uncorrected_energy_per_atom",
+        "surface_anisotropy",
+        "has_props",
+        "phonon_IDs",
+        "total_magnetization_normalized_formula_units",
+        "database_IDs",
+        "efermi",
+        "weighted_work_function",
+        "decomposes_to",
+        "formula_anonymous",
+        "weighted_surface_energy_EV_PER_ANG2",
+        "xas",
+        "task_ids",
+        "total_magnetization_normalized_vol",
+        "num_unique_magnetic_sites"
+      ],
+      "unavailable_fields": []
+    },
+    {
+      "elements": [
+        "C",
+        "Hf"
+      ],
+      "total_magnetization": 2e-06,
+      "chemsys": "C-Hf",
+      "formula_pretty": "HfC",
+      "structure": {
+        "@module": "pymatgen.core.structure",
+        "@class": "Structure",
+        "charge": 0.0,
+        "lattice": {
+          "matrix": [
+            [
+              2.83790374,
+              0.0,
+              1.63846464
+            ],
+            [
+              0.94596791,
+              2.67560155,
+              1.63846464
+            ],
+            [
+              0.0,
+              0.0,
+              3.27692928
+            ]
+          ],
+          "pbc": [
+            true,
+            true,
+            true
+          ],
+          "a": 3.2769290523348715,
+          "b": 3.2769292512415493,
+          "c": 3.27692928,
+          "alpha": 59.99999970969105,
+          "beta": 59.99999770178061,
+          "gamma": 60.00000053404605,
+          "volume": 24.88205055427952
+        },
+        "properties": {},
+        "sites": [
+          {
+            "species": [
+              {
+                "element": "Hf",
+                "occu": 1.0
+              }
+            ],
+            "abc": [
+              0.0,
+              -0.0,
+              0.0
+            ],
+            "properties": {},
+            "label": "Hf",
+            "xyz": [
+              0.0,
+              0.0,
+              0.0
+            ]
+          },
+          {
+            "species": [
+              {
+                "element": "C",
+                "occu": 1.0
+              }
+            ],
+            "abc": [
+              0.5,
+              0.5,
+              0.5
+            ],
+            "properties": {},
+            "label": "C",
+            "xyz": [
+              1.891935825,
+              1.337800775,
+              3.27692928
+            ]
+          }
+        ]
+      },
+      "formation_energy_per_atom": -1.1228964350000012,
+      "band_gap": 0.0,
+      "density": 12.713335434976889,
+      "is_stable": true,
+      "energy_above_hull": 0.0,
+      "deprecated": false,
+      "nsites": 2,
+      "density_atomic": 12.44102527713976,
+      "is_magnetic": false,
+      "material_id": "mp-21075",
+      "bulk_modulus": {
+        "voigt": 239.071,
+        "reuss": 239.071,
+        "vrh": 239.071
+      },
+      "theoretical": false,
+      "symmetry": {
+        "crystal_system": "Cubic",
+        "symbol": "Fm-3m",
+        "hall": "-F 4 2 3",
+        "number": 225,
+        "point_group": "m-3m",
+        "symprec": 0.1,
+        "angle_tolerance": 5.0,
+        "version": "2.7.0"
+      },
+      "is_gap_direct": false,
+      "is_metal": true,
+      "shear_modulus": {
+        "voigt": 177.927,
+        "reuss": 176.748,
+        "vrh": 177.337
+      },
+      "volume": 24.88205055427952,
+      "nelements": 2,
+      "fields_not_requested": [
+        "num_magnetic_sites",
+        "n",
+        "ordering",
+        "warnings",
+        "types_of_magnetic_species",
+        "weighted_surface_energy",
+        "property_name",
+        "energy_per_atom",
+        "possible_species",
+        "vbm",
+        "origins",
+        "bandstructure",
+        "last_updated",
+        "e_ij_max",
+        "has_reconstructed",
+        "dos",
+        "builder_meta",
+        "dos_energy_down",
+        "e_total",
+        "shape_factor",
+        "composition_reduced",
+        "dos_energy_up",
+        "prop_origins",
+        "cbm",
+        "deprecation_reasons",
+        "e_ionic",
+        "homogeneous_poisson",
+        "grain_boundaries",
+        "e_electronic",
+        "equilibrium_reaction_energy_per_atom",
+        "composition",
+        "universal_anisotropy",
+        "uncorrected_energy_per_atom",
+        "surface_anisotropy",
+        "has_props",
+        "phonon_IDs",
+        "total_magnetization_normalized_formula_units",
+        "database_IDs",
+        "efermi",
+        "weighted_work_function",
+        "decomposes_to",
+        "formula_anonymous",
+        "weighted_surface_energy_EV_PER_ANG2",
+        "xas",
+        "task_ids",
+        "total_magnetization_normalized_vol",
+        "num_unique_magnetic_sites"
+      ],
+      "unavailable_fields": []
+    },
+    {
+      "elements": [
+        "C",
+        "Mo"
+      ],
+      "total_magnetization": 0.0,
+      "chemsys": "C-Mo",
+      "formula_pretty": "Mo2C",
+      "structure": {
+        "@module": "pymatgen.core.structure",
+        "@class": "Structure",
+        "charge": 0.0,
+        "lattice": {
+          "matrix": [
+            [
+              4.7285431,
+              -0.0,
+              0.0
+            ],
+            [
+              0.0,
+              5.20975702,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              6.05260249
+            ]
+          ],
+          "pbc": [
+            true,
+            true,
+            true
+          ],
+          "a": 4.7285431,
+          "b": 5.20975702,
+          "c": 6.05260249,
+          "alpha": 90.0,
+          "beta": 90.0,
+          "gamma": 90.0,
+          "volume": 149.10320288570614
+        },
+        "properties": {},
+        "sites": [
+          {
+            "species": [
+              {
+                "element": "Mo",
+                "occu": 1.0
+              }
+            ],
+            "abc": [
+              0.24554849,
+              0.07950887,
+              0.12202364
+            ],
+            "properties": {},
+            "label": "Mo",
+            "xyz": [
+              1.161086618104919,
+              0.41422189363476736,
+              0.7385605873028636
+            ]
+          },
+          {
+            "species": [
+              {
+                "element": "Mo",
+                "occu": 1.0
+              }
+            ],
+            "abc": [
+              0.74554849,
+              0.92049113,
+              0.37797636
+            ],
+            "properties": {},
+            "label": "Mo",
+            "xyz": [
+              3.5253581681049195,
+              4.795535126365232,
+              2.2877406576971366
+            ]
+          },
+          {
+            "species": [
+              {
+                "element": "Mo",
+                "occu": 1.0
+              }
+            ],
+            "abc": [
+              0.25445151,
+              0.57950887,
+              0.37797636
+            ],
+            "properties": {},
+            "label": "Mo",
+            "xyz": [
+              1.2031849318950811,
+              3.019100403634767,
+              2.2877406576971366
+            ]
+          },
+          {
+            "species": [
+              {
+                "element": "Mo",
+                "occu": 1.0
+              }
+            ],
+            "abc": [
+              0.75445151,
+              0.42049113,
+              0.12202364
+            ],
+            "properties": {},
+            "label": "Mo",
+            "xyz": [
+              3.567456481895081,
+              2.1906566163652323,
+              0.7385605873028636
+            ]
+          },
+          {
+            "species": [
+              {
+                "element": "Mo",
+                "occu": 1.0
+              }
+            ],
+            "abc": [
+              0.24554849,
+              0.57950887,
+              0.87797636
+            ],
+            "properties": {},
+            "label": "Mo",
+            "xyz": [
+              1.161086618104919,
+              3.019100403634767,
+              5.314041902697136
+            ]
+          },
+          {
+            "species": [
+              {
+                "element": "Mo",
+                "occu": 1.0
+              }
+            ],
+            "abc": [
+              0.74554849,
+              0.42049113,
+              0.62202364
+            ],
+            "properties": {},
+            "label": "Mo",
+            "xyz": [
+              3.5253581681049195,
+              2.1906566163652323,
+              3.7648618323028633
+            ]
+          },
+          {
+            "species": [
+              {
+                "element": "Mo",
+                "occu": 1.0
+              }
+            ],
+            "abc": [
+              0.25445151,
+              0.07950887,
+              0.62202364
+            ],
+            "properties": {},
+            "label": "Mo",
+            "xyz": [
+              1.2031849318950811,
+              0.41422189363476736,
+              3.7648618323028633
+            ]
+          },
+          {
+            "species": [
+              {
+                "element": "Mo",
+                "occu": 1.0
+              }
+            ],
+            "abc": [
+              0.75445151,
+              0.92049113,
+              0.87797636
+            ],
+            "properties": {},
+            "label": "Mo",
+            "xyz": [
+              3.567456481895081,
+              4.795535126365232,
+              5.314041902697136
+            ]
+          },
+          {
+            "species": [
+              {
+                "element": "C",
+                "occu": 1.0
+              }
+            ],
+            "abc": [
+              0.5,
+              0.75,
+              0.1225193
+            ],
+            "properties": {},
+            "label": "C",
+            "xyz": [
+              2.36427155,
+              3.9073177649999997,
+              0.741560620253057
+            ]
+          },
+          {
+            "species": [
+              {
+                "element": "C",
+                "occu": 1.0
+              }
+            ],
+            "abc": [
+              0.0,
+              0.25,
+              0.3774807
+            ],
+            "properties": {},
+            "label": "C",
+            "xyz": [
+              0.0,
+              1.302439255,
+              2.284740624746943
+            ]
+          },
+          {
+            "species": [
+              {
+                "element": "C",
+                "occu": 1.0
+              }
+            ],
+            "abc": [
+              0.5,
+              0.25,
+              0.8774807
+            ],
+            "properties": {},
+            "label": "C",
+            "xyz": [
+              2.36427155,
+              1.302439255,
+              5.311041869746943
+            ]
+          },
+          {
+            "species": [
+              {
+                "element": "C",
+                "occu": 1.0
+              }
+            ],
+            "abc": [
+              0.0,
+              0.75,
+              0.6225193
+            ],
+            "properties": {},
+            "label": "C",
+            "xyz": [
+              0.0,
+              3.9073177649999997,
+              3.767861865253057
+            ]
+          }
+        ]
+      },
+      "formation_energy_per_atom": -0.13904961666666557,
+      "band_gap": 0.0,
+      "density": 9.082795448706058,
+      "is_stable": true,
+      "energy_above_hull": 0.0,
+      "deprecated": false,
+      "nsites": 12,
+      "density_atomic": 12.425266907142179,
+      "is_magnetic": false,
+      "material_id": "mp-1552",
+      "bulk_modulus": {
+        "voigt": 295.279,
+        "reuss": 295.143,
+        "vrh": 295.211
+      },
+      "theoretical": false,
+      "symmetry": {
+        "crystal_system": "Orthorhombic",
+        "symbol": "Pbcn",
+        "hall": "-P 2n 2ab",
+        "number": 60,
+        "point_group": "mmm",
+        "symprec": 0.1,
+        "angle_tolerance": 5.0,
+        "version": "2.7.0"
+      },
+      "is_gap_direct": false,
+      "is_metal": true,
+      "shear_modulus": {
+        "voigt": 153.945,
+        "reuss": 149.714,
+        "vrh": 151.829
+      },
+      "volume": 149.10320288570614,
+      "nelements": 2,
+      "fields_not_requested": [
+        "num_magnetic_sites",
+        "n",
+        "ordering",
+        "warnings",
+        "types_of_magnetic_species",
+        "weighted_surface_energy",
+        "property_name",
+        "energy_per_atom",
+        "possible_species",
+        "vbm",
+        "origins",
+        "bandstructure",
+        "last_updated",
+        "e_ij_max",
+        "has_reconstructed",
+        "dos",
+        "builder_meta",
+        "dos_energy_down",
+        "e_total",
+        "shape_factor",
+        "composition_reduced",
+        "dos_energy_up",
+        "prop_origins",
+        "cbm",
+        "deprecation_reasons",
+        "e_ionic",
+        "homogeneous_poisson",
+        "grain_boundaries",
+        "e_electronic",
+        "equilibrium_reaction_energy_per_atom",
+        "composition",
+        "universal_anisotropy",
+        "uncorrected_energy_per_atom",
+        "surface_anisotropy",
+        "has_props",
+        "phonon_IDs",
+        "total_magnetization_normalized_formula_units",
+        "database_IDs",
+        "efermi",
+        "weighted_work_function",
+        "decomposes_to",
+        "formula_anonymous",
+        "weighted_surface_energy_EV_PER_ANG2",
+        "xas",
+        "task_ids",
+        "total_magnetization_normalized_vol",
+        "num_unique_magnetic_sites"
+      ],
+      "unavailable_fields": []
+    },
+    {
+      "elements": [
+        "C",
+        "Nb"
+      ],
+      "total_magnetization": 0.0,
+      "chemsys": "C-Nb",
+      "formula_pretty": "NbC",
+      "structure": {
+        "@module": "pymatgen.core.structure",
+        "@class": "Structure",
+        "charge": 0.0,
+        "lattice": {
+          "matrix": [
+            [
+              2.7606308,
+              -0.0,
+              1.59385076
+            ],
+            [
+              0.92020993,
+              2.60274746,
+              1.59385076
+            ],
+            [
+              -0.0,
+              -0.0,
+              3.18770151
+            ]
+          ],
+          "pbc": [
+            true,
+            true,
+            true
+          ],
+          "a": 3.1877017832697616,
+          "b": 3.187701507506566,
+          "c": 3.18770151,
+          "alpha": 59.999999870351886,
+          "beta": 60.000002732028925,
+          "gamma": 60.00000501092556,
+          "volume": 22.904351953249126
+        },
+        "properties": {},
+        "sites": [
+          {
+            "species": [
+              {
+                "element": "Nb",
+                "occu": 1.0
+              }
+            ],
+            "abc": [
+              -0.0,
+              0.0,
+              -0.0
+            ],
+            "properties": {},
+            "label": "Nb",
+            "xyz": [
+              0.0,
+              0.0,
+              0.0
+            ]
+          },
+          {
+            "species": [
+              {
+                "element": "C",
+                "occu": 1.0
+              }
+            ],
+            "abc": [
+              0.5,
+              0.5,
+              0.5
+            ],
+            "properties": {},
+            "label": "C",
+            "xyz": [
+              1.840420365,
+              1.30137373,
+              3.187701515
+            ]
+          }
+        ]
+      },
+      "formation_energy_per_atom": -0.5358045699999998,
+      "band_gap": 0.0,
+      "density": 7.606367152085744,
+      "is_stable": false,
+      "energy_above_hull": 0.02983855666667168,
+      "deprecated": false,
+      "nsites": 2,
+      "density_atomic": 11.452175976624563,
+      "is_magnetic": false,
+      "material_id": "mp-910",
+      "bulk_modulus": {
+        "voigt": 296.238,
+        "reuss": 296.238,
+        "vrh": 296.238
+      },
+      "theoretical": false,
+      "symmetry": {
+        "crystal_system": "Cubic",
+        "symbol": "Fm-3m",
+        "hall": "-F 4 2 3",
+        "number": 225,
+        "point_group": "m-3m",
+        "symprec": 0.1,
+        "angle_tolerance": 5.0,
+        "version": "2.7.0"
+      },
+      "is_gap_direct": false,
+      "is_metal": true,
+      "shear_modulus": {
+        "voigt": 184.28,
+        "reuss": 177.682,
+        "vrh": 180.981
+      },
+      "volume": 22.904351953249126,
+      "nelements": 2,
+      "fields_not_requested": [
+        "num_magnetic_sites",
+        "n",
+        "ordering",
+        "warnings",
+        "types_of_magnetic_species",
+        "weighted_surface_energy",
+        "property_name",
+        "energy_per_atom",
+        "possible_species",
+        "vbm",
+        "origins",
+        "bandstructure",
+        "last_updated",
+        "e_ij_max",
+        "has_reconstructed",
+        "dos",
+        "builder_meta",
+        "dos_energy_down",
+        "e_total",
+        "shape_factor",
+        "composition_reduced",
+        "dos_energy_up",
+        "prop_origins",
+        "cbm",
+        "deprecation_reasons",
+        "e_ionic",
+        "homogeneous_poisson",
+        "grain_boundaries",
+        "e_electronic",
+        "equilibrium_reaction_energy_per_atom",
+        "composition",
+        "universal_anisotropy",
+        "uncorrected_energy_per_atom",
+        "surface_anisotropy",
+        "has_props",
+        "phonon_IDs",
+        "total_magnetization_normalized_formula_units",
+        "database_IDs",
+        "efermi",
+        "weighted_work_function",
+        "decomposes_to",
+        "formula_anonymous",
+        "weighted_surface_energy_EV_PER_ANG2",
+        "xas",
+        "task_ids",
+        "total_magnetization_normalized_vol",
+        "num_unique_magnetic_sites"
+      ],
+      "unavailable_fields": []
+    },
+    {
+      "elements": [
+        "C",
+        "Si"
+      ],
+      "total_magnetization": 0.0,
+      "chemsys": "C-Si",
       "formula_pretty": "SiC",
       "structure": {
         "@module": "pymatgen.core.structure",
@@ -175,32 +2236,22 @@
           }
         ]
       },
-      "is_metal": false,
-      "elements": [
-        "C",
-        "Si"
-      ],
-      "shear_modulus": {
-        "voigt": 189.593,
-        "reuss": 183.37,
-        "vrh": 186.481
-      },
+      "formation_energy_per_atom": -0.3018005825000003,
+      "band_gap": 2.3028999999999993,
+      "density": 3.2262559563541067,
+      "is_stable": false,
+      "energy_above_hull": 0.004145862368421405,
+      "deprecated": false,
+      "nsites": 4,
+      "density_atomic": 10.318664655868094,
+      "is_magnetic": false,
+      "material_id": "mp-7140",
       "bulk_modulus": {
         "voigt": 213.573,
         "reuss": 213.553,
         "vrh": 213.563
       },
-      "density": 3.2262559563541067,
-      "total_magnetization": 0.0,
-      "nelements": 2,
-      "is_stable": false,
-      "is_magnetic": false,
-      "is_gap_direct": false,
-      "volume": 41.27465862347238,
-      "material_id": "mp-7140",
-      "formation_energy_per_atom": -0.3018005825000003,
       "theoretical": false,
-      "band_gap": 2.3028999999999993,
       "symmetry": {
         "crystal_system": "Hexagonal",
         "symbol": "P6_3mc",
@@ -211,63 +2262,73 @@
         "angle_tolerance": 5.0,
         "version": "2.7.0"
       },
-      "chemsys": "C-Si",
-      "deprecated": false,
-      "nsites": 4,
-      "energy_above_hull": 0.004145862368421405,
+      "is_gap_direct": false,
+      "is_metal": false,
+      "shear_modulus": {
+        "voigt": 189.593,
+        "reuss": 183.37,
+        "vrh": 186.481
+      },
+      "volume": 41.27465862347238,
+      "nelements": 2,
       "fields_not_requested": [
-        "vbm",
-        "bandstructure",
+        "num_magnetic_sites",
+        "n",
         "ordering",
-        "cbm",
-        "total_magnetization_normalized_vol",
+        "warnings",
+        "types_of_magnetic_species",
+        "weighted_surface_energy",
+        "property_name",
+        "energy_per_atom",
+        "possible_species",
+        "vbm",
+        "origins",
+        "bandstructure",
+        "last_updated",
+        "e_ij_max",
+        "has_reconstructed",
+        "dos",
+        "builder_meta",
+        "dos_energy_down",
+        "e_total",
         "shape_factor",
-        "uncorrected_energy_per_atom",
-        "has_props",
+        "composition_reduced",
+        "dos_energy_up",
+        "prop_origins",
+        "cbm",
+        "deprecation_reasons",
+        "e_ionic",
+        "homogeneous_poisson",
         "grain_boundaries",
         "e_electronic",
-        "energy_per_atom",
-        "universal_anisotropy",
-        "deprecation_reasons",
-        "database_IDs",
-        "xas",
-        "dos_energy_up",
-        "num_unique_magnetic_sites",
-        "property_name",
-        "composition_reduced",
-        "weighted_surface_energy_EV_PER_ANG2",
-        "formula_anonymous",
-        "weighted_work_function",
-        "homogeneous_poisson",
-        "last_updated",
-        "n",
-        "e_total",
-        "e_ij_max",
-        "weighted_surface_energy",
-        "possible_species",
-        "builder_meta",
-        "total_magnetization_normalized_formula_units",
-        "origins",
-        "types_of_magnetic_species",
-        "num_magnetic_sites",
-        "prop_origins",
         "equilibrium_reaction_energy_per_atom",
-        "phonon_IDs",
-        "dos_energy_down",
-        "efermi",
-        "decomposes_to",
-        "has_reconstructed",
-        "surface_anisotropy",
-        "task_ids",
-        "dos",
         "composition",
-        "e_ionic",
-        "warnings"
+        "universal_anisotropy",
+        "uncorrected_energy_per_atom",
+        "surface_anisotropy",
+        "has_props",
+        "phonon_IDs",
+        "total_magnetization_normalized_formula_units",
+        "database_IDs",
+        "efermi",
+        "weighted_work_function",
+        "decomposes_to",
+        "formula_anonymous",
+        "weighted_surface_energy_EV_PER_ANG2",
+        "xas",
+        "task_ids",
+        "total_magnetization_normalized_vol",
+        "num_unique_magnetic_sites"
       ],
       "unavailable_fields": []
     },
     {
-      "density_atomic": 10.313813885735785,
+      "elements": [
+        "C",
+        "Si"
+      ],
+      "total_magnetization": 0.0,
+      "chemsys": "C-Si",
       "formula_pretty": "SiC",
       "structure": {
         "@module": "pymatgen.core.structure",
@@ -548,32 +2609,22 @@
           }
         ]
       },
-      "is_metal": false,
-      "elements": [
-        "C",
-        "Si"
-      ],
-      "shear_modulus": {
-        "voigt": 190.376,
-        "reuss": 186.016,
-        "vrh": 188.196
-      },
+      "formation_energy_per_atom": -0.30593879583333344,
+      "band_gap": 2.0223999999999993,
+      "density": 3.2277733219189355,
+      "is_stable": false,
+      "energy_above_hull": 7.649035088874712e-06,
+      "deprecated": false,
+      "nsites": 12,
+      "density_atomic": 10.313813885735785,
+      "is_magnetic": false,
+      "material_id": "mp-7631",
       "bulk_modulus": {
         "voigt": 213.12,
         "reuss": 213.118,
         "vrh": 213.119
       },
-      "density": 3.2277733219189355,
-      "total_magnetization": 0.0,
-      "nelements": 2,
-      "is_stable": false,
-      "is_magnetic": false,
-      "is_gap_direct": false,
-      "volume": 123.76576662882943,
-      "material_id": "mp-7631",
-      "formation_energy_per_atom": -0.30593879583333344,
       "theoretical": false,
-      "band_gap": 2.0223999999999993,
       "symmetry": {
         "crystal_system": "Hexagonal",
         "symbol": "P6_3mc",
@@ -584,63 +2635,73 @@
         "angle_tolerance": 5.0,
         "version": "2.7.0"
       },
-      "chemsys": "C-Si",
-      "deprecated": false,
-      "nsites": 12,
-      "energy_above_hull": 7.649035088874712e-06,
+      "is_gap_direct": false,
+      "is_metal": false,
+      "shear_modulus": {
+        "voigt": 190.376,
+        "reuss": 186.016,
+        "vrh": 188.196
+      },
+      "volume": 123.76576662882943,
+      "nelements": 2,
       "fields_not_requested": [
-        "vbm",
-        "bandstructure",
+        "num_magnetic_sites",
+        "n",
         "ordering",
-        "cbm",
-        "total_magnetization_normalized_vol",
+        "warnings",
+        "types_of_magnetic_species",
+        "weighted_surface_energy",
+        "property_name",
+        "energy_per_atom",
+        "possible_species",
+        "vbm",
+        "origins",
+        "bandstructure",
+        "last_updated",
+        "e_ij_max",
+        "has_reconstructed",
+        "dos",
+        "builder_meta",
+        "dos_energy_down",
+        "e_total",
         "shape_factor",
-        "uncorrected_energy_per_atom",
-        "has_props",
+        "composition_reduced",
+        "dos_energy_up",
+        "prop_origins",
+        "cbm",
+        "deprecation_reasons",
+        "e_ionic",
+        "homogeneous_poisson",
         "grain_boundaries",
         "e_electronic",
-        "energy_per_atom",
-        "universal_anisotropy",
-        "deprecation_reasons",
-        "database_IDs",
-        "xas",
-        "dos_energy_up",
-        "num_unique_magnetic_sites",
-        "property_name",
-        "composition_reduced",
-        "weighted_surface_energy_EV_PER_ANG2",
-        "formula_anonymous",
-        "weighted_work_function",
-        "homogeneous_poisson",
-        "last_updated",
-        "n",
-        "e_total",
-        "e_ij_max",
-        "weighted_surface_energy",
-        "possible_species",
-        "builder_meta",
-        "total_magnetization_normalized_formula_units",
-        "origins",
-        "types_of_magnetic_species",
-        "num_magnetic_sites",
-        "prop_origins",
         "equilibrium_reaction_energy_per_atom",
-        "phonon_IDs",
-        "dos_energy_down",
-        "efermi",
-        "decomposes_to",
-        "has_reconstructed",
-        "surface_anisotropy",
-        "task_ids",
-        "dos",
         "composition",
-        "e_ionic",
-        "warnings"
+        "universal_anisotropy",
+        "uncorrected_energy_per_atom",
+        "surface_anisotropy",
+        "has_props",
+        "phonon_IDs",
+        "total_magnetization_normalized_formula_units",
+        "database_IDs",
+        "efermi",
+        "weighted_work_function",
+        "decomposes_to",
+        "formula_anonymous",
+        "weighted_surface_energy_EV_PER_ANG2",
+        "xas",
+        "task_ids",
+        "total_magnetization_normalized_vol",
+        "num_unique_magnetic_sites"
       ],
       "unavailable_fields": []
     },
     {
-      "density_atomic": 10.317471230182832,
+      "elements": [
+        "C",
+        "Si"
+      ],
+      "total_magnetization": 0.0,
+      "chemsys": "C-Si",
       "formula_pretty": "SiC",
       "structure": {
         "@module": "pymatgen.core.structure",
@@ -721,32 +2782,22 @@
           }
         ]
       },
-      "is_metal": false,
-      "elements": [
-        "C",
-        "Si"
-      ],
-      "shear_modulus": {
-        "voigt": 196.035,
-        "reuss": 178.458,
-        "vrh": 187.246
-      },
+      "formation_energy_per_atom": -0.3057778925000001,
+      "band_gap": 1.3709999999999996,
+      "density": 3.2266291385651007,
+      "is_stable": false,
+      "energy_above_hull": 0.00016855236842161503,
+      "deprecated": false,
+      "nsites": 2,
+      "density_atomic": 10.317471230182832,
+      "is_magnetic": false,
+      "material_id": "mp-8062",
       "bulk_modulus": {
         "voigt": 212.682,
         "reuss": 212.682,
         "vrh": 212.682
       },
-      "density": 3.2266291385651007,
-      "total_magnetization": 0.0,
-      "nelements": 2,
-      "is_stable": false,
-      "is_magnetic": false,
-      "is_gap_direct": false,
-      "volume": 20.634942460365664,
-      "material_id": "mp-8062",
-      "formation_energy_per_atom": -0.3057778925000001,
       "theoretical": false,
-      "band_gap": 1.3709999999999996,
       "symmetry": {
         "crystal_system": "Cubic",
         "symbol": "F-43m",
@@ -757,63 +2808,73 @@
         "angle_tolerance": 5.0,
         "version": "2.7.0"
       },
-      "chemsys": "C-Si",
-      "deprecated": false,
-      "nsites": 2,
-      "energy_above_hull": 0.00016855236842161503,
+      "is_gap_direct": false,
+      "is_metal": false,
+      "shear_modulus": {
+        "voigt": 196.035,
+        "reuss": 178.458,
+        "vrh": 187.246
+      },
+      "volume": 20.634942460365664,
+      "nelements": 2,
       "fields_not_requested": [
-        "vbm",
-        "bandstructure",
+        "num_magnetic_sites",
+        "n",
         "ordering",
-        "cbm",
-        "total_magnetization_normalized_vol",
+        "warnings",
+        "types_of_magnetic_species",
+        "weighted_surface_energy",
+        "property_name",
+        "energy_per_atom",
+        "possible_species",
+        "vbm",
+        "origins",
+        "bandstructure",
+        "last_updated",
+        "e_ij_max",
+        "has_reconstructed",
+        "dos",
+        "builder_meta",
+        "dos_energy_down",
+        "e_total",
         "shape_factor",
-        "uncorrected_energy_per_atom",
-        "has_props",
+        "composition_reduced",
+        "dos_energy_up",
+        "prop_origins",
+        "cbm",
+        "deprecation_reasons",
+        "e_ionic",
+        "homogeneous_poisson",
         "grain_boundaries",
         "e_electronic",
-        "energy_per_atom",
-        "universal_anisotropy",
-        "deprecation_reasons",
-        "database_IDs",
-        "xas",
-        "dos_energy_up",
-        "num_unique_magnetic_sites",
-        "property_name",
-        "composition_reduced",
-        "weighted_surface_energy_EV_PER_ANG2",
-        "formula_anonymous",
-        "weighted_work_function",
-        "homogeneous_poisson",
-        "last_updated",
-        "n",
-        "e_total",
-        "e_ij_max",
-        "weighted_surface_energy",
-        "possible_species",
-        "builder_meta",
-        "total_magnetization_normalized_formula_units",
-        "origins",
-        "types_of_magnetic_species",
-        "num_magnetic_sites",
-        "prop_origins",
         "equilibrium_reaction_energy_per_atom",
-        "phonon_IDs",
-        "dos_energy_down",
-        "efermi",
-        "decomposes_to",
-        "has_reconstructed",
-        "surface_anisotropy",
-        "task_ids",
-        "dos",
         "composition",
-        "e_ionic",
-        "warnings"
+        "universal_anisotropy",
+        "uncorrected_energy_per_atom",
+        "surface_anisotropy",
+        "has_props",
+        "phonon_IDs",
+        "total_magnetization_normalized_formula_units",
+        "database_IDs",
+        "efermi",
+        "weighted_work_function",
+        "decomposes_to",
+        "formula_anonymous",
+        "weighted_surface_energy_EV_PER_ANG2",
+        "xas",
+        "task_ids",
+        "total_magnetization_normalized_vol",
+        "num_unique_magnetic_sites"
       ],
       "unavailable_fields": []
     },
     {
-      "density_atomic": 10.31450266400326,
+      "elements": [
+        "C",
+        "Si"
+      ],
+      "total_magnetization": 0.0,
+      "chemsys": "C-Si",
       "formula_pretty": "SiC",
       "structure": {
         "@module": "pymatgen.core.structure",
@@ -1134,32 +3195,22 @@
           }
         ]
       },
-      "is_metal": false,
-      "elements": [
-        "C",
-        "Si"
-      ],
-      "shear_modulus": {
-        "voigt": 190.872,
-        "reuss": 186.127,
-        "vrh": 188.499
-      },
+      "formation_energy_per_atom": -0.305930113928572,
+      "band_gap": 1.8487999999999989,
+      "density": 3.2275577787959278,
+      "is_stable": false,
+      "energy_above_hull": 1.6330939850206505e-05,
+      "deprecated": false,
+      "nsites": 14,
+      "density_atomic": 10.31450266400326,
+      "is_magnetic": false,
+      "material_id": "mp-9947",
       "bulk_modulus": {
         "voigt": 213.129,
         "reuss": 213.081,
         "vrh": 213.105
       },
-      "density": 3.2275577787959278,
-      "total_magnetization": 0.0,
-      "nelements": 2,
-      "is_stable": false,
-      "is_magnetic": false,
-      "is_gap_direct": false,
-      "volume": 144.40303729604565,
-      "material_id": "mp-9947",
-      "formation_energy_per_atom": -0.305930113928572,
       "theoretical": false,
-      "band_gap": 1.8487999999999989,
       "symmetry": {
         "crystal_system": "Trigonal",
         "symbol": "R3m",
@@ -1170,63 +3221,73 @@
         "angle_tolerance": 5.0,
         "version": "2.7.0"
       },
-      "chemsys": "C-Si",
-      "deprecated": false,
-      "nsites": 14,
-      "energy_above_hull": 1.6330939850206505e-05,
+      "is_gap_direct": false,
+      "is_metal": false,
+      "shear_modulus": {
+        "voigt": 190.872,
+        "reuss": 186.127,
+        "vrh": 188.499
+      },
+      "volume": 144.40303729604565,
+      "nelements": 2,
       "fields_not_requested": [
-        "vbm",
-        "bandstructure",
+        "num_magnetic_sites",
+        "n",
         "ordering",
-        "cbm",
-        "total_magnetization_normalized_vol",
+        "warnings",
+        "types_of_magnetic_species",
+        "weighted_surface_energy",
+        "property_name",
+        "energy_per_atom",
+        "possible_species",
+        "vbm",
+        "origins",
+        "bandstructure",
+        "last_updated",
+        "e_ij_max",
+        "has_reconstructed",
+        "dos",
+        "builder_meta",
+        "dos_energy_down",
+        "e_total",
         "shape_factor",
-        "uncorrected_energy_per_atom",
-        "has_props",
+        "composition_reduced",
+        "dos_energy_up",
+        "prop_origins",
+        "cbm",
+        "deprecation_reasons",
+        "e_ionic",
+        "homogeneous_poisson",
         "grain_boundaries",
         "e_electronic",
-        "energy_per_atom",
-        "universal_anisotropy",
-        "deprecation_reasons",
-        "database_IDs",
-        "xas",
-        "dos_energy_up",
-        "num_unique_magnetic_sites",
-        "property_name",
-        "composition_reduced",
-        "weighted_surface_energy_EV_PER_ANG2",
-        "formula_anonymous",
-        "weighted_work_function",
-        "homogeneous_poisson",
-        "last_updated",
-        "n",
-        "e_total",
-        "e_ij_max",
-        "weighted_surface_energy",
-        "possible_species",
-        "builder_meta",
-        "total_magnetization_normalized_formula_units",
-        "origins",
-        "types_of_magnetic_species",
-        "num_magnetic_sites",
-        "prop_origins",
         "equilibrium_reaction_energy_per_atom",
-        "phonon_IDs",
-        "dos_energy_down",
-        "efermi",
-        "decomposes_to",
-        "has_reconstructed",
-        "surface_anisotropy",
-        "task_ids",
-        "dos",
         "composition",
-        "e_ionic",
-        "warnings"
+        "universal_anisotropy",
+        "uncorrected_energy_per_atom",
+        "surface_anisotropy",
+        "has_props",
+        "phonon_IDs",
+        "total_magnetization_normalized_formula_units",
+        "database_IDs",
+        "efermi",
+        "weighted_work_function",
+        "decomposes_to",
+        "formula_anonymous",
+        "weighted_surface_energy_EV_PER_ANG2",
+        "xas",
+        "task_ids",
+        "total_magnetization_normalized_vol",
+        "num_unique_magnetic_sites"
       ],
       "unavailable_fields": []
     },
     {
-      "density_atomic": 10.314205479150964,
+      "elements": [
+        "C",
+        "Si"
+      ],
+      "total_magnetization": 0.0,
+      "chemsys": "C-Si",
       "formula_pretty": "SiC",
       "structure": {
         "@module": "pymatgen.core.structure",
@@ -1467,24 +3528,18 @@
           }
         ]
       },
-      "is_metal": false,
-      "elements": [
-        "C",
-        "Si"
-      ],
-      "shear_modulus": null,
-      "bulk_modulus": null,
-      "density": 3.2276507749344776,
-      "total_magnetization": 0.0,
-      "nelements": 2,
-      "is_stable": false,
-      "is_magnetic": false,
-      "is_gap_direct": false,
-      "volume": 103.14205479150964,
-      "material_id": "mp-11713",
       "formation_energy_per_atom": -0.30585507849999943,
-      "theoretical": false,
       "band_gap": 1.9535,
+      "density": 3.2276507749344776,
+      "is_stable": false,
+      "energy_above_hull": 9.136636842121959e-05,
+      "deprecated": false,
+      "nsites": 10,
+      "density_atomic": 10.314205479150964,
+      "is_magnetic": false,
+      "material_id": "mp-11713",
+      "bulk_modulus": null,
+      "theoretical": false,
       "symmetry": {
         "crystal_system": "Trigonal",
         "symbol": "R3m",
@@ -1495,63 +3550,69 @@
         "angle_tolerance": 5.0,
         "version": "2.7.0"
       },
-      "chemsys": "C-Si",
-      "deprecated": false,
-      "nsites": 10,
-      "energy_above_hull": 9.136636842121959e-05,
+      "is_gap_direct": false,
+      "is_metal": false,
+      "shear_modulus": null,
+      "volume": 103.14205479150964,
+      "nelements": 2,
       "fields_not_requested": [
-        "vbm",
-        "bandstructure",
+        "num_magnetic_sites",
+        "n",
         "ordering",
-        "cbm",
-        "total_magnetization_normalized_vol",
+        "warnings",
+        "types_of_magnetic_species",
+        "weighted_surface_energy",
+        "property_name",
+        "energy_per_atom",
+        "possible_species",
+        "vbm",
+        "origins",
+        "bandstructure",
+        "last_updated",
+        "e_ij_max",
+        "has_reconstructed",
+        "dos",
+        "builder_meta",
+        "dos_energy_down",
+        "e_total",
         "shape_factor",
-        "uncorrected_energy_per_atom",
-        "has_props",
+        "composition_reduced",
+        "dos_energy_up",
+        "prop_origins",
+        "cbm",
+        "deprecation_reasons",
+        "e_ionic",
+        "homogeneous_poisson",
         "grain_boundaries",
         "e_electronic",
-        "energy_per_atom",
-        "universal_anisotropy",
-        "deprecation_reasons",
-        "database_IDs",
-        "xas",
-        "dos_energy_up",
-        "num_unique_magnetic_sites",
-        "property_name",
-        "composition_reduced",
-        "weighted_surface_energy_EV_PER_ANG2",
-        "formula_anonymous",
-        "weighted_work_function",
-        "homogeneous_poisson",
-        "last_updated",
-        "n",
-        "e_total",
-        "e_ij_max",
-        "weighted_surface_energy",
-        "possible_species",
-        "builder_meta",
-        "total_magnetization_normalized_formula_units",
-        "origins",
-        "types_of_magnetic_species",
-        "num_magnetic_sites",
-        "prop_origins",
         "equilibrium_reaction_energy_per_atom",
-        "phonon_IDs",
-        "dos_energy_down",
-        "efermi",
-        "decomposes_to",
-        "has_reconstructed",
-        "surface_anisotropy",
-        "task_ids",
-        "dos",
         "composition",
-        "e_ionic",
-        "warnings"
+        "universal_anisotropy",
+        "uncorrected_energy_per_atom",
+        "surface_anisotropy",
+        "has_props",
+        "phonon_IDs",
+        "total_magnetization_normalized_formula_units",
+        "database_IDs",
+        "efermi",
+        "weighted_work_function",
+        "decomposes_to",
+        "formula_anonymous",
+        "weighted_surface_energy_EV_PER_ANG2",
+        "xas",
+        "task_ids",
+        "total_magnetization_normalized_vol",
+        "num_unique_magnetic_sites"
       ],
       "unavailable_fields": []
     },
     {
-      "density_atomic": 10.31298352272744,
+      "elements": [
+        "C",
+        "Si"
+      ],
+      "total_magnetization": 0.0,
+      "chemsys": "C-Si",
       "formula_pretty": "SiC",
       "structure": {
         "@module": "pymatgen.core.structure",
@@ -1752,32 +3813,22 @@
           }
         ]
       },
-      "is_metal": false,
-      "elements": [
-        "C",
-        "Si"
-      ],
-      "shear_modulus": {
-        "voigt": 191.194,
-        "reuss": 186.221,
-        "vrh": 188.708
-      },
+      "formation_energy_per_atom": -0.3056454737499994,
+      "band_gap": 2.2202,
+      "density": 3.228033210200531,
+      "is_stable": false,
+      "energy_above_hull": 0.0003009711184223107,
+      "deprecated": false,
+      "nsites": 8,
+      "density_atomic": 10.31298352272744,
+      "is_magnetic": false,
+      "material_id": "mp-11714",
       "bulk_modulus": {
         "voigt": 213.334,
         "reuss": 213.328,
         "vrh": 213.331
       },
-      "density": 3.228033210200531,
-      "total_magnetization": 0.0,
-      "nelements": 2,
-      "is_stable": false,
-      "is_magnetic": false,
-      "is_gap_direct": false,
-      "volume": 82.50386818181951,
-      "material_id": "mp-11714",
-      "formation_energy_per_atom": -0.3056454737499994,
       "theoretical": true,
-      "band_gap": 2.2202,
       "symmetry": {
         "crystal_system": "Hexagonal",
         "symbol": "P6_3mc",
@@ -1788,63 +3839,73 @@
         "angle_tolerance": 5.0,
         "version": "2.7.0"
       },
-      "chemsys": "C-Si",
-      "deprecated": false,
-      "nsites": 8,
-      "energy_above_hull": 0.0003009711184223107,
+      "is_gap_direct": false,
+      "is_metal": false,
+      "shear_modulus": {
+        "voigt": 191.194,
+        "reuss": 186.221,
+        "vrh": 188.708
+      },
+      "volume": 82.50386818181951,
+      "nelements": 2,
       "fields_not_requested": [
-        "vbm",
-        "bandstructure",
+        "num_magnetic_sites",
+        "n",
         "ordering",
-        "cbm",
-        "total_magnetization_normalized_vol",
+        "warnings",
+        "types_of_magnetic_species",
+        "weighted_surface_energy",
+        "property_name",
+        "energy_per_atom",
+        "possible_species",
+        "vbm",
+        "origins",
+        "bandstructure",
+        "last_updated",
+        "e_ij_max",
+        "has_reconstructed",
+        "dos",
+        "builder_meta",
+        "dos_energy_down",
+        "e_total",
         "shape_factor",
-        "uncorrected_energy_per_atom",
-        "has_props",
+        "composition_reduced",
+        "dos_energy_up",
+        "prop_origins",
+        "cbm",
+        "deprecation_reasons",
+        "e_ionic",
+        "homogeneous_poisson",
         "grain_boundaries",
         "e_electronic",
-        "energy_per_atom",
-        "universal_anisotropy",
-        "deprecation_reasons",
-        "database_IDs",
-        "xas",
-        "dos_energy_up",
-        "num_unique_magnetic_sites",
-        "property_name",
-        "composition_reduced",
-        "weighted_surface_energy_EV_PER_ANG2",
-        "formula_anonymous",
-        "weighted_work_function",
-        "homogeneous_poisson",
-        "last_updated",
-        "n",
-        "e_total",
-        "e_ij_max",
-        "weighted_surface_energy",
-        "possible_species",
-        "builder_meta",
-        "total_magnetization_normalized_formula_units",
-        "origins",
-        "types_of_magnetic_species",
-        "num_magnetic_sites",
-        "prop_origins",
         "equilibrium_reaction_energy_per_atom",
-        "phonon_IDs",
-        "dos_energy_down",
-        "efermi",
-        "decomposes_to",
-        "has_reconstructed",
-        "surface_anisotropy",
-        "task_ids",
-        "dos",
         "composition",
-        "e_ionic",
-        "warnings"
+        "universal_anisotropy",
+        "uncorrected_energy_per_atom",
+        "surface_anisotropy",
+        "has_props",
+        "phonon_IDs",
+        "total_magnetization_normalized_formula_units",
+        "database_IDs",
+        "efermi",
+        "weighted_work_function",
+        "decomposes_to",
+        "formula_anonymous",
+        "weighted_surface_energy_EV_PER_ANG2",
+        "xas",
+        "task_ids",
+        "total_magnetization_normalized_vol",
+        "num_unique_magnetic_sites"
       ],
       "unavailable_fields": []
     },
     {
-      "density_atomic": 10.31494891715426,
+      "elements": [
+        "C",
+        "Si"
+      ],
+      "total_magnetization": 0.0,
+      "chemsys": "C-Si",
       "formula_pretty": "SiC",
       "structure": {
         "@module": "pymatgen.core.structure",
@@ -2205,32 +4266,22 @@
           }
         ]
       },
-      "is_metal": false,
-      "elements": [
-        "C",
-        "Si"
-      ],
-      "shear_modulus": {
-        "voigt": 191.841,
-        "reuss": 187.57,
-        "vrh": 189.705
-      },
+      "formation_energy_per_atom": -0.30588341312500056,
+      "band_gap": 1.7771000000000008,
+      "density": 3.2274181457409905,
+      "is_stable": false,
+      "energy_above_hull": 6.303174342114914e-05,
+      "deprecated": false,
+      "nsites": 16,
+      "density_atomic": 10.31494891715426,
+      "is_magnetic": false,
+      "material_id": "mp-567505",
       "bulk_modulus": {
         "voigt": 213.06,
         "reuss": 213.058,
         "vrh": 213.059
       },
-      "density": 3.2274181457409905,
-      "total_magnetization": 0.0,
-      "nelements": 2,
-      "is_stable": false,
-      "is_magnetic": false,
-      "is_gap_direct": false,
-      "volume": 165.03918267446815,
-      "material_id": "mp-567505",
-      "formation_energy_per_atom": -0.30588341312500056,
       "theoretical": false,
-      "band_gap": 1.7771000000000008,
       "symmetry": {
         "crystal_system": "Hexagonal",
         "symbol": "P6_3mc",
@@ -2241,63 +4292,73 @@
         "angle_tolerance": 5.0,
         "version": "2.7.0"
       },
-      "chemsys": "C-Si",
-      "deprecated": false,
-      "nsites": 16,
-      "energy_above_hull": 6.303174342114914e-05,
+      "is_gap_direct": false,
+      "is_metal": false,
+      "shear_modulus": {
+        "voigt": 191.841,
+        "reuss": 187.57,
+        "vrh": 189.705
+      },
+      "volume": 165.03918267446815,
+      "nelements": 2,
       "fields_not_requested": [
-        "vbm",
-        "bandstructure",
+        "num_magnetic_sites",
+        "n",
         "ordering",
-        "cbm",
-        "total_magnetization_normalized_vol",
+        "warnings",
+        "types_of_magnetic_species",
+        "weighted_surface_energy",
+        "property_name",
+        "energy_per_atom",
+        "possible_species",
+        "vbm",
+        "origins",
+        "bandstructure",
+        "last_updated",
+        "e_ij_max",
+        "has_reconstructed",
+        "dos",
+        "builder_meta",
+        "dos_energy_down",
+        "e_total",
         "shape_factor",
-        "uncorrected_energy_per_atom",
-        "has_props",
+        "composition_reduced",
+        "dos_energy_up",
+        "prop_origins",
+        "cbm",
+        "deprecation_reasons",
+        "e_ionic",
+        "homogeneous_poisson",
         "grain_boundaries",
         "e_electronic",
-        "energy_per_atom",
-        "universal_anisotropy",
-        "deprecation_reasons",
-        "database_IDs",
-        "xas",
-        "dos_energy_up",
-        "num_unique_magnetic_sites",
-        "property_name",
-        "composition_reduced",
-        "weighted_surface_energy_EV_PER_ANG2",
-        "formula_anonymous",
-        "weighted_work_function",
-        "homogeneous_poisson",
-        "last_updated",
-        "n",
-        "e_total",
-        "e_ij_max",
-        "weighted_surface_energy",
-        "possible_species",
-        "builder_meta",
-        "total_magnetization_normalized_formula_units",
-        "origins",
-        "types_of_magnetic_species",
-        "num_magnetic_sites",
-        "prop_origins",
         "equilibrium_reaction_energy_per_atom",
-        "phonon_IDs",
-        "dos_energy_down",
-        "efermi",
-        "decomposes_to",
-        "has_reconstructed",
-        "surface_anisotropy",
-        "task_ids",
-        "dos",
         "composition",
-        "e_ionic",
-        "warnings"
+        "universal_anisotropy",
+        "uncorrected_energy_per_atom",
+        "surface_anisotropy",
+        "has_props",
+        "phonon_IDs",
+        "total_magnetization_normalized_formula_units",
+        "database_IDs",
+        "efermi",
+        "weighted_work_function",
+        "decomposes_to",
+        "formula_anonymous",
+        "weighted_surface_energy_EV_PER_ANG2",
+        "xas",
+        "task_ids",
+        "total_magnetization_normalized_vol",
+        "num_unique_magnetic_sites"
       ],
       "unavailable_fields": []
     },
     {
-      "density_atomic": 10.314469947607517,
+      "elements": [
+        "C",
+        "Si"
+      ],
+      "total_magnetization": 0.0,
+      "chemsys": "C-Si",
       "formula_pretty": "SiC",
       "structure": {
         "@module": "pymatgen.core.structure",
@@ -2978,32 +5039,22 @@
           }
         ]
       },
-      "is_metal": false,
-      "elements": [
-        "C",
-        "Si"
-      ],
-      "shear_modulus": {
-        "voigt": 189.347,
-        "reuss": 184.929,
-        "vrh": 187.138
-      },
+      "formation_energy_per_atom": -0.30589417468750035,
+      "band_gap": 1.970600000000001,
+      "density": 3.227568016264078,
+      "is_stable": false,
+      "energy_above_hull": 5.227018092135438e-05,
+      "deprecated": false,
+      "nsites": 32,
+      "density_atomic": 10.314469947607517,
+      "is_magnetic": false,
+      "material_id": "mp-567551",
       "bulk_modulus": {
         "voigt": 213.191,
         "reuss": 213.186,
         "vrh": 213.188
       },
-      "density": 3.227568016264078,
-      "total_magnetization": 0.0,
-      "nelements": 2,
-      "is_stable": false,
-      "is_magnetic": false,
-      "is_gap_direct": false,
-      "volume": 330.06303832344054,
-      "material_id": "mp-567551",
-      "formation_energy_per_atom": -0.30589417468750035,
       "theoretical": false,
-      "band_gap": 1.970600000000001,
       "symmetry": {
         "crystal_system": "Hexagonal",
         "symbol": "P6_3mc",
@@ -3014,63 +5065,73 @@
         "angle_tolerance": 5.0,
         "version": "2.7.0"
       },
-      "chemsys": "C-Si",
-      "deprecated": false,
-      "nsites": 32,
-      "energy_above_hull": 5.227018092135438e-05,
+      "is_gap_direct": false,
+      "is_metal": false,
+      "shear_modulus": {
+        "voigt": 189.347,
+        "reuss": 184.929,
+        "vrh": 187.138
+      },
+      "volume": 330.06303832344054,
+      "nelements": 2,
       "fields_not_requested": [
-        "vbm",
-        "bandstructure",
+        "num_magnetic_sites",
+        "n",
         "ordering",
-        "cbm",
-        "total_magnetization_normalized_vol",
+        "warnings",
+        "types_of_magnetic_species",
+        "weighted_surface_energy",
+        "property_name",
+        "energy_per_atom",
+        "possible_species",
+        "vbm",
+        "origins",
+        "bandstructure",
+        "last_updated",
+        "e_ij_max",
+        "has_reconstructed",
+        "dos",
+        "builder_meta",
+        "dos_energy_down",
+        "e_total",
         "shape_factor",
-        "uncorrected_energy_per_atom",
-        "has_props",
+        "composition_reduced",
+        "dos_energy_up",
+        "prop_origins",
+        "cbm",
+        "deprecation_reasons",
+        "e_ionic",
+        "homogeneous_poisson",
         "grain_boundaries",
         "e_electronic",
-        "energy_per_atom",
-        "universal_anisotropy",
-        "deprecation_reasons",
-        "database_IDs",
-        "xas",
-        "dos_energy_up",
-        "num_unique_magnetic_sites",
-        "property_name",
-        "composition_reduced",
-        "weighted_surface_energy_EV_PER_ANG2",
-        "formula_anonymous",
-        "weighted_work_function",
-        "homogeneous_poisson",
-        "last_updated",
-        "n",
-        "e_total",
-        "e_ij_max",
-        "weighted_surface_energy",
-        "possible_species",
-        "builder_meta",
-        "total_magnetization_normalized_formula_units",
-        "origins",
-        "types_of_magnetic_species",
-        "num_magnetic_sites",
-        "prop_origins",
         "equilibrium_reaction_energy_per_atom",
-        "phonon_IDs",
-        "dos_energy_down",
-        "efermi",
-        "decomposes_to",
-        "has_reconstructed",
-        "surface_anisotropy",
-        "task_ids",
-        "dos",
         "composition",
-        "e_ionic",
-        "warnings"
+        "universal_anisotropy",
+        "uncorrected_energy_per_atom",
+        "surface_anisotropy",
+        "has_props",
+        "phonon_IDs",
+        "total_magnetization_normalized_formula_units",
+        "database_IDs",
+        "efermi",
+        "weighted_work_function",
+        "decomposes_to",
+        "formula_anonymous",
+        "weighted_surface_energy_EV_PER_ANG2",
+        "xas",
+        "task_ids",
+        "total_magnetization_normalized_vol",
+        "num_unique_magnetic_sites"
       ],
       "unavailable_fields": []
     },
     {
-      "density_atomic": 10.314784346665817,
+      "elements": [
+        "C",
+        "Si"
+      ],
+      "total_magnetization": 0.0,
+      "chemsys": "C-Si",
       "formula_pretty": "SiC",
       "structure": {
         "@module": "pymatgen.core.structure",
@@ -3311,32 +5372,22 @@
           }
         ]
       },
-      "is_metal": false,
-      "elements": [
-        "C",
-        "Si"
-      ],
-      "shear_modulus": {
-        "voigt": 192.952,
-        "reuss": 183.124,
-        "vrh": 188.038
-      },
+      "formation_energy_per_atom": -0.30492841349999933,
+      "band_gap": 1.7509999999999994,
+      "density": 3.227469638604322,
+      "is_stable": false,
+      "energy_above_hull": 0.0010180313684227116,
+      "deprecated": false,
+      "nsites": 10,
+      "density_atomic": 10.314784346665817,
+      "is_magnetic": false,
+      "material_id": "mp-568619",
       "bulk_modulus": {
         "voigt": 213.209,
         "reuss": 213.206,
         "vrh": 213.208
       },
-      "density": 3.227469638604322,
-      "total_magnetization": 0.0,
-      "nelements": 2,
-      "is_stable": false,
-      "is_magnetic": false,
-      "is_gap_direct": false,
-      "volume": 103.14784346665817,
-      "material_id": "mp-568619",
-      "formation_energy_per_atom": -0.30492841349999933,
       "theoretical": false,
-      "band_gap": 1.7509999999999994,
       "symmetry": {
         "crystal_system": "Trigonal",
         "symbol": "P3m1",
@@ -3347,63 +5398,73 @@
         "angle_tolerance": 5.0,
         "version": "2.7.0"
       },
-      "chemsys": "C-Si",
-      "deprecated": false,
-      "nsites": 10,
-      "energy_above_hull": 0.0010180313684227116,
+      "is_gap_direct": false,
+      "is_metal": false,
+      "shear_modulus": {
+        "voigt": 192.952,
+        "reuss": 183.124,
+        "vrh": 188.038
+      },
+      "volume": 103.14784346665817,
+      "nelements": 2,
       "fields_not_requested": [
-        "vbm",
-        "bandstructure",
+        "num_magnetic_sites",
+        "n",
         "ordering",
-        "cbm",
-        "total_magnetization_normalized_vol",
+        "warnings",
+        "types_of_magnetic_species",
+        "weighted_surface_energy",
+        "property_name",
+        "energy_per_atom",
+        "possible_species",
+        "vbm",
+        "origins",
+        "bandstructure",
+        "last_updated",
+        "e_ij_max",
+        "has_reconstructed",
+        "dos",
+        "builder_meta",
+        "dos_energy_down",
+        "e_total",
         "shape_factor",
-        "uncorrected_energy_per_atom",
-        "has_props",
+        "composition_reduced",
+        "dos_energy_up",
+        "prop_origins",
+        "cbm",
+        "deprecation_reasons",
+        "e_ionic",
+        "homogeneous_poisson",
         "grain_boundaries",
         "e_electronic",
-        "energy_per_atom",
-        "universal_anisotropy",
-        "deprecation_reasons",
-        "database_IDs",
-        "xas",
-        "dos_energy_up",
-        "num_unique_magnetic_sites",
-        "property_name",
-        "composition_reduced",
-        "weighted_surface_energy_EV_PER_ANG2",
-        "formula_anonymous",
-        "weighted_work_function",
-        "homogeneous_poisson",
-        "last_updated",
-        "n",
-        "e_total",
-        "e_ij_max",
-        "weighted_surface_energy",
-        "possible_species",
-        "builder_meta",
-        "total_magnetization_normalized_formula_units",
-        "origins",
-        "types_of_magnetic_species",
-        "num_magnetic_sites",
-        "prop_origins",
         "equilibrium_reaction_energy_per_atom",
-        "phonon_IDs",
-        "dos_energy_down",
-        "efermi",
-        "decomposes_to",
-        "has_reconstructed",
-        "surface_anisotropy",
-        "task_ids",
-        "dos",
         "composition",
-        "e_ionic",
-        "warnings"
+        "universal_anisotropy",
+        "uncorrected_energy_per_atom",
+        "surface_anisotropy",
+        "has_props",
+        "phonon_IDs",
+        "total_magnetization_normalized_formula_units",
+        "database_IDs",
+        "efermi",
+        "weighted_work_function",
+        "decomposes_to",
+        "formula_anonymous",
+        "weighted_surface_energy_EV_PER_ANG2",
+        "xas",
+        "task_ids",
+        "total_magnetization_normalized_vol",
+        "num_unique_magnetic_sites"
       ],
       "unavailable_fields": []
     },
     {
-      "density_atomic": 10.314281477014049,
+      "elements": [
+        "C",
+        "Si"
+      ],
+      "total_magnetization": 0.0,
+      "chemsys": "C-Si",
       "formula_pretty": "SiC",
       "structure": {
         "@module": "pymatgen.core.structure",
@@ -3844,32 +5905,22 @@
           }
         ]
       },
-      "is_metal": false,
-      "elements": [
-        "C",
-        "Si"
-      ],
-      "shear_modulus": {
-        "voigt": 189.732,
-        "reuss": 185.236,
-        "vrh": 187.484
-      },
+      "formation_energy_per_atom": -0.3058404775,
+      "band_gap": 1.9536999999999995,
+      "density": 3.2276269929034918,
+      "is_stable": false,
+      "energy_above_hull": 0.0001059673684213891,
+      "deprecated": false,
+      "nsites": 20,
+      "density_atomic": 10.314281477014049,
+      "is_magnetic": false,
+      "material_id": "mp-568656",
       "bulk_modulus": {
         "voigt": 213.232,
         "reuss": 213.227,
         "vrh": 213.229
       },
-      "density": 3.2276269929034918,
-      "total_magnetization": 0.0,
-      "nelements": 2,
-      "is_stable": false,
-      "is_magnetic": false,
-      "is_gap_direct": false,
-      "volume": 206.28562954028098,
-      "material_id": "mp-568656",
-      "formation_energy_per_atom": -0.3058404775,
       "theoretical": false,
-      "band_gap": 1.9536999999999995,
       "symmetry": {
         "crystal_system": "Trigonal",
         "symbol": "P3m1",
@@ -3880,63 +5931,73 @@
         "angle_tolerance": 5.0,
         "version": "2.7.0"
       },
-      "chemsys": "C-Si",
-      "deprecated": false,
-      "nsites": 20,
-      "energy_above_hull": 0.0001059673684213891,
+      "is_gap_direct": false,
+      "is_metal": false,
+      "shear_modulus": {
+        "voigt": 189.732,
+        "reuss": 185.236,
+        "vrh": 187.484
+      },
+      "volume": 206.28562954028098,
+      "nelements": 2,
       "fields_not_requested": [
-        "vbm",
-        "bandstructure",
+        "num_magnetic_sites",
+        "n",
         "ordering",
-        "cbm",
-        "total_magnetization_normalized_vol",
+        "warnings",
+        "types_of_magnetic_species",
+        "weighted_surface_energy",
+        "property_name",
+        "energy_per_atom",
+        "possible_species",
+        "vbm",
+        "origins",
+        "bandstructure",
+        "last_updated",
+        "e_ij_max",
+        "has_reconstructed",
+        "dos",
+        "builder_meta",
+        "dos_energy_down",
+        "e_total",
         "shape_factor",
-        "uncorrected_energy_per_atom",
-        "has_props",
+        "composition_reduced",
+        "dos_energy_up",
+        "prop_origins",
+        "cbm",
+        "deprecation_reasons",
+        "e_ionic",
+        "homogeneous_poisson",
         "grain_boundaries",
         "e_electronic",
-        "energy_per_atom",
-        "universal_anisotropy",
-        "deprecation_reasons",
-        "database_IDs",
-        "xas",
-        "dos_energy_up",
-        "num_unique_magnetic_sites",
-        "property_name",
-        "composition_reduced",
-        "weighted_surface_energy_EV_PER_ANG2",
-        "formula_anonymous",
-        "weighted_work_function",
-        "homogeneous_poisson",
-        "last_updated",
-        "n",
-        "e_total",
-        "e_ij_max",
-        "weighted_surface_energy",
-        "possible_species",
-        "builder_meta",
-        "total_magnetization_normalized_formula_units",
-        "origins",
-        "types_of_magnetic_species",
-        "num_magnetic_sites",
-        "prop_origins",
         "equilibrium_reaction_energy_per_atom",
-        "phonon_IDs",
-        "dos_energy_down",
-        "efermi",
-        "decomposes_to",
-        "has_reconstructed",
-        "surface_anisotropy",
-        "task_ids",
-        "dos",
         "composition",
-        "e_ionic",
-        "warnings"
+        "universal_anisotropy",
+        "uncorrected_energy_per_atom",
+        "surface_anisotropy",
+        "has_props",
+        "phonon_IDs",
+        "total_magnetization_normalized_formula_units",
+        "database_IDs",
+        "efermi",
+        "weighted_work_function",
+        "decomposes_to",
+        "formula_anonymous",
+        "weighted_surface_energy_EV_PER_ANG2",
+        "xas",
+        "task_ids",
+        "total_magnetization_normalized_vol",
+        "num_unique_magnetic_sites"
       ],
       "unavailable_fields": []
     },
     {
-      "density_atomic": 10.314787256213489,
+      "elements": [
+        "C",
+        "Si"
+      ],
+      "total_magnetization": 0.0,
+      "chemsys": "C-Si",
       "formula_pretty": "SiC",
       "structure": {
         "@module": "pymatgen.core.structure",
@@ -4537,32 +6598,22 @@
           }
         ]
       },
-      "is_metal": false,
-      "elements": [
-        "C",
-        "Si"
-      ],
-      "shear_modulus": {
-        "voigt": 190.289,
-        "reuss": 186.057,
-        "vrh": 188.173
-      },
+      "formation_energy_per_atom": -0.3059257128571439,
+      "band_gap": 1.8139000000000003,
+      "density": 3.227468728214555,
+      "is_stable": false,
+      "energy_above_hull": 2.0732011277502238e-05,
+      "deprecated": false,
+      "nsites": 28,
+      "density_atomic": 10.314787256213489,
+      "is_magnetic": false,
+      "material_id": "mp-568696",
       "bulk_modulus": {
         "voigt": 213.096,
         "reuss": 213.094,
         "vrh": 213.095
       },
-      "density": 3.227468728214555,
-      "total_magnetization": 0.0,
-      "nelements": 2,
-      "is_stable": false,
-      "is_magnetic": false,
-      "is_gap_direct": false,
-      "volume": 288.81404317397767,
-      "material_id": "mp-568696",
-      "formation_energy_per_atom": -0.3059257128571439,
       "theoretical": false,
-      "band_gap": 1.8139000000000003,
       "symmetry": {
         "crystal_system": "Trigonal",
         "symbol": "P3m1",
@@ -4573,63 +6624,73 @@
         "angle_tolerance": 5.0,
         "version": "2.7.0"
       },
-      "chemsys": "C-Si",
-      "deprecated": false,
-      "nsites": 28,
-      "energy_above_hull": 2.0732011277502238e-05,
+      "is_gap_direct": false,
+      "is_metal": false,
+      "shear_modulus": {
+        "voigt": 190.289,
+        "reuss": 186.057,
+        "vrh": 188.173
+      },
+      "volume": 288.81404317397767,
+      "nelements": 2,
       "fields_not_requested": [
-        "vbm",
-        "bandstructure",
+        "num_magnetic_sites",
+        "n",
         "ordering",
-        "cbm",
-        "total_magnetization_normalized_vol",
+        "warnings",
+        "types_of_magnetic_species",
+        "weighted_surface_energy",
+        "property_name",
+        "energy_per_atom",
+        "possible_species",
+        "vbm",
+        "origins",
+        "bandstructure",
+        "last_updated",
+        "e_ij_max",
+        "has_reconstructed",
+        "dos",
+        "builder_meta",
+        "dos_energy_down",
+        "e_total",
         "shape_factor",
-        "uncorrected_energy_per_atom",
-        "has_props",
+        "composition_reduced",
+        "dos_energy_up",
+        "prop_origins",
+        "cbm",
+        "deprecation_reasons",
+        "e_ionic",
+        "homogeneous_poisson",
         "grain_boundaries",
         "e_electronic",
-        "energy_per_atom",
-        "universal_anisotropy",
-        "deprecation_reasons",
-        "database_IDs",
-        "xas",
-        "dos_energy_up",
-        "num_unique_magnetic_sites",
-        "property_name",
-        "composition_reduced",
-        "weighted_surface_energy_EV_PER_ANG2",
-        "formula_anonymous",
-        "weighted_work_function",
-        "homogeneous_poisson",
-        "last_updated",
-        "n",
-        "e_total",
-        "e_ij_max",
-        "weighted_surface_energy",
-        "possible_species",
-        "builder_meta",
-        "total_magnetization_normalized_formula_units",
-        "origins",
-        "types_of_magnetic_species",
-        "num_magnetic_sites",
-        "prop_origins",
         "equilibrium_reaction_energy_per_atom",
-        "phonon_IDs",
-        "dos_energy_down",
-        "efermi",
-        "decomposes_to",
-        "has_reconstructed",
-        "surface_anisotropy",
-        "task_ids",
-        "dos",
         "composition",
-        "e_ionic",
-        "warnings"
+        "universal_anisotropy",
+        "uncorrected_energy_per_atom",
+        "surface_anisotropy",
+        "has_props",
+        "phonon_IDs",
+        "total_magnetization_normalized_formula_units",
+        "database_IDs",
+        "efermi",
+        "weighted_work_function",
+        "decomposes_to",
+        "formula_anonymous",
+        "weighted_surface_energy_EV_PER_ANG2",
+        "xas",
+        "task_ids",
+        "total_magnetization_normalized_vol",
+        "num_unique_magnetic_sites"
       ],
       "unavailable_fields": []
     },
     {
-      "density_atomic": 10.314043284543747,
+      "elements": [
+        "C",
+        "Si"
+      ],
+      "total_magnetization": 0.0,
+      "chemsys": "C-Si",
       "formula_pretty": "SiC",
       "structure": {
         "@module": "pymatgen.core.structure",
@@ -5390,32 +7451,22 @@
           }
         ]
       },
-      "is_metal": false,
-      "elements": [
-        "C",
-        "Si"
-      ],
-      "shear_modulus": {
-        "voigt": 189.05,
-        "reuss": 184.483,
-        "vrh": 186.767
-      },
+      "formation_energy_per_atom": -0.30579532083333383,
+      "band_gap": 1.9984000000000002,
+      "density": 3.2277015317070865,
+      "is_stable": false,
+      "energy_above_hull": 0.00015112403508688033,
+      "deprecated": false,
+      "nsites": 36,
+      "density_atomic": 10.314043284543747,
+      "is_magnetic": false,
+      "material_id": "mp-568735",
       "bulk_modulus": {
         "voigt": 213.257,
         "reuss": 213.251,
         "vrh": 213.254
       },
-      "density": 3.2277015317070865,
-      "total_magnetization": 0.0,
-      "nelements": 2,
-      "is_stable": false,
-      "is_magnetic": false,
-      "is_gap_direct": false,
-      "volume": 371.30555824357486,
-      "material_id": "mp-568735",
-      "formation_energy_per_atom": -0.30579532083333383,
       "theoretical": false,
-      "band_gap": 1.9984000000000002,
       "symmetry": {
         "crystal_system": "Trigonal",
         "symbol": "P3m1",
@@ -5426,63 +7477,73 @@
         "angle_tolerance": 5.0,
         "version": "2.7.0"
       },
-      "chemsys": "C-Si",
-      "deprecated": false,
-      "nsites": 36,
-      "energy_above_hull": 0.00015112403508688033,
+      "is_gap_direct": false,
+      "is_metal": false,
+      "shear_modulus": {
+        "voigt": 189.05,
+        "reuss": 184.483,
+        "vrh": 186.767
+      },
+      "volume": 371.30555824357486,
+      "nelements": 2,
       "fields_not_requested": [
-        "vbm",
-        "bandstructure",
+        "num_magnetic_sites",
+        "n",
         "ordering",
-        "cbm",
-        "total_magnetization_normalized_vol",
+        "warnings",
+        "types_of_magnetic_species",
+        "weighted_surface_energy",
+        "property_name",
+        "energy_per_atom",
+        "possible_species",
+        "vbm",
+        "origins",
+        "bandstructure",
+        "last_updated",
+        "e_ij_max",
+        "has_reconstructed",
+        "dos",
+        "builder_meta",
+        "dos_energy_down",
+        "e_total",
         "shape_factor",
-        "uncorrected_energy_per_atom",
-        "has_props",
+        "composition_reduced",
+        "dos_energy_up",
+        "prop_origins",
+        "cbm",
+        "deprecation_reasons",
+        "e_ionic",
+        "homogeneous_poisson",
         "grain_boundaries",
         "e_electronic",
-        "energy_per_atom",
-        "universal_anisotropy",
-        "deprecation_reasons",
-        "database_IDs",
-        "xas",
-        "dos_energy_up",
-        "num_unique_magnetic_sites",
-        "property_name",
-        "composition_reduced",
-        "weighted_surface_energy_EV_PER_ANG2",
-        "formula_anonymous",
-        "weighted_work_function",
-        "homogeneous_poisson",
-        "last_updated",
-        "n",
-        "e_total",
-        "e_ij_max",
-        "weighted_surface_energy",
-        "possible_species",
-        "builder_meta",
-        "total_magnetization_normalized_formula_units",
-        "origins",
-        "types_of_magnetic_species",
-        "num_magnetic_sites",
-        "prop_origins",
         "equilibrium_reaction_energy_per_atom",
-        "phonon_IDs",
-        "dos_energy_down",
-        "efermi",
-        "decomposes_to",
-        "has_reconstructed",
-        "surface_anisotropy",
-        "task_ids",
-        "dos",
         "composition",
-        "e_ionic",
-        "warnings"
+        "universal_anisotropy",
+        "uncorrected_energy_per_atom",
+        "surface_anisotropy",
+        "has_props",
+        "phonon_IDs",
+        "total_magnetization_normalized_formula_units",
+        "database_IDs",
+        "efermi",
+        "weighted_work_function",
+        "decomposes_to",
+        "formula_anonymous",
+        "weighted_surface_energy_EV_PER_ANG2",
+        "xas",
+        "task_ids",
+        "total_magnetization_normalized_vol",
+        "num_unique_magnetic_sites"
       ],
       "unavailable_fields": []
     },
     {
-      "density_atomic": 10.504201971400239,
+      "elements": [
+        "C",
+        "Si"
+      ],
+      "total_magnetization": 0.0015224,
+      "chemsys": "C-Si",
       "formula_pretty": "SiC",
       "structure": {
         "@module": "pymatgen.core.structure",
@@ -5875,24 +7936,18 @@
           }
         ]
       },
-      "is_metal": false,
-      "elements": [
-        "C",
-        "Si"
-      ],
-      "shear_modulus": null,
-      "bulk_modulus": null,
-      "density": 3.1692701071681038,
-      "total_magnetization": 0.0015224,
-      "nelements": 2,
-      "is_stable": false,
-      "is_magnetic": false,
-      "is_gap_direct": false,
-      "volume": 168.06723154240382,
-      "material_id": "mp-570641",
       "formation_energy_per_atom": -0.29667742561842125,
-      "theoretical": false,
       "band_gap": 1.6997999999999998,
+      "density": 3.1692701071681038,
+      "is_stable": false,
+      "energy_above_hull": 0.009269019250000454,
+      "deprecated": false,
+      "nsites": 16,
+      "density_atomic": 10.504201971400239,
+      "is_magnetic": false,
+      "material_id": "mp-570641",
+      "bulk_modulus": null,
+      "theoretical": false,
       "symmetry": {
         "crystal_system": "Trigonal",
         "symbol": "R3m",
@@ -5903,63 +7958,69 @@
         "angle_tolerance": 5.0,
         "version": "2.7.0"
       },
-      "chemsys": "C-Si",
-      "deprecated": false,
-      "nsites": 16,
-      "energy_above_hull": 0.009269019250000454,
+      "is_gap_direct": false,
+      "is_metal": false,
+      "shear_modulus": null,
+      "volume": 168.06723154240382,
+      "nelements": 2,
       "fields_not_requested": [
-        "vbm",
-        "bandstructure",
+        "num_magnetic_sites",
+        "n",
         "ordering",
-        "cbm",
-        "total_magnetization_normalized_vol",
+        "warnings",
+        "types_of_magnetic_species",
+        "weighted_surface_energy",
+        "property_name",
+        "energy_per_atom",
+        "possible_species",
+        "vbm",
+        "origins",
+        "bandstructure",
+        "last_updated",
+        "e_ij_max",
+        "has_reconstructed",
+        "dos",
+        "builder_meta",
+        "dos_energy_down",
+        "e_total",
         "shape_factor",
-        "uncorrected_energy_per_atom",
-        "has_props",
+        "composition_reduced",
+        "dos_energy_up",
+        "prop_origins",
+        "cbm",
+        "deprecation_reasons",
+        "e_ionic",
+        "homogeneous_poisson",
         "grain_boundaries",
         "e_electronic",
-        "energy_per_atom",
-        "universal_anisotropy",
-        "deprecation_reasons",
-        "database_IDs",
-        "xas",
-        "dos_energy_up",
-        "num_unique_magnetic_sites",
-        "property_name",
-        "composition_reduced",
-        "weighted_surface_energy_EV_PER_ANG2",
-        "formula_anonymous",
-        "weighted_work_function",
-        "homogeneous_poisson",
-        "last_updated",
-        "n",
-        "e_total",
-        "e_ij_max",
-        "weighted_surface_energy",
-        "possible_species",
-        "builder_meta",
-        "total_magnetization_normalized_formula_units",
-        "origins",
-        "types_of_magnetic_species",
-        "num_magnetic_sites",
-        "prop_origins",
         "equilibrium_reaction_energy_per_atom",
-        "phonon_IDs",
-        "dos_energy_down",
-        "efermi",
-        "decomposes_to",
-        "has_reconstructed",
-        "surface_anisotropy",
-        "task_ids",
-        "dos",
         "composition",
-        "e_ionic",
-        "warnings"
+        "universal_anisotropy",
+        "uncorrected_energy_per_atom",
+        "surface_anisotropy",
+        "has_props",
+        "phonon_IDs",
+        "total_magnetization_normalized_formula_units",
+        "database_IDs",
+        "efermi",
+        "weighted_work_function",
+        "decomposes_to",
+        "formula_anonymous",
+        "weighted_surface_energy_EV_PER_ANG2",
+        "xas",
+        "task_ids",
+        "total_magnetization_normalized_vol",
+        "num_unique_magnetic_sites"
       ],
       "unavailable_fields": []
     },
     {
-      "density_atomic": 10.503746432070308,
+      "elements": [
+        "C",
+        "Si"
+      ],
+      "total_magnetization": 0.0019837,
+      "chemsys": "C-Si",
       "formula_pretty": "SiC",
       "structure": {
         "@module": "pymatgen.core.structure",
@@ -6396,24 +8457,18 @@
           }
         ]
       },
-      "is_metal": false,
-      "elements": [
-        "C",
-        "Si"
-      ],
-      "shear_modulus": null,
-      "bulk_modulus": null,
-      "density": 3.169407555952718,
-      "total_magnetization": 0.0019837,
-      "nelements": 2,
-      "is_stable": false,
-      "is_magnetic": false,
-      "is_gap_direct": false,
-      "volume": 189.06743577726556,
-      "material_id": "mp-570690",
       "formation_energy_per_atom": -0.2975788838128655,
-      "theoretical": false,
       "band_gap": 1.6644000000000005,
+      "density": 3.169407555952718,
+      "is_stable": false,
+      "energy_above_hull": 0.008367561055555583,
+      "deprecated": false,
+      "nsites": 18,
+      "density_atomic": 10.503746432070308,
+      "is_magnetic": false,
+      "material_id": "mp-570690",
+      "bulk_modulus": null,
+      "theoretical": false,
       "symmetry": {
         "crystal_system": "Trigonal",
         "symbol": "R3m",
@@ -6424,63 +8479,69 @@
         "angle_tolerance": 5.0,
         "version": "2.7.0"
       },
-      "chemsys": "C-Si",
-      "deprecated": false,
-      "nsites": 18,
-      "energy_above_hull": 0.008367561055555583,
+      "is_gap_direct": false,
+      "is_metal": false,
+      "shear_modulus": null,
+      "volume": 189.06743577726556,
+      "nelements": 2,
       "fields_not_requested": [
-        "vbm",
-        "bandstructure",
+        "num_magnetic_sites",
+        "n",
         "ordering",
-        "cbm",
-        "total_magnetization_normalized_vol",
+        "warnings",
+        "types_of_magnetic_species",
+        "weighted_surface_energy",
+        "property_name",
+        "energy_per_atom",
+        "possible_species",
+        "vbm",
+        "origins",
+        "bandstructure",
+        "last_updated",
+        "e_ij_max",
+        "has_reconstructed",
+        "dos",
+        "builder_meta",
+        "dos_energy_down",
+        "e_total",
         "shape_factor",
-        "uncorrected_energy_per_atom",
-        "has_props",
+        "composition_reduced",
+        "dos_energy_up",
+        "prop_origins",
+        "cbm",
+        "deprecation_reasons",
+        "e_ionic",
+        "homogeneous_poisson",
         "grain_boundaries",
         "e_electronic",
-        "energy_per_atom",
-        "universal_anisotropy",
-        "deprecation_reasons",
-        "database_IDs",
-        "xas",
-        "dos_energy_up",
-        "num_unique_magnetic_sites",
-        "property_name",
-        "composition_reduced",
-        "weighted_surface_energy_EV_PER_ANG2",
-        "formula_anonymous",
-        "weighted_work_function",
-        "homogeneous_poisson",
-        "last_updated",
-        "n",
-        "e_total",
-        "e_ij_max",
-        "weighted_surface_energy",
-        "possible_species",
-        "builder_meta",
-        "total_magnetization_normalized_formula_units",
-        "origins",
-        "types_of_magnetic_species",
-        "num_magnetic_sites",
-        "prop_origins",
         "equilibrium_reaction_energy_per_atom",
-        "phonon_IDs",
-        "dos_energy_down",
-        "efermi",
-        "decomposes_to",
-        "has_reconstructed",
-        "surface_anisotropy",
-        "task_ids",
-        "dos",
         "composition",
-        "e_ionic",
-        "warnings"
+        "universal_anisotropy",
+        "uncorrected_energy_per_atom",
+        "surface_anisotropy",
+        "has_props",
+        "phonon_IDs",
+        "total_magnetization_normalized_formula_units",
+        "database_IDs",
+        "efermi",
+        "weighted_work_function",
+        "decomposes_to",
+        "formula_anonymous",
+        "weighted_surface_energy_EV_PER_ANG2",
+        "xas",
+        "task_ids",
+        "total_magnetization_normalized_vol",
+        "num_unique_magnetic_sites"
       ],
       "unavailable_fields": []
     },
     {
-      "density_atomic": 10.3140044610247,
+      "elements": [
+        "C",
+        "Si"
+      ],
+      "total_magnetization": 0.0,
+      "chemsys": "C-Si",
       "formula_pretty": "SiC",
       "structure": {
         "@module": "pymatgen.core.structure",
@@ -7281,32 +9342,22 @@
           }
         ]
       },
-      "is_metal": false,
-      "elements": [
-        "C",
-        "Si"
-      ],
-      "shear_modulus": {
-        "voigt": 189.713,
-        "reuss": 184.81,
-        "vrh": 187.261
-      },
+      "formation_energy_per_atom": -0.3058256272368432,
+      "band_gap": 1.9655000000000005,
+      "density": 3.2277136812783196,
+      "is_stable": false,
+      "energy_above_hull": 0.00012081763157922865,
+      "deprecated": false,
+      "nsites": 38,
+      "density_atomic": 10.3140044610247,
+      "is_magnetic": false,
+      "material_id": "mp-570791",
       "bulk_modulus": {
         "voigt": 213.215,
         "reuss": 213.209,
         "vrh": 213.212
       },
-      "density": 3.2277136812783196,
-      "total_magnetization": 0.0,
-      "nelements": 2,
-      "is_stable": false,
-      "is_magnetic": false,
-      "is_gap_direct": false,
-      "volume": 391.93216951893857,
-      "material_id": "mp-570791",
-      "formation_energy_per_atom": -0.3058256272368432,
       "theoretical": false,
-      "band_gap": 1.9655000000000005,
       "symmetry": {
         "crystal_system": "Trigonal",
         "symbol": "P3m1",
@@ -7317,63 +9368,73 @@
         "angle_tolerance": 5.0,
         "version": "2.7.0"
       },
-      "chemsys": "C-Si",
-      "deprecated": false,
-      "nsites": 38,
-      "energy_above_hull": 0.00012081763157922865,
+      "is_gap_direct": false,
+      "is_metal": false,
+      "shear_modulus": {
+        "voigt": 189.713,
+        "reuss": 184.81,
+        "vrh": 187.261
+      },
+      "volume": 391.93216951893857,
+      "nelements": 2,
       "fields_not_requested": [
-        "vbm",
-        "bandstructure",
+        "num_magnetic_sites",
+        "n",
         "ordering",
-        "cbm",
-        "total_magnetization_normalized_vol",
+        "warnings",
+        "types_of_magnetic_species",
+        "weighted_surface_energy",
+        "property_name",
+        "energy_per_atom",
+        "possible_species",
+        "vbm",
+        "origins",
+        "bandstructure",
+        "last_updated",
+        "e_ij_max",
+        "has_reconstructed",
+        "dos",
+        "builder_meta",
+        "dos_energy_down",
+        "e_total",
         "shape_factor",
-        "uncorrected_energy_per_atom",
-        "has_props",
+        "composition_reduced",
+        "dos_energy_up",
+        "prop_origins",
+        "cbm",
+        "deprecation_reasons",
+        "e_ionic",
+        "homogeneous_poisson",
         "grain_boundaries",
         "e_electronic",
-        "energy_per_atom",
-        "universal_anisotropy",
-        "deprecation_reasons",
-        "database_IDs",
-        "xas",
-        "dos_energy_up",
-        "num_unique_magnetic_sites",
-        "property_name",
-        "composition_reduced",
-        "weighted_surface_energy_EV_PER_ANG2",
-        "formula_anonymous",
-        "weighted_work_function",
-        "homogeneous_poisson",
-        "last_updated",
-        "n",
-        "e_total",
-        "e_ij_max",
-        "weighted_surface_energy",
-        "possible_species",
-        "builder_meta",
-        "total_magnetization_normalized_formula_units",
-        "origins",
-        "types_of_magnetic_species",
-        "num_magnetic_sites",
-        "prop_origins",
         "equilibrium_reaction_energy_per_atom",
-        "phonon_IDs",
-        "dos_energy_down",
-        "efermi",
-        "decomposes_to",
-        "has_reconstructed",
-        "surface_anisotropy",
-        "task_ids",
-        "dos",
         "composition",
-        "e_ionic",
-        "warnings"
+        "universal_anisotropy",
+        "uncorrected_energy_per_atom",
+        "surface_anisotropy",
+        "has_props",
+        "phonon_IDs",
+        "total_magnetization_normalized_formula_units",
+        "database_IDs",
+        "efermi",
+        "weighted_work_function",
+        "decomposes_to",
+        "formula_anonymous",
+        "weighted_surface_energy_EV_PER_ANG2",
+        "xas",
+        "task_ids",
+        "total_magnetization_normalized_vol",
+        "num_unique_magnetic_sites"
       ],
       "unavailable_fields": []
     },
     {
-      "density_atomic": 10.506717434992087,
+      "elements": [
+        "C",
+        "Si"
+      ],
+      "total_magnetization": 2.45e-05,
+      "chemsys": "C-Si",
       "formula_pretty": "SiC",
       "structure": {
         "@module": "pymatgen.core.structure",
@@ -7986,24 +10047,18 @@
           }
         ]
       },
-      "is_metal": false,
-      "elements": [
-        "C",
-        "Si"
-      ],
-      "shear_modulus": null,
-      "bulk_modulus": null,
-      "density": 3.168511337017803,
-      "total_magnetization": 2.45e-05,
-      "nelements": 2,
-      "is_stable": false,
-      "is_magnetic": false,
-      "is_gap_direct": false,
-      "volume": 273.1746533097943,
-      "material_id": "mp-570804",
       "formation_energy_per_atom": -0.274250716291497,
-      "theoretical": true,
       "band_gap": 1.8432999999999993,
+      "density": 3.168511337017803,
+      "is_stable": false,
+      "energy_above_hull": 0.031695728576924154,
+      "deprecated": false,
+      "nsites": 26,
+      "density_atomic": 10.506717434992087,
+      "is_magnetic": false,
+      "material_id": "mp-570804",
+      "bulk_modulus": null,
+      "theoretical": true,
       "symmetry": {
         "crystal_system": "Trigonal",
         "symbol": "R3m",
@@ -8014,63 +10069,69 @@
         "angle_tolerance": 5.0,
         "version": "2.7.0"
       },
-      "chemsys": "C-Si",
-      "deprecated": false,
-      "nsites": 26,
-      "energy_above_hull": 0.031695728576924154,
+      "is_gap_direct": false,
+      "is_metal": false,
+      "shear_modulus": null,
+      "volume": 273.1746533097943,
+      "nelements": 2,
       "fields_not_requested": [
-        "vbm",
-        "bandstructure",
+        "num_magnetic_sites",
+        "n",
         "ordering",
-        "cbm",
-        "total_magnetization_normalized_vol",
+        "warnings",
+        "types_of_magnetic_species",
+        "weighted_surface_energy",
+        "property_name",
+        "energy_per_atom",
+        "possible_species",
+        "vbm",
+        "origins",
+        "bandstructure",
+        "last_updated",
+        "e_ij_max",
+        "has_reconstructed",
+        "dos",
+        "builder_meta",
+        "dos_energy_down",
+        "e_total",
         "shape_factor",
-        "uncorrected_energy_per_atom",
-        "has_props",
+        "composition_reduced",
+        "dos_energy_up",
+        "prop_origins",
+        "cbm",
+        "deprecation_reasons",
+        "e_ionic",
+        "homogeneous_poisson",
         "grain_boundaries",
         "e_electronic",
-        "energy_per_atom",
-        "universal_anisotropy",
-        "deprecation_reasons",
-        "database_IDs",
-        "xas",
-        "dos_energy_up",
-        "num_unique_magnetic_sites",
-        "property_name",
-        "composition_reduced",
-        "weighted_surface_energy_EV_PER_ANG2",
-        "formula_anonymous",
-        "weighted_work_function",
-        "homogeneous_poisson",
-        "last_updated",
-        "n",
-        "e_total",
-        "e_ij_max",
-        "weighted_surface_energy",
-        "possible_species",
-        "builder_meta",
-        "total_magnetization_normalized_formula_units",
-        "origins",
-        "types_of_magnetic_species",
-        "num_magnetic_sites",
-        "prop_origins",
         "equilibrium_reaction_energy_per_atom",
-        "phonon_IDs",
-        "dos_energy_down",
-        "efermi",
-        "decomposes_to",
-        "has_reconstructed",
-        "surface_anisotropy",
-        "task_ids",
-        "dos",
         "composition",
-        "e_ionic",
-        "warnings"
+        "universal_anisotropy",
+        "uncorrected_energy_per_atom",
+        "surface_anisotropy",
+        "has_props",
+        "phonon_IDs",
+        "total_magnetization_normalized_formula_units",
+        "database_IDs",
+        "efermi",
+        "weighted_work_function",
+        "decomposes_to",
+        "formula_anonymous",
+        "weighted_surface_energy_EV_PER_ANG2",
+        "xas",
+        "task_ids",
+        "total_magnetization_normalized_vol",
+        "num_unique_magnetic_sites"
       ],
       "unavailable_fields": []
     },
     {
-      "density_atomic": 10.314285646666978,
+      "elements": [
+        "C",
+        "Si"
+      ],
+      "total_magnetization": 0.0,
+      "chemsys": "C-Si",
       "formula_pretty": "SiC",
       "structure": {
         "@module": "pymatgen.core.structure",
@@ -9191,32 +11252,22 @@
           }
         ]
       },
-      "is_metal": false,
-      "elements": [
-        "C",
-        "Si"
-      ],
-      "shear_modulus": {
-        "voigt": 189.572,
-        "reuss": 184.977,
-        "vrh": 187.274
-      },
+      "formation_energy_per_atom": -0.30589595583333457,
+      "band_gap": 1.9437999999999995,
+      "density": 3.2276256881030623,
+      "is_stable": false,
+      "energy_above_hull": 5.0489035087863954e-05,
+      "deprecated": false,
+      "nsites": 54,
+      "density_atomic": 10.314285646666978,
+      "is_magnetic": false,
+      "material_id": "mp-570985",
       "bulk_modulus": {
         "voigt": 213.188,
         "reuss": 213.183,
         "vrh": 213.186
       },
-      "density": 3.2276256881030623,
-      "total_magnetization": 0.0,
-      "nelements": 2,
-      "is_stable": false,
-      "is_magnetic": false,
-      "is_gap_direct": false,
-      "volume": 556.9714249200168,
-      "material_id": "mp-570985",
-      "formation_energy_per_atom": -0.30589595583333457,
       "theoretical": false,
-      "band_gap": 1.9437999999999995,
       "symmetry": {
         "crystal_system": "Trigonal",
         "symbol": "P3m1",
@@ -9227,63 +11278,73 @@
         "angle_tolerance": 5.0,
         "version": "2.7.0"
       },
-      "chemsys": "C-Si",
-      "deprecated": false,
-      "nsites": 54,
-      "energy_above_hull": 5.0489035087863954e-05,
+      "is_gap_direct": false,
+      "is_metal": false,
+      "shear_modulus": {
+        "voigt": 189.572,
+        "reuss": 184.977,
+        "vrh": 187.274
+      },
+      "volume": 556.9714249200168,
+      "nelements": 2,
       "fields_not_requested": [
-        "vbm",
-        "bandstructure",
+        "num_magnetic_sites",
+        "n",
         "ordering",
-        "cbm",
-        "total_magnetization_normalized_vol",
+        "warnings",
+        "types_of_magnetic_species",
+        "weighted_surface_energy",
+        "property_name",
+        "energy_per_atom",
+        "possible_species",
+        "vbm",
+        "origins",
+        "bandstructure",
+        "last_updated",
+        "e_ij_max",
+        "has_reconstructed",
+        "dos",
+        "builder_meta",
+        "dos_energy_down",
+        "e_total",
         "shape_factor",
-        "uncorrected_energy_per_atom",
-        "has_props",
+        "composition_reduced",
+        "dos_energy_up",
+        "prop_origins",
+        "cbm",
+        "deprecation_reasons",
+        "e_ionic",
+        "homogeneous_poisson",
         "grain_boundaries",
         "e_electronic",
-        "energy_per_atom",
-        "universal_anisotropy",
-        "deprecation_reasons",
-        "database_IDs",
-        "xas",
-        "dos_energy_up",
-        "num_unique_magnetic_sites",
-        "property_name",
-        "composition_reduced",
-        "weighted_surface_energy_EV_PER_ANG2",
-        "formula_anonymous",
-        "weighted_work_function",
-        "homogeneous_poisson",
-        "last_updated",
-        "n",
-        "e_total",
-        "e_ij_max",
-        "weighted_surface_energy",
-        "possible_species",
-        "builder_meta",
-        "total_magnetization_normalized_formula_units",
-        "origins",
-        "types_of_magnetic_species",
-        "num_magnetic_sites",
-        "prop_origins",
         "equilibrium_reaction_energy_per_atom",
-        "phonon_IDs",
-        "dos_energy_down",
-        "efermi",
-        "decomposes_to",
-        "has_reconstructed",
-        "surface_anisotropy",
-        "task_ids",
-        "dos",
         "composition",
-        "e_ionic",
-        "warnings"
+        "universal_anisotropy",
+        "uncorrected_energy_per_atom",
+        "surface_anisotropy",
+        "has_props",
+        "phonon_IDs",
+        "total_magnetization_normalized_formula_units",
+        "database_IDs",
+        "efermi",
+        "weighted_work_function",
+        "decomposes_to",
+        "formula_anonymous",
+        "weighted_surface_energy_EV_PER_ANG2",
+        "xas",
+        "task_ids",
+        "total_magnetization_normalized_vol",
+        "num_unique_magnetic_sites"
       ],
       "unavailable_fields": []
     },
     {
-      "density_atomic": 10.289769281055467,
+      "elements": [
+        "C",
+        "Si"
+      ],
+      "total_magnetization": 0.0,
+      "chemsys": "C-Si",
       "formula_pretty": "SiC",
       "structure": {
         "@module": "pymatgen.core.structure",
@@ -10764,24 +12825,18 @@
           }
         ]
       },
-      "is_metal": false,
-      "elements": [
-        "C",
-        "Si"
-      ],
-      "shear_modulus": null,
-      "bulk_modulus": null,
-      "density": 3.235315816935428,
-      "total_magnetization": 0.0,
-      "nelements": 2,
-      "is_stable": false,
-      "is_magnetic": false,
-      "is_gap_direct": false,
-      "volume": 740.8633882359936,
-      "material_id": "mp-571286",
       "formation_energy_per_atom": -0.3056630535350864,
-      "theoretical": false,
       "band_gap": 1.8003999999999998,
+      "density": 3.235315816935428,
+      "is_stable": false,
+      "energy_above_hull": 0.00028339133333510347,
+      "deprecated": false,
+      "nsites": 72,
+      "density_atomic": 10.289769281055467,
+      "is_magnetic": false,
+      "material_id": "mp-571286",
+      "bulk_modulus": null,
+      "theoretical": false,
       "symmetry": {
         "crystal_system": "Trigonal",
         "symbol": "P3m1",
@@ -10792,63 +12847,69 @@
         "angle_tolerance": 5.0,
         "version": "2.7.0"
       },
-      "chemsys": "C-Si",
-      "deprecated": false,
-      "nsites": 72,
-      "energy_above_hull": 0.00028339133333510347,
+      "is_gap_direct": false,
+      "is_metal": false,
+      "shear_modulus": null,
+      "volume": 740.8633882359936,
+      "nelements": 2,
       "fields_not_requested": [
-        "vbm",
-        "bandstructure",
+        "num_magnetic_sites",
+        "n",
         "ordering",
-        "cbm",
-        "total_magnetization_normalized_vol",
+        "warnings",
+        "types_of_magnetic_species",
+        "weighted_surface_energy",
+        "property_name",
+        "energy_per_atom",
+        "possible_species",
+        "vbm",
+        "origins",
+        "bandstructure",
+        "last_updated",
+        "e_ij_max",
+        "has_reconstructed",
+        "dos",
+        "builder_meta",
+        "dos_energy_down",
+        "e_total",
         "shape_factor",
-        "uncorrected_energy_per_atom",
-        "has_props",
+        "composition_reduced",
+        "dos_energy_up",
+        "prop_origins",
+        "cbm",
+        "deprecation_reasons",
+        "e_ionic",
+        "homogeneous_poisson",
         "grain_boundaries",
         "e_electronic",
-        "energy_per_atom",
-        "universal_anisotropy",
-        "deprecation_reasons",
-        "database_IDs",
-        "xas",
-        "dos_energy_up",
-        "num_unique_magnetic_sites",
-        "property_name",
-        "composition_reduced",
-        "weighted_surface_energy_EV_PER_ANG2",
-        "formula_anonymous",
-        "weighted_work_function",
-        "homogeneous_poisson",
-        "last_updated",
-        "n",
-        "e_total",
-        "e_ij_max",
-        "weighted_surface_energy",
-        "possible_species",
-        "builder_meta",
-        "total_magnetization_normalized_formula_units",
-        "origins",
-        "types_of_magnetic_species",
-        "num_magnetic_sites",
-        "prop_origins",
         "equilibrium_reaction_energy_per_atom",
-        "phonon_IDs",
-        "dos_energy_down",
-        "efermi",
-        "decomposes_to",
-        "has_reconstructed",
-        "surface_anisotropy",
-        "task_ids",
-        "dos",
         "composition",
-        "e_ionic",
-        "warnings"
+        "universal_anisotropy",
+        "uncorrected_energy_per_atom",
+        "surface_anisotropy",
+        "has_props",
+        "phonon_IDs",
+        "total_magnetization_normalized_formula_units",
+        "database_IDs",
+        "efermi",
+        "weighted_work_function",
+        "decomposes_to",
+        "formula_anonymous",
+        "weighted_surface_energy_EV_PER_ANG2",
+        "xas",
+        "task_ids",
+        "total_magnetization_normalized_vol",
+        "num_unique_magnetic_sites"
       ],
       "unavailable_fields": []
     },
     {
-      "density_atomic": 10.290101271454432,
+      "elements": [
+        "C",
+        "Si"
+      ],
+      "total_magnetization": 0.0,
+      "chemsys": "C-Si",
       "formula_pretty": "SiC",
       "structure": {
         "@module": "pymatgen.core.structure",
@@ -12449,24 +14510,18 @@
           }
         ]
       },
-      "is_metal": false,
-      "elements": [
-        "C",
-        "Si"
-      ],
-      "shear_modulus": null,
-      "bulk_modulus": null,
-      "density": 3.2352114356703163,
-      "total_magnetization": 0.0,
-      "nelements": 2,
-      "is_stable": false,
-      "is_magnetic": false,
-      "is_gap_direct": false,
-      "volume": 802.6278991734457,
-      "material_id": "mp-571298",
       "formation_energy_per_atom": -0.3055144569325246,
-      "theoretical": false,
       "band_gap": 1.8971999999999998,
+      "density": 3.2352114356703163,
+      "is_stable": false,
+      "energy_above_hull": 0.00043198793589738216,
+      "deprecated": false,
+      "nsites": 78,
+      "density_atomic": 10.290101271454432,
+      "is_magnetic": false,
+      "material_id": "mp-571298",
+      "bulk_modulus": null,
+      "theoretical": false,
       "symmetry": {
         "crystal_system": "Trigonal",
         "symbol": "P3m1",
@@ -12477,63 +14532,69 @@
         "angle_tolerance": 5.0,
         "version": "2.7.0"
       },
-      "chemsys": "C-Si",
-      "deprecated": false,
-      "nsites": 78,
-      "energy_above_hull": 0.00043198793589738216,
+      "is_gap_direct": false,
+      "is_metal": false,
+      "shear_modulus": null,
+      "volume": 802.6278991734457,
+      "nelements": 2,
       "fields_not_requested": [
-        "vbm",
-        "bandstructure",
+        "num_magnetic_sites",
+        "n",
         "ordering",
-        "cbm",
-        "total_magnetization_normalized_vol",
+        "warnings",
+        "types_of_magnetic_species",
+        "weighted_surface_energy",
+        "property_name",
+        "energy_per_atom",
+        "possible_species",
+        "vbm",
+        "origins",
+        "bandstructure",
+        "last_updated",
+        "e_ij_max",
+        "has_reconstructed",
+        "dos",
+        "builder_meta",
+        "dos_energy_down",
+        "e_total",
         "shape_factor",
-        "uncorrected_energy_per_atom",
-        "has_props",
+        "composition_reduced",
+        "dos_energy_up",
+        "prop_origins",
+        "cbm",
+        "deprecation_reasons",
+        "e_ionic",
+        "homogeneous_poisson",
         "grain_boundaries",
         "e_electronic",
-        "energy_per_atom",
-        "universal_anisotropy",
-        "deprecation_reasons",
-        "database_IDs",
-        "xas",
-        "dos_energy_up",
-        "num_unique_magnetic_sites",
-        "property_name",
-        "composition_reduced",
-        "weighted_surface_energy_EV_PER_ANG2",
-        "formula_anonymous",
-        "weighted_work_function",
-        "homogeneous_poisson",
-        "last_updated",
-        "n",
-        "e_total",
-        "e_ij_max",
-        "weighted_surface_energy",
-        "possible_species",
-        "builder_meta",
-        "total_magnetization_normalized_formula_units",
-        "origins",
-        "types_of_magnetic_species",
-        "num_magnetic_sites",
-        "prop_origins",
         "equilibrium_reaction_energy_per_atom",
-        "phonon_IDs",
-        "dos_energy_down",
-        "efermi",
-        "decomposes_to",
-        "has_reconstructed",
-        "surface_anisotropy",
-        "task_ids",
-        "dos",
         "composition",
-        "e_ionic",
-        "warnings"
+        "universal_anisotropy",
+        "uncorrected_energy_per_atom",
+        "surface_anisotropy",
+        "has_props",
+        "phonon_IDs",
+        "total_magnetization_normalized_formula_units",
+        "database_IDs",
+        "efermi",
+        "weighted_work_function",
+        "decomposes_to",
+        "formula_anonymous",
+        "weighted_surface_energy_EV_PER_ANG2",
+        "xas",
+        "task_ids",
+        "total_magnetization_normalized_vol",
+        "num_unique_magnetic_sites"
       ],
       "unavailable_fields": []
     },
     {
-      "density_atomic": 10.31474797668395,
+      "elements": [
+        "C",
+        "Si"
+      ],
+      "total_magnetization": 0.0,
+      "chemsys": "C-Si",
       "formula_pretty": "SiC",
       "structure": {
         "@module": "pymatgen.core.structure",
@@ -13414,32 +15475,22 @@
           }
         ]
       },
-      "is_metal": false,
-      "elements": [
-        "C",
-        "Si"
-      ],
-      "shear_modulus": {
-        "voigt": 189.938,
-        "reuss": 185.432,
-        "vrh": 187.685
-      },
+      "formation_energy_per_atom": -0.30591801821428466,
+      "band_gap": 1.6893787448422675,
+      "density": 3.227481018718746,
+      "is_stable": false,
+      "energy_above_hull": 2.8426654136382012e-05,
+      "deprecated": false,
+      "nsites": 42,
+      "density_atomic": 10.31474797668395,
+      "is_magnetic": false,
+      "material_id": "mp-582034",
       "bulk_modulus": {
         "voigt": 213.199,
         "reuss": 213.197,
         "vrh": 213.198
       },
-      "density": 3.227481018718746,
-      "total_magnetization": 0.0,
-      "nelements": 2,
-      "is_stable": false,
-      "is_magnetic": false,
-      "is_gap_direct": false,
-      "volume": 433.21941502072593,
-      "material_id": "mp-582034",
-      "formation_energy_per_atom": -0.30591801821428466,
       "theoretical": false,
-      "band_gap": 1.6893787448422675,
       "symmetry": {
         "crystal_system": "Trigonal",
         "symbol": "P3m1",
@@ -13450,63 +15501,73 @@
         "angle_tolerance": 5.0,
         "version": "2.7.0"
       },
-      "chemsys": "C-Si",
-      "deprecated": false,
-      "nsites": 42,
-      "energy_above_hull": 2.8426654136382012e-05,
+      "is_gap_direct": false,
+      "is_metal": false,
+      "shear_modulus": {
+        "voigt": 189.938,
+        "reuss": 185.432,
+        "vrh": 187.685
+      },
+      "volume": 433.21941502072593,
+      "nelements": 2,
       "fields_not_requested": [
-        "vbm",
-        "bandstructure",
+        "num_magnetic_sites",
+        "n",
         "ordering",
-        "cbm",
-        "total_magnetization_normalized_vol",
+        "warnings",
+        "types_of_magnetic_species",
+        "weighted_surface_energy",
+        "property_name",
+        "energy_per_atom",
+        "possible_species",
+        "vbm",
+        "origins",
+        "bandstructure",
+        "last_updated",
+        "e_ij_max",
+        "has_reconstructed",
+        "dos",
+        "builder_meta",
+        "dos_energy_down",
+        "e_total",
         "shape_factor",
-        "uncorrected_energy_per_atom",
-        "has_props",
+        "composition_reduced",
+        "dos_energy_up",
+        "prop_origins",
+        "cbm",
+        "deprecation_reasons",
+        "e_ionic",
+        "homogeneous_poisson",
         "grain_boundaries",
         "e_electronic",
-        "energy_per_atom",
-        "universal_anisotropy",
-        "deprecation_reasons",
-        "database_IDs",
-        "xas",
-        "dos_energy_up",
-        "num_unique_magnetic_sites",
-        "property_name",
-        "composition_reduced",
-        "weighted_surface_energy_EV_PER_ANG2",
-        "formula_anonymous",
-        "weighted_work_function",
-        "homogeneous_poisson",
-        "last_updated",
-        "n",
-        "e_total",
-        "e_ij_max",
-        "weighted_surface_energy",
-        "possible_species",
-        "builder_meta",
-        "total_magnetization_normalized_formula_units",
-        "origins",
-        "types_of_magnetic_species",
-        "num_magnetic_sites",
-        "prop_origins",
         "equilibrium_reaction_energy_per_atom",
-        "phonon_IDs",
-        "dos_energy_down",
-        "efermi",
-        "decomposes_to",
-        "has_reconstructed",
-        "surface_anisotropy",
-        "task_ids",
-        "dos",
         "composition",
-        "e_ionic",
-        "warnings"
+        "universal_anisotropy",
+        "uncorrected_energy_per_atom",
+        "surface_anisotropy",
+        "has_props",
+        "phonon_IDs",
+        "total_magnetization_normalized_formula_units",
+        "database_IDs",
+        "efermi",
+        "weighted_work_function",
+        "decomposes_to",
+        "formula_anonymous",
+        "weighted_surface_energy_EV_PER_ANG2",
+        "xas",
+        "task_ids",
+        "total_magnetization_normalized_vol",
+        "num_unique_magnetic_sites"
       ],
       "unavailable_fields": []
     },
     {
-      "density_atomic": 10.495181089817915,
+      "elements": [
+        "C",
+        "Si"
+      ],
+      "total_magnetization": 1.16e-05,
+      "chemsys": "C-Si",
       "formula_pretty": "SiC",
       "structure": {
         "@module": "pymatgen.core.structure",
@@ -14031,24 +16092,18 @@
           }
         ]
       },
-      "is_metal": false,
-      "elements": [
-        "C",
-        "Si"
-      ],
-      "shear_modulus": null,
-      "bulk_modulus": null,
-      "density": 3.17199417739562,
-      "total_magnetization": 1.16e-05,
-      "nelements": 2,
-      "is_stable": false,
-      "is_magnetic": false,
-      "is_gap_direct": false,
-      "volume": 230.89398397599413,
-      "material_id": "mp-624397",
       "formation_energy_per_atom": -0.2741834898229676,
-      "theoretical": false,
       "band_gap": 1.9959999999999987,
+      "density": 3.17199417739562,
+      "is_stable": false,
+      "energy_above_hull": 0.03176295504545479,
+      "deprecated": false,
+      "nsites": 22,
+      "density_atomic": 10.495181089817915,
+      "is_magnetic": false,
+      "material_id": "mp-624397",
+      "bulk_modulus": null,
+      "theoretical": false,
       "symmetry": {
         "crystal_system": "Trigonal",
         "symbol": "R3m",
@@ -14059,63 +16114,69 @@
         "angle_tolerance": 5.0,
         "version": "2.7.0"
       },
-      "chemsys": "C-Si",
-      "deprecated": false,
-      "nsites": 22,
-      "energy_above_hull": 0.03176295504545479,
+      "is_gap_direct": false,
+      "is_metal": false,
+      "shear_modulus": null,
+      "volume": 230.89398397599413,
+      "nelements": 2,
       "fields_not_requested": [
-        "vbm",
-        "bandstructure",
+        "num_magnetic_sites",
+        "n",
         "ordering",
-        "cbm",
-        "total_magnetization_normalized_vol",
+        "warnings",
+        "types_of_magnetic_species",
+        "weighted_surface_energy",
+        "property_name",
+        "energy_per_atom",
+        "possible_species",
+        "vbm",
+        "origins",
+        "bandstructure",
+        "last_updated",
+        "e_ij_max",
+        "has_reconstructed",
+        "dos",
+        "builder_meta",
+        "dos_energy_down",
+        "e_total",
         "shape_factor",
-        "uncorrected_energy_per_atom",
-        "has_props",
+        "composition_reduced",
+        "dos_energy_up",
+        "prop_origins",
+        "cbm",
+        "deprecation_reasons",
+        "e_ionic",
+        "homogeneous_poisson",
         "grain_boundaries",
         "e_electronic",
-        "energy_per_atom",
-        "universal_anisotropy",
-        "deprecation_reasons",
-        "database_IDs",
-        "xas",
-        "dos_energy_up",
-        "num_unique_magnetic_sites",
-        "property_name",
-        "composition_reduced",
-        "weighted_surface_energy_EV_PER_ANG2",
-        "formula_anonymous",
-        "weighted_work_function",
-        "homogeneous_poisson",
-        "last_updated",
-        "n",
-        "e_total",
-        "e_ij_max",
-        "weighted_surface_energy",
-        "possible_species",
-        "builder_meta",
-        "total_magnetization_normalized_formula_units",
-        "origins",
-        "types_of_magnetic_species",
-        "num_magnetic_sites",
-        "prop_origins",
         "equilibrium_reaction_energy_per_atom",
-        "phonon_IDs",
-        "dos_energy_down",
-        "efermi",
-        "decomposes_to",
-        "has_reconstructed",
-        "surface_anisotropy",
-        "task_ids",
-        "dos",
         "composition",
-        "e_ionic",
-        "warnings"
+        "universal_anisotropy",
+        "uncorrected_energy_per_atom",
+        "surface_anisotropy",
+        "has_props",
+        "phonon_IDs",
+        "total_magnetization_normalized_formula_units",
+        "database_IDs",
+        "efermi",
+        "weighted_work_function",
+        "decomposes_to",
+        "formula_anonymous",
+        "weighted_surface_energy_EV_PER_ANG2",
+        "xas",
+        "task_ids",
+        "total_magnetization_normalized_vol",
+        "num_unique_magnetic_sites"
       ],
       "unavailable_fields": []
     },
     {
-      "density_atomic": 10.313792050906196,
+      "elements": [
+        "C",
+        "Si"
+      ],
+      "total_magnetization": 0.0,
+      "chemsys": "C-Si",
       "formula_pretty": "SiC",
       "structure": {
         "@module": "pymatgen.core.structure",
@@ -14836,24 +16897,18 @@
           }
         ]
       },
-      "is_metal": false,
-      "elements": [
-        "C",
-        "Si"
-      ],
-      "shear_modulus": null,
-      "bulk_modulus": null,
-      "density": 3.2277801552814944,
-      "total_magnetization": 0.0,
-      "nelements": 2,
-      "is_stable": false,
-      "is_magnetic": false,
-      "is_gap_direct": false,
-      "volume": 350.66892973081065,
-      "material_id": "mp-1197730",
       "formation_energy_per_atom": -0.30577108014705845,
-      "theoretical": false,
       "band_gap": 2.4162999999999997,
+      "density": 3.2277801552814944,
+      "is_stable": false,
+      "energy_above_hull": 0.00017536472136292502,
+      "deprecated": false,
+      "nsites": 34,
+      "density_atomic": 10.313792050906196,
+      "is_magnetic": false,
+      "material_id": "mp-1197730",
+      "bulk_modulus": null,
+      "theoretical": false,
       "symmetry": {
         "crystal_system": "Trigonal",
         "symbol": "R3m",
@@ -14864,63 +16919,69 @@
         "angle_tolerance": 5.0,
         "version": "2.7.0"
       },
-      "chemsys": "C-Si",
-      "deprecated": false,
-      "nsites": 34,
-      "energy_above_hull": 0.00017536472136292502,
+      "is_gap_direct": false,
+      "is_metal": false,
+      "shear_modulus": null,
+      "volume": 350.66892973081065,
+      "nelements": 2,
       "fields_not_requested": [
-        "vbm",
-        "bandstructure",
+        "num_magnetic_sites",
+        "n",
         "ordering",
-        "cbm",
-        "total_magnetization_normalized_vol",
+        "warnings",
+        "types_of_magnetic_species",
+        "weighted_surface_energy",
+        "property_name",
+        "energy_per_atom",
+        "possible_species",
+        "vbm",
+        "origins",
+        "bandstructure",
+        "last_updated",
+        "e_ij_max",
+        "has_reconstructed",
+        "dos",
+        "builder_meta",
+        "dos_energy_down",
+        "e_total",
         "shape_factor",
-        "uncorrected_energy_per_atom",
-        "has_props",
+        "composition_reduced",
+        "dos_energy_up",
+        "prop_origins",
+        "cbm",
+        "deprecation_reasons",
+        "e_ionic",
+        "homogeneous_poisson",
         "grain_boundaries",
         "e_electronic",
-        "energy_per_atom",
-        "universal_anisotropy",
-        "deprecation_reasons",
-        "database_IDs",
-        "xas",
-        "dos_energy_up",
-        "num_unique_magnetic_sites",
-        "property_name",
-        "composition_reduced",
-        "weighted_surface_energy_EV_PER_ANG2",
-        "formula_anonymous",
-        "weighted_work_function",
-        "homogeneous_poisson",
-        "last_updated",
-        "n",
-        "e_total",
-        "e_ij_max",
-        "weighted_surface_energy",
-        "possible_species",
-        "builder_meta",
-        "total_magnetization_normalized_formula_units",
-        "origins",
-        "types_of_magnetic_species",
-        "num_magnetic_sites",
-        "prop_origins",
         "equilibrium_reaction_energy_per_atom",
-        "phonon_IDs",
-        "dos_energy_down",
-        "efermi",
-        "decomposes_to",
-        "has_reconstructed",
-        "surface_anisotropy",
-        "task_ids",
-        "dos",
         "composition",
-        "e_ionic",
-        "warnings"
+        "universal_anisotropy",
+        "uncorrected_energy_per_atom",
+        "surface_anisotropy",
+        "has_props",
+        "phonon_IDs",
+        "total_magnetization_normalized_formula_units",
+        "database_IDs",
+        "efermi",
+        "weighted_work_function",
+        "decomposes_to",
+        "formula_anonymous",
+        "weighted_surface_energy_EV_PER_ANG2",
+        "xas",
+        "task_ids",
+        "total_magnetization_normalized_vol",
+        "num_unique_magnetic_sites"
       ],
       "unavailable_fields": []
     },
     {
-      "density_atomic": 10.497657821433782,
+      "elements": [
+        "C",
+        "Si"
+      ],
+      "total_magnetization": 0.0025853,
+      "chemsys": "C-Si",
       "formula_pretty": "SiC",
       "structure": {
         "@module": "pymatgen.core.structure",
@@ -16193,24 +18254,18 @@
           }
         ]
       },
-      "is_metal": false,
-      "elements": [
-        "C",
-        "Si"
-      ],
-      "shear_modulus": null,
-      "bulk_modulus": null,
-      "density": 3.171245803006005,
-      "total_magnetization": 0.0025853,
-      "nelements": 2,
-      "is_stable": false,
-      "is_magnetic": false,
-      "is_gap_direct": false,
-      "volume": 587.8688380002918,
-      "material_id": "mp-1199063",
       "formation_energy_per_atom": -0.27407898526127944,
-      "theoretical": false,
       "band_gap": 1.6849000000000007,
+      "density": 3.171245803006005,
+      "is_stable": false,
+      "energy_above_hull": 0.03186745960714177,
+      "deprecated": false,
+      "nsites": 56,
+      "density_atomic": 10.497657821433782,
+      "is_magnetic": false,
+      "material_id": "mp-1199063",
+      "bulk_modulus": null,
+      "theoretical": false,
       "symmetry": {
         "crystal_system": "Trigonal",
         "symbol": "R3m",
@@ -16221,63 +18276,69 @@
         "angle_tolerance": 5.0,
         "version": "2.7.0"
       },
-      "chemsys": "C-Si",
-      "deprecated": false,
-      "nsites": 56,
-      "energy_above_hull": 0.03186745960714177,
+      "is_gap_direct": false,
+      "is_metal": false,
+      "shear_modulus": null,
+      "volume": 587.8688380002918,
+      "nelements": 2,
       "fields_not_requested": [
-        "vbm",
-        "bandstructure",
+        "num_magnetic_sites",
+        "n",
         "ordering",
-        "cbm",
-        "total_magnetization_normalized_vol",
+        "warnings",
+        "types_of_magnetic_species",
+        "weighted_surface_energy",
+        "property_name",
+        "energy_per_atom",
+        "possible_species",
+        "vbm",
+        "origins",
+        "bandstructure",
+        "last_updated",
+        "e_ij_max",
+        "has_reconstructed",
+        "dos",
+        "builder_meta",
+        "dos_energy_down",
+        "e_total",
         "shape_factor",
-        "uncorrected_energy_per_atom",
-        "has_props",
+        "composition_reduced",
+        "dos_energy_up",
+        "prop_origins",
+        "cbm",
+        "deprecation_reasons",
+        "e_ionic",
+        "homogeneous_poisson",
         "grain_boundaries",
         "e_electronic",
-        "energy_per_atom",
-        "universal_anisotropy",
-        "deprecation_reasons",
-        "database_IDs",
-        "xas",
-        "dos_energy_up",
-        "num_unique_magnetic_sites",
-        "property_name",
-        "composition_reduced",
-        "weighted_surface_energy_EV_PER_ANG2",
-        "formula_anonymous",
-        "weighted_work_function",
-        "homogeneous_poisson",
-        "last_updated",
-        "n",
-        "e_total",
-        "e_ij_max",
-        "weighted_surface_energy",
-        "possible_species",
-        "builder_meta",
-        "total_magnetization_normalized_formula_units",
-        "origins",
-        "types_of_magnetic_species",
-        "num_magnetic_sites",
-        "prop_origins",
         "equilibrium_reaction_energy_per_atom",
-        "phonon_IDs",
-        "dos_energy_down",
-        "efermi",
-        "decomposes_to",
-        "has_reconstructed",
-        "surface_anisotropy",
-        "task_ids",
-        "dos",
         "composition",
-        "e_ionic",
-        "warnings"
+        "universal_anisotropy",
+        "uncorrected_energy_per_atom",
+        "surface_anisotropy",
+        "has_props",
+        "phonon_IDs",
+        "total_magnetization_normalized_formula_units",
+        "database_IDs",
+        "efermi",
+        "weighted_work_function",
+        "decomposes_to",
+        "formula_anonymous",
+        "weighted_surface_energy_EV_PER_ANG2",
+        "xas",
+        "task_ids",
+        "total_magnetization_normalized_vol",
+        "num_unique_magnetic_sites"
       ],
       "unavailable_fields": []
     },
     {
-      "density_atomic": 10.492670022398594,
+      "elements": [
+        "C",
+        "Si"
+      ],
+      "total_magnetization": 3.12e-05,
+      "chemsys": "C-Si",
       "formula_pretty": "SiC",
       "structure": {
         "@module": "pymatgen.core.structure",
@@ -17594,24 +19655,18 @@
           }
         ]
       },
-      "is_metal": false,
-      "elements": [
-        "C",
-        "Si"
-      ],
-      "shear_modulus": null,
-      "bulk_modulus": null,
-      "density": 3.1727532874425513,
-      "total_magnetization": 3.12e-05,
-      "nelements": 2,
-      "is_stable": false,
-      "is_magnetic": false,
-      "is_gap_direct": false,
-      "volume": 608.5748612991184,
-      "material_id": "mp-1200168",
       "formation_energy_per_atom": -0.274233740058076,
-      "theoretical": false,
       "band_gap": 1.9411999999999985,
+      "density": 3.1727532874425513,
+      "is_stable": false,
+      "energy_above_hull": 0.031712704810345826,
+      "deprecated": false,
+      "nsites": 58,
+      "density_atomic": 10.492670022398594,
+      "is_magnetic": false,
+      "material_id": "mp-1200168",
+      "bulk_modulus": null,
+      "theoretical": false,
       "symmetry": {
         "crystal_system": "Trigonal",
         "symbol": "R3m",
@@ -17622,63 +19677,69 @@
         "angle_tolerance": 5.0,
         "version": "2.7.0"
       },
-      "chemsys": "C-Si",
-      "deprecated": false,
-      "nsites": 58,
-      "energy_above_hull": 0.031712704810345826,
+      "is_gap_direct": false,
+      "is_metal": false,
+      "shear_modulus": null,
+      "volume": 608.5748612991184,
+      "nelements": 2,
       "fields_not_requested": [
-        "vbm",
-        "bandstructure",
+        "num_magnetic_sites",
+        "n",
         "ordering",
-        "cbm",
-        "total_magnetization_normalized_vol",
+        "warnings",
+        "types_of_magnetic_species",
+        "weighted_surface_energy",
+        "property_name",
+        "energy_per_atom",
+        "possible_species",
+        "vbm",
+        "origins",
+        "bandstructure",
+        "last_updated",
+        "e_ij_max",
+        "has_reconstructed",
+        "dos",
+        "builder_meta",
+        "dos_energy_down",
+        "e_total",
         "shape_factor",
-        "uncorrected_energy_per_atom",
-        "has_props",
+        "composition_reduced",
+        "dos_energy_up",
+        "prop_origins",
+        "cbm",
+        "deprecation_reasons",
+        "e_ionic",
+        "homogeneous_poisson",
         "grain_boundaries",
         "e_electronic",
-        "energy_per_atom",
-        "universal_anisotropy",
-        "deprecation_reasons",
-        "database_IDs",
-        "xas",
-        "dos_energy_up",
-        "num_unique_magnetic_sites",
-        "property_name",
-        "composition_reduced",
-        "weighted_surface_energy_EV_PER_ANG2",
-        "formula_anonymous",
-        "weighted_work_function",
-        "homogeneous_poisson",
-        "last_updated",
-        "n",
-        "e_total",
-        "e_ij_max",
-        "weighted_surface_energy",
-        "possible_species",
-        "builder_meta",
-        "total_magnetization_normalized_formula_units",
-        "origins",
-        "types_of_magnetic_species",
-        "num_magnetic_sites",
-        "prop_origins",
         "equilibrium_reaction_energy_per_atom",
-        "phonon_IDs",
-        "dos_energy_down",
-        "efermi",
-        "decomposes_to",
-        "has_reconstructed",
-        "surface_anisotropy",
-        "task_ids",
-        "dos",
         "composition",
-        "e_ionic",
-        "warnings"
+        "universal_anisotropy",
+        "uncorrected_energy_per_atom",
+        "surface_anisotropy",
+        "has_props",
+        "phonon_IDs",
+        "total_magnetization_normalized_formula_units",
+        "database_IDs",
+        "efermi",
+        "weighted_work_function",
+        "decomposes_to",
+        "formula_anonymous",
+        "weighted_surface_energy_EV_PER_ANG2",
+        "xas",
+        "task_ids",
+        "total_magnetization_normalized_vol",
+        "num_unique_magnetic_sites"
       ],
       "unavailable_fields": []
     },
     {
-      "density_atomic": 10.314123736428437,
+      "elements": [
+        "C",
+        "Si"
+      ],
+      "total_magnetization": 0.0,
+      "chemsys": "C-Si",
       "formula_pretty": "SiC",
       "structure": {
         "@module": "pymatgen.core.structure",
@@ -18399,24 +20460,18 @@
           }
         ]
       },
-      "is_metal": false,
-      "elements": [
-        "C",
-        "Si"
-      ],
-      "shear_modulus": null,
-      "bulk_modulus": null,
-      "density": 3.2276763550970253,
-      "total_magnetization": 0.0,
-      "nelements": 2,
-      "is_stable": false,
-      "is_magnetic": false,
-      "is_gap_direct": false,
-      "volume": 350.68020703856683,
-      "material_id": "mp-1200692",
       "formation_energy_per_atom": -0.30592459397058747,
-      "theoretical": false,
       "band_gap": 2.3729000000000013,
+      "density": 3.2276763550970253,
+      "is_stable": false,
+      "energy_above_hull": 2.1850897834241323e-05,
+      "deprecated": false,
+      "nsites": 34,
+      "density_atomic": 10.314123736428437,
+      "is_magnetic": false,
+      "material_id": "mp-1200692",
+      "bulk_modulus": null,
+      "theoretical": false,
       "symmetry": {
         "crystal_system": "Trigonal",
         "symbol": "R3m",
@@ -18427,63 +20482,69 @@
         "angle_tolerance": 5.0,
         "version": "2.7.0"
       },
-      "chemsys": "C-Si",
-      "deprecated": false,
-      "nsites": 34,
-      "energy_above_hull": 2.1850897834241323e-05,
+      "is_gap_direct": false,
+      "is_metal": false,
+      "shear_modulus": null,
+      "volume": 350.68020703856683,
+      "nelements": 2,
       "fields_not_requested": [
-        "vbm",
-        "bandstructure",
+        "num_magnetic_sites",
+        "n",
         "ordering",
-        "cbm",
-        "total_magnetization_normalized_vol",
+        "warnings",
+        "types_of_magnetic_species",
+        "weighted_surface_energy",
+        "property_name",
+        "energy_per_atom",
+        "possible_species",
+        "vbm",
+        "origins",
+        "bandstructure",
+        "last_updated",
+        "e_ij_max",
+        "has_reconstructed",
+        "dos",
+        "builder_meta",
+        "dos_energy_down",
+        "e_total",
         "shape_factor",
-        "uncorrected_energy_per_atom",
-        "has_props",
+        "composition_reduced",
+        "dos_energy_up",
+        "prop_origins",
+        "cbm",
+        "deprecation_reasons",
+        "e_ionic",
+        "homogeneous_poisson",
         "grain_boundaries",
         "e_electronic",
-        "energy_per_atom",
-        "universal_anisotropy",
-        "deprecation_reasons",
-        "database_IDs",
-        "xas",
-        "dos_energy_up",
-        "num_unique_magnetic_sites",
-        "property_name",
-        "composition_reduced",
-        "weighted_surface_energy_EV_PER_ANG2",
-        "formula_anonymous",
-        "weighted_work_function",
-        "homogeneous_poisson",
-        "last_updated",
-        "n",
-        "e_total",
-        "e_ij_max",
-        "weighted_surface_energy",
-        "possible_species",
-        "builder_meta",
-        "total_magnetization_normalized_formula_units",
-        "origins",
-        "types_of_magnetic_species",
-        "num_magnetic_sites",
-        "prop_origins",
         "equilibrium_reaction_energy_per_atom",
-        "phonon_IDs",
-        "dos_energy_down",
-        "efermi",
-        "decomposes_to",
-        "has_reconstructed",
-        "surface_anisotropy",
-        "task_ids",
-        "dos",
         "composition",
-        "e_ionic",
-        "warnings"
+        "universal_anisotropy",
+        "uncorrected_energy_per_atom",
+        "surface_anisotropy",
+        "has_props",
+        "phonon_IDs",
+        "total_magnetization_normalized_formula_units",
+        "database_IDs",
+        "efermi",
+        "weighted_work_function",
+        "decomposes_to",
+        "formula_anonymous",
+        "weighted_surface_energy_EV_PER_ANG2",
+        "xas",
+        "task_ids",
+        "total_magnetization_normalized_vol",
+        "num_unique_magnetic_sites"
       ],
       "unavailable_fields": []
     },
     {
-      "density_atomic": 10.501576950907568,
+      "elements": [
+        "C",
+        "Si"
+      ],
+      "total_magnetization": 0.0003557,
+      "chemsys": "C-Si",
       "formula_pretty": "SiC",
       "structure": {
         "@module": "pymatgen.core.structure",
@@ -19624,24 +21685,18 @@
           }
         ]
       },
-      "is_metal": false,
-      "elements": [
-        "C",
-        "Si"
-      ],
-      "shear_modulus": null,
-      "bulk_modulus": null,
-      "density": 3.170062311902404,
-      "total_magnetization": 0.0003557,
-      "nelements": 2,
-      "is_stable": false,
-      "is_magnetic": false,
-      "is_gap_direct": false,
-      "volume": 525.0788475453784,
-      "material_id": "mp-1200848",
       "formation_energy_per_atom": -0.2739063343684222,
-      "theoretical": false,
       "band_gap": 1.9337,
+      "density": 3.170062311902404,
+      "is_stable": false,
+      "energy_above_hull": 0.03204011050000055,
+      "deprecated": false,
+      "nsites": 50,
+      "density_atomic": 10.501576950907568,
+      "is_magnetic": false,
+      "material_id": "mp-1200848",
+      "bulk_modulus": null,
+      "theoretical": false,
       "symmetry": {
         "crystal_system": "Trigonal",
         "symbol": "R3m",
@@ -19652,63 +21707,69 @@
         "angle_tolerance": 5.0,
         "version": "2.7.0"
       },
-      "chemsys": "C-Si",
-      "deprecated": false,
-      "nsites": 50,
-      "energy_above_hull": 0.03204011050000055,
+      "is_gap_direct": false,
+      "is_metal": false,
+      "shear_modulus": null,
+      "volume": 525.0788475453784,
+      "nelements": 2,
       "fields_not_requested": [
-        "vbm",
-        "bandstructure",
+        "num_magnetic_sites",
+        "n",
         "ordering",
-        "cbm",
-        "total_magnetization_normalized_vol",
+        "warnings",
+        "types_of_magnetic_species",
+        "weighted_surface_energy",
+        "property_name",
+        "energy_per_atom",
+        "possible_species",
+        "vbm",
+        "origins",
+        "bandstructure",
+        "last_updated",
+        "e_ij_max",
+        "has_reconstructed",
+        "dos",
+        "builder_meta",
+        "dos_energy_down",
+        "e_total",
         "shape_factor",
-        "uncorrected_energy_per_atom",
-        "has_props",
+        "composition_reduced",
+        "dos_energy_up",
+        "prop_origins",
+        "cbm",
+        "deprecation_reasons",
+        "e_ionic",
+        "homogeneous_poisson",
         "grain_boundaries",
         "e_electronic",
-        "energy_per_atom",
-        "universal_anisotropy",
-        "deprecation_reasons",
-        "database_IDs",
-        "xas",
-        "dos_energy_up",
-        "num_unique_magnetic_sites",
-        "property_name",
-        "composition_reduced",
-        "weighted_surface_energy_EV_PER_ANG2",
-        "formula_anonymous",
-        "weighted_work_function",
-        "homogeneous_poisson",
-        "last_updated",
-        "n",
-        "e_total",
-        "e_ij_max",
-        "weighted_surface_energy",
-        "possible_species",
-        "builder_meta",
-        "total_magnetization_normalized_formula_units",
-        "origins",
-        "types_of_magnetic_species",
-        "num_magnetic_sites",
-        "prop_origins",
         "equilibrium_reaction_energy_per_atom",
-        "phonon_IDs",
-        "dos_energy_down",
-        "efermi",
-        "decomposes_to",
-        "has_reconstructed",
-        "surface_anisotropy",
-        "task_ids",
-        "dos",
         "composition",
-        "e_ionic",
-        "warnings"
+        "universal_anisotropy",
+        "uncorrected_energy_per_atom",
+        "surface_anisotropy",
+        "has_props",
+        "phonon_IDs",
+        "total_magnetization_normalized_formula_units",
+        "database_IDs",
+        "efermi",
+        "weighted_work_function",
+        "decomposes_to",
+        "formula_anonymous",
+        "weighted_surface_energy_EV_PER_ANG2",
+        "xas",
+        "task_ids",
+        "total_magnetization_normalized_vol",
+        "num_unique_magnetic_sites"
       ],
       "unavailable_fields": []
     },
     {
-      "density_atomic": 10.314143488801298,
+      "elements": [
+        "C",
+        "Si"
+      ],
+      "total_magnetization": 0.0,
+      "chemsys": "C-Si",
       "formula_pretty": "SiC",
       "structure": {
         "@module": "pymatgen.core.structure",
@@ -20509,24 +22570,18 @@
           }
         ]
       },
-      "is_metal": false,
-      "elements": [
-        "C",
-        "Si"
-      ],
-      "shear_modulus": null,
-      "bulk_modulus": null,
-      "density": 3.2276701738501856,
-      "total_magnetization": 0.0,
-      "nelements": 2,
-      "is_stable": true,
-      "is_magnetic": false,
-      "is_gap_direct": false,
-      "volume": 391.9374525744493,
-      "material_id": "mp-1204356",
       "formation_energy_per_atom": -0.30594644486842226,
-      "theoretical": false,
       "band_gap": 2.2255000000000003,
+      "density": 3.2276701738501856,
+      "is_stable": true,
+      "energy_above_hull": 0.0,
+      "deprecated": false,
+      "nsites": 38,
+      "density_atomic": 10.314143488801298,
+      "is_magnetic": false,
+      "material_id": "mp-1204356",
+      "bulk_modulus": null,
+      "theoretical": false,
       "symmetry": {
         "crystal_system": "Trigonal",
         "symbol": "R3m",
@@ -20537,63 +22592,242 @@
         "angle_tolerance": 5.0,
         "version": "2.7.0"
       },
-      "chemsys": "C-Si",
-      "deprecated": false,
-      "nsites": 38,
-      "energy_above_hull": 0.0,
+      "is_gap_direct": false,
+      "is_metal": false,
+      "shear_modulus": null,
+      "volume": 391.9374525744493,
+      "nelements": 2,
       "fields_not_requested": [
-        "vbm",
-        "bandstructure",
+        "num_magnetic_sites",
+        "n",
         "ordering",
-        "cbm",
-        "total_magnetization_normalized_vol",
+        "warnings",
+        "types_of_magnetic_species",
+        "weighted_surface_energy",
+        "property_name",
+        "energy_per_atom",
+        "possible_species",
+        "vbm",
+        "origins",
+        "bandstructure",
+        "last_updated",
+        "e_ij_max",
+        "has_reconstructed",
+        "dos",
+        "builder_meta",
+        "dos_energy_down",
+        "e_total",
         "shape_factor",
-        "uncorrected_energy_per_atom",
-        "has_props",
+        "composition_reduced",
+        "dos_energy_up",
+        "prop_origins",
+        "cbm",
+        "deprecation_reasons",
+        "e_ionic",
+        "homogeneous_poisson",
         "grain_boundaries",
         "e_electronic",
-        "energy_per_atom",
-        "universal_anisotropy",
-        "deprecation_reasons",
-        "database_IDs",
-        "xas",
-        "dos_energy_up",
-        "num_unique_magnetic_sites",
-        "property_name",
-        "composition_reduced",
-        "weighted_surface_energy_EV_PER_ANG2",
-        "formula_anonymous",
-        "weighted_work_function",
-        "homogeneous_poisson",
-        "last_updated",
-        "n",
-        "e_total",
-        "e_ij_max",
-        "weighted_surface_energy",
-        "possible_species",
-        "builder_meta",
-        "total_magnetization_normalized_formula_units",
-        "origins",
-        "types_of_magnetic_species",
-        "num_magnetic_sites",
-        "prop_origins",
         "equilibrium_reaction_energy_per_atom",
-        "phonon_IDs",
-        "dos_energy_down",
-        "efermi",
-        "decomposes_to",
-        "has_reconstructed",
-        "surface_anisotropy",
-        "task_ids",
-        "dos",
         "composition",
-        "e_ionic",
-        "warnings"
+        "universal_anisotropy",
+        "uncorrected_energy_per_atom",
+        "surface_anisotropy",
+        "has_props",
+        "phonon_IDs",
+        "total_magnetization_normalized_formula_units",
+        "database_IDs",
+        "efermi",
+        "weighted_work_function",
+        "decomposes_to",
+        "formula_anonymous",
+        "weighted_surface_energy_EV_PER_ANG2",
+        "xas",
+        "task_ids",
+        "total_magnetization_normalized_vol",
+        "num_unique_magnetic_sites"
       ],
       "unavailable_fields": []
     },
     {
-      "density_atomic": 10.157953628485911,
+      "elements": [
+        "C",
+        "Ta"
+      ],
+      "total_magnetization": 1.2e-06,
+      "chemsys": "C-Ta",
+      "formula_pretty": "TaC",
+      "structure": {
+        "@module": "pymatgen.core.structure",
+        "@class": "Structure",
+        "charge": 0.0,
+        "lattice": {
+          "matrix": [
+            [
+              2.7359553,
+              -0.0,
+              1.57960404
+            ],
+            [
+              0.9119851,
+              2.57948262,
+              1.57960404
+            ],
+            [
+              0.0,
+              0.0,
+              3.15920808
+            ]
+          ],
+          "pbc": [
+            true,
+            true,
+            true
+          ],
+          "a": 3.1592088134187035,
+          "b": 3.1592081812834674,
+          "c": 3.15920808,
+          "alpha": 60.00000106052843,
+          "beta": 60.0000076795476,
+          "gamma": 59.99999850067803,
+          "volume": 22.295634443676896
+        },
+        "properties": {},
+        "sites": [
+          {
+            "species": [
+              {
+                "element": "Ta",
+                "occu": 1.0
+              }
+            ],
+            "abc": [
+              -0.0,
+              0.0,
+              0.0
+            ],
+            "properties": {},
+            "label": "Ta",
+            "xyz": [
+              0.0,
+              0.0,
+              0.0
+            ]
+          },
+          {
+            "species": [
+              {
+                "element": "C",
+                "occu": 1.0
+              }
+            ],
+            "abc": [
+              0.5,
+              0.5,
+              0.5
+            ],
+            "properties": {},
+            "label": "C",
+            "xyz": [
+              1.8239702,
+              1.28974131,
+              3.15920808
+            ]
+          }
+        ]
+      },
+      "formation_energy_per_atom": -0.6594606036666661,
+      "band_gap": 0.0,
+      "density": 14.37121072211497,
+      "is_stable": true,
+      "energy_above_hull": 0.0,
+      "deprecated": false,
+      "nsites": 2,
+      "density_atomic": 11.147817221838448,
+      "is_magnetic": false,
+      "material_id": "mp-1086",
+      "bulk_modulus": {
+        "voigt": 323.894,
+        "reuss": 323.894,
+        "vrh": 323.894
+      },
+      "theoretical": false,
+      "symmetry": {
+        "crystal_system": "Cubic",
+        "symbol": "Fm-3m",
+        "hall": "-F 4 2 3",
+        "number": 225,
+        "point_group": "m-3m",
+        "symprec": 0.1,
+        "angle_tolerance": 5.0,
+        "version": "2.7.0"
+      },
+      "is_gap_direct": false,
+      "is_metal": true,
+      "shear_modulus": {
+        "voigt": 177.862,
+        "reuss": 174.629,
+        "vrh": 176.246
+      },
+      "volume": 22.295634443676896,
+      "nelements": 2,
+      "fields_not_requested": [
+        "num_magnetic_sites",
+        "n",
+        "ordering",
+        "warnings",
+        "types_of_magnetic_species",
+        "weighted_surface_energy",
+        "property_name",
+        "energy_per_atom",
+        "possible_species",
+        "vbm",
+        "origins",
+        "bandstructure",
+        "last_updated",
+        "e_ij_max",
+        "has_reconstructed",
+        "dos",
+        "builder_meta",
+        "dos_energy_down",
+        "e_total",
+        "shape_factor",
+        "composition_reduced",
+        "dos_energy_up",
+        "prop_origins",
+        "cbm",
+        "deprecation_reasons",
+        "e_ionic",
+        "homogeneous_poisson",
+        "grain_boundaries",
+        "e_electronic",
+        "equilibrium_reaction_energy_per_atom",
+        "composition",
+        "universal_anisotropy",
+        "uncorrected_energy_per_atom",
+        "surface_anisotropy",
+        "has_props",
+        "phonon_IDs",
+        "total_magnetization_normalized_formula_units",
+        "database_IDs",
+        "efermi",
+        "weighted_work_function",
+        "decomposes_to",
+        "formula_anonymous",
+        "weighted_surface_energy_EV_PER_ANG2",
+        "xas",
+        "task_ids",
+        "total_magnetization_normalized_vol",
+        "num_unique_magnetic_sites"
+      ],
+      "unavailable_fields": []
+    },
+    {
+      "elements": [
+        "C",
+        "Ti"
+      ],
+      "total_magnetization": 1e-07,
+      "chemsys": "C-Ti",
       "formula_pretty": "TiC",
       "structure": {
         "@module": "pymatgen.core.structure",
@@ -20674,32 +22908,22 @@
           }
         ]
       },
-      "is_metal": true,
-      "elements": [
-        "C",
-        "Ti"
-      ],
-      "shear_modulus": {
-        "voigt": 172.893,
-        "reuss": 171.832,
-        "vrh": 172.363
-      },
+      "formation_energy_per_atom": -0.9653517133333338,
+      "band_gap": 0.0,
+      "density": 4.894158008766744,
+      "is_stable": true,
+      "energy_above_hull": 0.0,
+      "deprecated": false,
+      "nsites": 2,
+      "density_atomic": 10.157953628485911,
+      "is_magnetic": false,
+      "material_id": "mp-631",
       "bulk_modulus": {
         "voigt": 251.478,
         "reuss": 251.478,
         "vrh": 251.478
       },
-      "density": 4.894158008766744,
-      "total_magnetization": 1e-07,
-      "nelements": 2,
-      "is_stable": true,
-      "is_magnetic": false,
-      "is_gap_direct": false,
-      "volume": 20.315907256971823,
-      "material_id": "mp-631",
-      "formation_energy_per_atom": -0.9653517133333338,
       "theoretical": false,
-      "band_gap": 0.0,
       "symmetry": {
         "crystal_system": "Cubic",
         "symbol": "Fm-3m",
@@ -20710,63 +22934,73 @@
         "angle_tolerance": 5.0,
         "version": "2.7.0"
       },
-      "chemsys": "C-Ti",
-      "deprecated": false,
-      "nsites": 2,
-      "energy_above_hull": 0.0,
+      "is_gap_direct": false,
+      "is_metal": true,
+      "shear_modulus": {
+        "voigt": 172.893,
+        "reuss": 171.832,
+        "vrh": 172.363
+      },
+      "volume": 20.315907256971823,
+      "nelements": 2,
       "fields_not_requested": [
-        "vbm",
-        "bandstructure",
+        "num_magnetic_sites",
+        "n",
         "ordering",
-        "cbm",
-        "total_magnetization_normalized_vol",
+        "warnings",
+        "types_of_magnetic_species",
+        "weighted_surface_energy",
+        "property_name",
+        "energy_per_atom",
+        "possible_species",
+        "vbm",
+        "origins",
+        "bandstructure",
+        "last_updated",
+        "e_ij_max",
+        "has_reconstructed",
+        "dos",
+        "builder_meta",
+        "dos_energy_down",
+        "e_total",
         "shape_factor",
-        "uncorrected_energy_per_atom",
-        "has_props",
+        "composition_reduced",
+        "dos_energy_up",
+        "prop_origins",
+        "cbm",
+        "deprecation_reasons",
+        "e_ionic",
+        "homogeneous_poisson",
         "grain_boundaries",
         "e_electronic",
-        "energy_per_atom",
-        "universal_anisotropy",
-        "deprecation_reasons",
-        "database_IDs",
-        "xas",
-        "dos_energy_up",
-        "num_unique_magnetic_sites",
-        "property_name",
-        "composition_reduced",
-        "weighted_surface_energy_EV_PER_ANG2",
-        "formula_anonymous",
-        "weighted_work_function",
-        "homogeneous_poisson",
-        "last_updated",
-        "n",
-        "e_total",
-        "e_ij_max",
-        "weighted_surface_energy",
-        "possible_species",
-        "builder_meta",
-        "total_magnetization_normalized_formula_units",
-        "origins",
-        "types_of_magnetic_species",
-        "num_magnetic_sites",
-        "prop_origins",
         "equilibrium_reaction_energy_per_atom",
-        "phonon_IDs",
-        "dos_energy_down",
-        "efermi",
-        "decomposes_to",
-        "has_reconstructed",
-        "surface_anisotropy",
-        "task_ids",
-        "dos",
         "composition",
-        "e_ionic",
-        "warnings"
+        "universal_anisotropy",
+        "uncorrected_energy_per_atom",
+        "surface_anisotropy",
+        "has_props",
+        "phonon_IDs",
+        "total_magnetization_normalized_formula_units",
+        "database_IDs",
+        "efermi",
+        "weighted_work_function",
+        "decomposes_to",
+        "formula_anonymous",
+        "weighted_surface_energy_EV_PER_ANG2",
+        "xas",
+        "task_ids",
+        "total_magnetization_normalized_vol",
+        "num_unique_magnetic_sites"
       ],
       "unavailable_fields": []
     },
     {
-      "density_atomic": 10.458869675357649,
+      "elements": [
+        "C",
+        "W"
+      ],
+      "total_magnetization": 0.0,
+      "chemsys": "C-W",
       "formula_pretty": "WC",
       "structure": {
         "@module": "pymatgen.core.structure",
@@ -20847,32 +23081,22 @@
           }
         ]
       },
-      "is_metal": true,
-      "elements": [
-        "C",
-        "W"
-      ],
-      "shear_modulus": {
-        "voigt": 269.209,
-        "reuss": 257.093,
-        "vrh": 263.151
-      },
+      "formation_energy_per_atom": -0.1535407450000008,
+      "band_gap": 0.0,
+      "density": 15.547461108133996,
+      "is_stable": true,
+      "energy_above_hull": 0.0,
+      "deprecated": false,
+      "nsites": 2,
+      "density_atomic": 10.458869675357649,
+      "is_magnetic": false,
+      "material_id": "mp-1894",
       "bulk_modulus": {
         "voigt": 381.324,
         "reuss": 379.092,
         "vrh": 380.208
       },
-      "density": 15.547461108133996,
-      "total_magnetization": 0.0,
-      "nelements": 2,
-      "is_stable": true,
-      "is_magnetic": false,
-      "is_gap_direct": false,
-      "volume": 20.917739350715298,
-      "material_id": "mp-1894",
-      "formation_energy_per_atom": -0.1535407450000008,
       "theoretical": false,
-      "band_gap": 0.0,
       "symmetry": {
         "crystal_system": "Hexagonal",
         "symbol": "P-6m2",
@@ -20883,63 +23107,73 @@
         "angle_tolerance": 5.0,
         "version": "2.7.0"
       },
-      "chemsys": "C-W",
-      "deprecated": false,
-      "nsites": 2,
-      "energy_above_hull": 0.0,
+      "is_gap_direct": false,
+      "is_metal": true,
+      "shear_modulus": {
+        "voigt": 269.209,
+        "reuss": 257.093,
+        "vrh": 263.151
+      },
+      "volume": 20.917739350715298,
+      "nelements": 2,
       "fields_not_requested": [
-        "vbm",
-        "bandstructure",
+        "num_magnetic_sites",
+        "n",
         "ordering",
-        "cbm",
-        "total_magnetization_normalized_vol",
+        "warnings",
+        "types_of_magnetic_species",
+        "weighted_surface_energy",
+        "property_name",
+        "energy_per_atom",
+        "possible_species",
+        "vbm",
+        "origins",
+        "bandstructure",
+        "last_updated",
+        "e_ij_max",
+        "has_reconstructed",
+        "dos",
+        "builder_meta",
+        "dos_energy_down",
+        "e_total",
         "shape_factor",
-        "uncorrected_energy_per_atom",
-        "has_props",
+        "composition_reduced",
+        "dos_energy_up",
+        "prop_origins",
+        "cbm",
+        "deprecation_reasons",
+        "e_ionic",
+        "homogeneous_poisson",
         "grain_boundaries",
         "e_electronic",
-        "energy_per_atom",
-        "universal_anisotropy",
-        "deprecation_reasons",
-        "database_IDs",
-        "xas",
-        "dos_energy_up",
-        "num_unique_magnetic_sites",
-        "property_name",
-        "composition_reduced",
-        "weighted_surface_energy_EV_PER_ANG2",
-        "formula_anonymous",
-        "weighted_work_function",
-        "homogeneous_poisson",
-        "last_updated",
-        "n",
-        "e_total",
-        "e_ij_max",
-        "weighted_surface_energy",
-        "possible_species",
-        "builder_meta",
-        "total_magnetization_normalized_formula_units",
-        "origins",
-        "types_of_magnetic_species",
-        "num_magnetic_sites",
-        "prop_origins",
         "equilibrium_reaction_energy_per_atom",
-        "phonon_IDs",
-        "dos_energy_down",
-        "efermi",
-        "decomposes_to",
-        "has_reconstructed",
-        "surface_anisotropy",
-        "task_ids",
-        "dos",
         "composition",
-        "e_ionic",
-        "warnings"
+        "universal_anisotropy",
+        "uncorrected_energy_per_atom",
+        "surface_anisotropy",
+        "has_props",
+        "phonon_IDs",
+        "total_magnetization_normalized_formula_units",
+        "database_IDs",
+        "efermi",
+        "weighted_work_function",
+        "decomposes_to",
+        "formula_anonymous",
+        "weighted_surface_energy_EV_PER_ANG2",
+        "xas",
+        "task_ids",
+        "total_magnetization_normalized_vol",
+        "num_unique_magnetic_sites"
       ],
       "unavailable_fields": []
     },
     {
-      "density_atomic": 13.084748930609065,
+      "elements": [
+        "C",
+        "Zr"
+      ],
+      "total_magnetization": 1.1e-06,
+      "chemsys": "C-Zr",
       "formula_pretty": "ZrC",
       "structure": {
         "@module": "pymatgen.core.structure",
@@ -21020,32 +23254,22 @@
           }
         ]
       },
-      "is_metal": true,
-      "elements": [
-        "C",
-        "Zr"
-      ],
-      "shear_modulus": {
-        "voigt": 159.632,
-        "reuss": 158.869,
-        "vrh": 159.251
-      },
+      "formation_energy_per_atom": -1.0136533575000009,
+      "band_gap": 0.0,
+      "density": 6.550574777068193,
+      "is_stable": true,
+      "energy_above_hull": 0.0,
+      "deprecated": false,
+      "nsites": 2,
+      "density_atomic": 13.084748930609065,
+      "is_magnetic": false,
+      "material_id": "mp-2795",
       "bulk_modulus": {
         "voigt": 219.051,
         "reuss": 219.051,
         "vrh": 219.051
       },
-      "density": 6.550574777068193,
-      "total_magnetization": 1.1e-06,
-      "nelements": 2,
-      "is_stable": true,
-      "is_magnetic": false,
-      "is_gap_direct": false,
-      "volume": 26.16949786121813,
-      "material_id": "mp-2795",
-      "formation_energy_per_atom": -1.0136533575000009,
       "theoretical": false,
-      "band_gap": 0.0,
       "symmetry": {
         "crystal_system": "Cubic",
         "symbol": "Fm-3m",
@@ -21056,58 +23280,63 @@
         "angle_tolerance": 5.0,
         "version": "2.7.0"
       },
-      "chemsys": "C-Zr",
-      "deprecated": false,
-      "nsites": 2,
-      "energy_above_hull": 0.0,
+      "is_gap_direct": false,
+      "is_metal": true,
+      "shear_modulus": {
+        "voigt": 159.632,
+        "reuss": 158.869,
+        "vrh": 159.251
+      },
+      "volume": 26.16949786121813,
+      "nelements": 2,
       "fields_not_requested": [
-        "vbm",
-        "bandstructure",
+        "num_magnetic_sites",
+        "n",
         "ordering",
-        "cbm",
-        "total_magnetization_normalized_vol",
+        "warnings",
+        "types_of_magnetic_species",
+        "weighted_surface_energy",
+        "property_name",
+        "energy_per_atom",
+        "possible_species",
+        "vbm",
+        "origins",
+        "bandstructure",
+        "last_updated",
+        "e_ij_max",
+        "has_reconstructed",
+        "dos",
+        "builder_meta",
+        "dos_energy_down",
+        "e_total",
         "shape_factor",
-        "uncorrected_energy_per_atom",
-        "has_props",
+        "composition_reduced",
+        "dos_energy_up",
+        "prop_origins",
+        "cbm",
+        "deprecation_reasons",
+        "e_ionic",
+        "homogeneous_poisson",
         "grain_boundaries",
         "e_electronic",
-        "energy_per_atom",
-        "universal_anisotropy",
-        "deprecation_reasons",
-        "database_IDs",
-        "xas",
-        "dos_energy_up",
-        "num_unique_magnetic_sites",
-        "property_name",
-        "composition_reduced",
-        "weighted_surface_energy_EV_PER_ANG2",
-        "formula_anonymous",
-        "weighted_work_function",
-        "homogeneous_poisson",
-        "last_updated",
-        "n",
-        "e_total",
-        "e_ij_max",
-        "weighted_surface_energy",
-        "possible_species",
-        "builder_meta",
-        "total_magnetization_normalized_formula_units",
-        "origins",
-        "types_of_magnetic_species",
-        "num_magnetic_sites",
-        "prop_origins",
         "equilibrium_reaction_energy_per_atom",
-        "phonon_IDs",
-        "dos_energy_down",
-        "efermi",
-        "decomposes_to",
-        "has_reconstructed",
-        "surface_anisotropy",
-        "task_ids",
-        "dos",
         "composition",
-        "e_ionic",
-        "warnings"
+        "universal_anisotropy",
+        "uncorrected_energy_per_atom",
+        "surface_anisotropy",
+        "has_props",
+        "phonon_IDs",
+        "total_magnetization_normalized_formula_units",
+        "database_IDs",
+        "efermi",
+        "weighted_work_function",
+        "decomposes_to",
+        "formula_anonymous",
+        "weighted_surface_energy_EV_PER_ANG2",
+        "xas",
+        "task_ids",
+        "total_magnetization_normalized_vol",
+        "num_unique_magnetic_sites"
       ],
       "unavailable_fields": []
     }

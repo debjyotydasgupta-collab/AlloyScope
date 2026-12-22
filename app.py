@@ -17,7 +17,9 @@ from src.crystal_analysis import analyze_crystal_structure, batch_analyze_struct
 from src.crystal_basics import build_ideal_cubic_structure
 from src.dashboard_helpers import (
     PLOTTABLE_NUMERIC_COLUMNS,
+    build_feature_importance_plotly,
     build_ideal_models_dataframe,
+    build_ml_parity_plotly,
     build_property_scatter_plotly,
     compute_cutoff_neighbor_table,
     compute_pair_correlation_stats,
@@ -26,6 +28,14 @@ from src.dashboard_helpers import (
     structure_to_cif_string,
 )
 from src.data_acquisition import acquire_dataset
+from src.ml_models import (
+    ML_TARGET_SPECS,
+    MODEL_NAMES,
+    MLTrainingResult,
+    benchmark_models_for_target,
+    predict_from_structure,
+    train_and_evaluate_model,
+)
 from src.mp_client import MaterialsProjectError, get_query_preset, list_query_presets
 from src.property_analysis import (
     compare_materials,
@@ -60,6 +70,27 @@ def _cached_load_structure(material_id: str, is_ideal_mode: bool) -> Structure:
         struct_type = material_id.replace("Ideal_", "")
         return build_ideal_cubic_structure(struct_type)
     return load_structure_by_id(material_id, structures_dir=STRUCTURES_DIR)
+
+
+@st.cache_resource(show_spinner=False)
+def _cached_train_ml_model(
+    n_rows_key: int,
+    target_col: str,
+    model_name: str,
+) -> MLTrainingResult:
+    full_df = _cached_load_analysis_df()
+    return train_and_evaluate_model(
+        df=full_df,
+        target_column=target_col,
+        model_name=model_name,
+    )
+
+
+@st.cache_data(show_spinner=False)
+def _cached_benchmark_target(n_rows_key: int, target_col: str) -> pd.DataFrame:
+    full_df = _cached_load_analysis_df()
+    bench_df, _ = benchmark_models_for_target(full_df, target_column=target_col)
+    return bench_df
 
 
 def _render_sidebar(full_df: pd.DataFrame) -> tuple[bool, pd.DataFrame]:
@@ -429,12 +460,108 @@ def _render_comparison_tab(filtered_df: pd.DataFrame, is_ideal_mode: bool) -> No
     )
 
 
+def _render_ml_tab(
+    full_df: pd.DataFrame,
+    filtered_df: pd.DataFrame,
+    is_ideal_mode: bool,
+) -> None:
+    """Tab 5: Multi-target ML training, parity plots, importances & live prediction."""
+    st.subheader("Machine Learning Property Predictor")
+    if is_ideal_mode:
+        st.info(
+            "Switch Dataset Mode in the sidebar to the Materials Project Dataset "
+            "to train and evaluate ML property predictors."
+        )
+        return
+
+    st.caption(
+        "Trains leakage-free scikit-learn pipelines using composition descriptors "
+        "(electronegativity, atomic radius, group/row, metal fraction) plus Phase 3 "
+        "crystallographic features (d_NN, CN, ECoN, density, space group, crystal system)."
+    )
+
+    c1, c2 = st.columns(2)
+    target_keys = list(ML_TARGET_SPECS.keys())
+    chosen_target = c1.selectbox(
+        "Target Property to Predict",
+        options=target_keys,
+        index=0,
+        format_func=lambda key: ML_TARGET_SPECS[key].label,
+    )
+    chosen_model = c2.selectbox(
+        "Regression Model",
+        options=list(MODEL_NAMES),
+        index=0,
+    )
+
+    with st.spinner(f"Training {chosen_model} for {ML_TARGET_SPECS[chosen_target].label}..."):
+        result = _cached_train_ml_model(len(full_df), chosen_target, chosen_model)
+
+    m1, m2, m3, m4 = st.columns(4)
+    m1.metric("Valid Materials", f"{result.n_total} ({result.n_train}/{result.n_test} split)")
+    m2.metric("Holdout R²", f"{result.holdout_r2:.3f}")
+    m3.metric(f"Holdout MAE ({result.unit})", f"{result.holdout_mae:.3f}")
+    m4.metric("5-Fold CV R²", f"{result.cv_r2_mean:.3f} ± {result.cv_r2_std:.3f}")
+
+    p1, p2 = st.columns(2)
+    with p1:
+        parity_fig = build_ml_parity_plotly(
+            predictions_df=result.predictions_df,
+            target_label=result.target_label,
+            model_name=result.model_name,
+            holdout_r2=result.holdout_r2,
+            holdout_mae=result.holdout_mae,
+        )
+        st.plotly_chart(parity_fig, width="stretch")
+    with p2:
+        imp_fig = build_feature_importance_plotly(result.feature_importances_df, top_n=12)
+        st.plotly_chart(imp_fig, width="stretch")
+
+    with st.expander("Compare All 4 Models (5-Fold Cross-Validation)", expanded=False):
+        bench_df = _cached_benchmark_target(len(full_df), chosen_target)
+        st.dataframe(bench_df.round(4), width="stretch", hide_index=True)
+
+    st.divider()
+    st.markdown("**Predict Property for an Individual Crystal Structure**")
+    pred_options = [
+        f"{row['material_id']} | {row['formula']} ({row['spacegroup_symbol']})"
+        for _, row in filtered_df.iterrows()
+    ]
+    pred_lookup = {
+        opt: str(row["material_id"])
+        for opt, (_, row) in zip(pred_options, filtered_df.iterrows())
+    }
+    chosen_pred_label = st.selectbox(
+        "Select Material for ML vs. DFT Comparison",
+        options=pred_options,
+        index=0,
+        key="ml_predict_material",
+    )
+    pred_mat_id = pred_lookup[chosen_pred_label]
+    pred_struct = _cached_load_structure(pred_mat_id, is_ideal_mode=False)
+    pred_value = predict_from_structure(pred_struct, trained_result=result)
+
+    row_match = full_df.loc[full_df["material_id"] == pred_mat_id].iloc[0]
+    dft_val = pd.to_numeric(row_match.get(chosen_target), errors="coerce")
+
+    pm1, pm2, pm3 = st.columns(3)
+    pm1.metric(f"ML Predicted ({result.unit})", f"{pred_value:.3f}")
+    pm2.metric(
+        f"Materials Project DFT ({result.unit})",
+        f"{dft_val:.3f}" if pd.notna(dft_val) else "Not in MP",
+    )
+    pm3.metric(
+        f"Prediction Error ({result.unit})",
+        f"{(pred_value - dft_val):+.3f}" if pd.notna(dft_val) else "N/A",
+    )
+
+
 def main() -> None:
     """Entry point for the AlloyScope Streamlit application."""
     st.title("AlloyScope — Computational Materials Explorer")
     st.caption(
         "Interactive crystallography, Materials Project DFT property analysis, "
-        "periodic nearest-neighbour inspection, and 3D structure visualisation."
+        "periodic nearest-neighbour inspection, 3D structure visualisation, and ML prediction."
     )
 
     try:
@@ -453,12 +580,13 @@ def main() -> None:
         )
         return
 
-    tab_explore, tab_viewer, tab_corr, tab_compare = st.tabs(
+    tab_explore, tab_viewer, tab_corr, tab_compare, tab_ml = st.tabs(
         [
             "Dataset Explorer",
             "3D Viewer & Neighbours",
             "Structure–Property Analysis",
             "Material Comparison",
+            "ML Property Predictor",
         ]
     )
 
@@ -470,6 +598,8 @@ def main() -> None:
         _render_correlations_tab(filtered_df, is_ideal_mode=is_ideal_mode)
     with tab_compare:
         _render_comparison_tab(filtered_df, is_ideal_mode=is_ideal_mode)
+    with tab_ml:
+        _render_ml_tab(full_df, filtered_df, is_ideal_mode=is_ideal_mode)
 
 
 if __name__ == "__main__":

@@ -1,0 +1,127 @@
+{
+  "@module": "pymatgen.core.structure",
+  "@class": "Structure",
+  "charge": 0.0,
+  "lattice": {
+    "matrix": [
+      [
+        3.544565,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        3.544565,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        3.544565
+      ]
+    ],
+    "pbc": [
+      true,
+      true,
+      true
+    ],
+    "a": 3.544565,
+    "b": 3.544565,
+    "c": 3.544565,
+    "alpha": 90.0,
+    "beta": 90.0,
+    "gamma": 90.0,
+    "volume": 44.53370566970056
+  },
+  "properties": {},
+  "sites": [
+    {
+      "species": [
+        {
+          "element": "Cr",
+          "occu": 1.0
+        }
+      ],
+      "abc": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "properties": {
+        "magmom": 2.188
+      },
+      "label": "Cr",
+      "xyz": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "species": [
+        {
+          "element": "Ni",
+          "occu": 1.0
+        }
+      ],
+      "abc": [
+        0.0,
+        0.5,
+        0.5
+      ],
+      "properties": {
+        "magmom": -0.027
+      },
+      "label": "Ni",
+      "xyz": [
+        0.0,
+        1.7722825,
+        1.7722825
+      ]
+    },
+    {
+      "species": [
+        {
+          "element": "Ni",
+          "occu": 1.0
+        }
+      ],
+      "abc": [
+        0.5,
+        0.5,
+        0.0
+      ],
+      "properties": {
+        "magmom": -0.027
+      },
+      "label": "Ni",
+      "xyz": [
+        1.7722825,
+        1.7722825,
+        0.0
+      ]
+    },
+    {
+      "species": [
+        {
+          "element": "Ni",
+          "occu": 1.0
+        }
+      ],
+      "abc": [
+        0.5,
+        0.0,
+        0.5
+      ],
+      "properties": {
+        "magmom": -0.027
+      },
+      "label": "Ni",
+      "xyz": [
+        1.7722825,
+        0.0,
+        1.7722825
+      ]
+    }
+  ]
+}

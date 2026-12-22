@@ -1,0 +1,5860 @@
+{
+  "query_name": "nitrides",
+  "category": "Ceramics & Nitrides",
+  "fetched_at_utc": "2026-12-22T17:55:38.507642+00:00",
+  "from_cache": true,
+  "query_params": {
+    "name": "nitrides",
+    "category": "Ceramics & Nitrides",
+    "description": "Hard refractory and wide-gap engineering nitrides (TiN, Si3N4, AlN, BN, ZrN, VN, CrN, GaN, TaN, HfN).",
+    "chemsys": null,
+    "formulas": [
+      "TiN",
+      "Si3N4",
+      "AlN",
+      "BN",
+      "ZrN",
+      "VN",
+      "CrN",
+      "GaN",
+      "TaN",
+      "HfN"
+    ],
+    "elements": null,
+    "exclude_elements": null,
+    "num_elements": null,
+    "is_stable": null,
+    "energy_above_hull": [
+      0.0,
+      0.05
+    ],
+    "deprecated": false,
+    "chunk_size": 100,
+    "num_chunks": 1,
+    "fields": [
+      "material_id",
+      "formula_pretty",
+      "chemsys",
+      "elements",
+      "nelements",
+      "nsites",
+      "volume",
+      "density",
+      "density_atomic",
+      "symmetry",
+      "formation_energy_per_atom",
+      "energy_above_hull",
+      "is_stable",
+      "band_gap",
+      "is_gap_direct",
+      "is_metal",
+      "is_magnetic",
+      "total_magnetization",
+      "bulk_modulus",
+      "shear_modulus",
+      "theoretical",
+      "deprecated",
+      "structure"
+    ]
+  },
+  "record_count": 25,
+  "records": [
+    {
+      "elements": [
+        "Al",
+        "N"
+      ],
+      "total_magnetization": 0.0,
+      "chemsys": "Al-N",
+      "formula_pretty": "AlN",
+      "structure": {
+        "@module": "pymatgen.core.structure",
+        "@class": "Structure",
+        "charge": 0.0,
+        "lattice": {
+          "matrix": [
+            [
+              3.128588,
+              0.0,
+              0.0
+            ],
+            [
+              -1.564294,
+              2.709437,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              5.016955
+            ]
+          ],
+          "pbc": [
+            true,
+            true,
+            true
+          ],
+          "a": 3.128588,
+          "b": 3.128588271953502,
+          "c": 5.016955,
+          "alpha": 90.0,
+          "beta": 90.0,
+          "gamma": 119.99999712453396,
+          "volume": 42.52728307818043
+        },
+        "properties": {},
+        "sites": [
+          {
+            "species": [
+              {
+                "element": "Al",
+                "occu": 1.0
+              }
+            ],
+            "abc": [
+              0.666667,
+              0.333333,
+              0.499287
+            ],
+            "properties": {},
+            "label": "Al",
+            "xyz": [
+              1.5642955642940004,
+              0.9031447635209999,
+              2.504900411085
+            ]
+          },
+          {
+            "species": [
+              {
+                "element": "Al",
+                "occu": 1.0
+              }
+            ],
+            "abc": [
+              0.333333,
+              0.666667,
+              0.999287
+            ],
+            "properties": {},
+            "label": "Al",
+            "xyz": [
+              -1.564294000111488e-06,
+              1.806292236479,
+              5.0133779110850005
+            ]
+          },
+          {
+            "species": [
+              {
+                "element": "N",
+                "occu": 1.0
+              }
+            ],
+            "abc": [
+              0.666667,
+              0.333333,
+              0.880713
+            ],
+            "properties": {},
+            "label": "N",
+            "xyz": [
+              1.5642955642940004,
+              0.9031447635209999,
+              4.418497488915
+            ]
+          },
+          {
+            "species": [
+              {
+                "element": "N",
+                "occu": 1.0
+              }
+            ],
+            "abc": [
+              0.333333,
+              0.666667,
+              0.380713
+            ],
+            "properties": {},
+            "label": "N",
+            "xyz": [
+              -1.564294000111488e-06,
+              1.806292236479,
+              1.9100199889150002
+            ]
+          }
+        ]
+      },
+      "formation_energy_per_atom": -1.6796721718749996,
+      "band_gap": 4.0536,
+      "density": 3.2008897176145172,
+      "is_stable": true,
+      "energy_above_hull": 0.0,
+      "deprecated": false,
+      "nsites": 4,
+      "density_atomic": 10.631820769545108,
+      "is_magnetic": false,
+      "material_id": "mp-661",
+      "bulk_modulus": {
+        "voigt": 195.038,
+        "reuss": 194.202,
+        "vrh": 194.62
+      },
+      "theoretical": false,
+      "symmetry": {
+        "crystal_system": "Hexagonal",
+        "symbol": "P6_3mc",
+        "hall": "P 6c -2c",
+        "number": 186,
+        "point_group": "6mm",
+        "symprec": 0.1,
+        "angle_tolerance": 5.0,
+        "version": "2.7.0"
+      },
+      "is_gap_direct": true,
+      "is_metal": false,
+      "shear_modulus": {
+        "voigt": 122.74,
+        "reuss": 121.871,
+        "vrh": 122.306
+      },
+      "volume": 42.52728307818043,
+      "nelements": 2,
+      "fields_not_requested": [
+        "num_magnetic_sites",
+        "n",
+        "ordering",
+        "warnings",
+        "types_of_magnetic_species",
+        "weighted_surface_energy",
+        "property_name",
+        "energy_per_atom",
+        "possible_species",
+        "vbm",
+        "origins",
+        "bandstructure",
+        "last_updated",
+        "e_ij_max",
+        "has_reconstructed",
+        "dos",
+        "builder_meta",
+        "dos_energy_down",
+        "e_total",
+        "shape_factor",
+        "composition_reduced",
+        "dos_energy_up",
+        "prop_origins",
+        "cbm",
+        "deprecation_reasons",
+        "e_ionic",
+        "homogeneous_poisson",
+        "grain_boundaries",
+        "e_electronic",
+        "equilibrium_reaction_energy_per_atom",
+        "composition",
+        "universal_anisotropy",
+        "uncorrected_energy_per_atom",
+        "surface_anisotropy",
+        "has_props",
+        "phonon_IDs",
+        "total_magnetization_normalized_formula_units",
+        "database_IDs",
+        "efermi",
+        "weighted_work_function",
+        "decomposes_to",
+        "formula_anonymous",
+        "weighted_surface_energy_EV_PER_ANG2",
+        "xas",
+        "task_ids",
+        "total_magnetization_normalized_vol",
+        "num_unique_magnetic_sites"
+      ],
+      "unavailable_fields": []
+    },
+    {
+      "elements": [
+        "Al",
+        "N"
+      ],
+      "total_magnetization": 0.0,
+      "chemsys": "Al-N",
+      "formula_pretty": "AlN",
+      "structure": {
+        "@module": "pymatgen.core.structure",
+        "@class": "Structure",
+        "charge": 0.0,
+        "lattice": {
+          "matrix": [
+            [
+              2.67483448,
+              -0.0,
+              1.54431663
+            ],
+            [
+              0.89161216,
+              2.52185818,
+              1.54431663
+            ],
+            [
+              0.0,
+              0.0,
+              3.08863425
+            ]
+          ],
+          "pbc": [
+            true,
+            true,
+            true
+          ],
+          "a": 3.088632925598545,
+          "b": 3.0886331568490513,
+          "c": 3.08863425,
+          "alpha": 59.999998895237546,
+          "beta": 59.999996418508914,
+          "gamma": 59.99998772204792,
+          "volume": 20.83454669051882
+        },
+        "properties": {},
+        "sites": [
+          {
+            "species": [
+              {
+                "element": "Al",
+                "occu": 1.0
+              }
+            ],
+            "abc": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "properties": {},
+            "label": "Al",
+            "xyz": [
+              0.0,
+              0.0,
+              0.0
+            ]
+          },
+          {
+            "species": [
+              {
+                "element": "N",
+                "occu": 1.0
+              }
+            ],
+            "abc": [
+              0.25,
+              0.25,
+              0.25
+            ],
+            "properties": {},
+            "label": "N",
+            "xyz": [
+              0.8916116599999999,
+              0.630464545,
+              1.5443168775
+            ]
+          }
+        ]
+      },
+      "formation_energy_per_atom": -1.658923009375,
+      "band_gap": 3.3036000000000003,
+      "density": 3.2668131720133866,
+      "is_stable": false,
+      "energy_above_hull": 0.020749162499999585,
+      "deprecated": false,
+      "nsites": 2,
+      "density_atomic": 10.41727334525941,
+      "is_magnetic": false,
+      "material_id": "mp-1700",
+      "bulk_modulus": {
+        "voigt": 194.648,
+        "reuss": 194.648,
+        "vrh": 194.648
+      },
+      "theoretical": true,
+      "symmetry": {
+        "crystal_system": "Cubic",
+        "symbol": "F-43m",
+        "hall": "F -4 2 3",
+        "number": 216,
+        "point_group": "-43m",
+        "symprec": 0.1,
+        "angle_tolerance": 5.0,
+        "version": "2.7.0"
+      },
+      "is_gap_direct": false,
+      "is_metal": false,
+      "shear_modulus": {
+        "voigt": 134.454,
+        "reuss": 106.974,
+        "vrh": 120.714
+      },
+      "volume": 20.83454669051882,
+      "nelements": 2,
+      "fields_not_requested": [
+        "num_magnetic_sites",
+        "n",
+        "ordering",
+        "warnings",
+        "types_of_magnetic_species",
+        "weighted_surface_energy",
+        "property_name",
+        "energy_per_atom",
+        "possible_species",
+        "vbm",
+        "origins",
+        "bandstructure",
+        "last_updated",
+        "e_ij_max",
+        "has_reconstructed",
+        "dos",
+        "builder_meta",
+        "dos_energy_down",
+        "e_total",
+        "shape_factor",
+        "composition_reduced",
+        "dos_energy_up",
+        "prop_origins",
+        "cbm",
+        "deprecation_reasons",
+        "e_ionic",
+        "homogeneous_poisson",
+        "grain_boundaries",
+        "e_electronic",
+        "equilibrium_reaction_energy_per_atom",
+        "composition",
+        "universal_anisotropy",
+        "uncorrected_energy_per_atom",
+        "surface_anisotropy",
+        "has_props",
+        "phonon_IDs",
+        "total_magnetization_normalized_formula_units",
+        "database_IDs",
+        "efermi",
+        "weighted_work_function",
+        "decomposes_to",
+        "formula_anonymous",
+        "weighted_surface_energy_EV_PER_ANG2",
+        "xas",
+        "task_ids",
+        "total_magnetization_normalized_vol",
+        "num_unique_magnetic_sites"
+      ],
+      "unavailable_fields": []
+    },
+    {
+      "elements": [
+        "B",
+        "N"
+      ],
+      "total_magnetization": 0.0,
+      "chemsys": "B-N",
+      "formula_pretty": "BN",
+      "structure": {
+        "@module": "pymatgen.core.structure",
+        "@class": "Structure",
+        "charge": 0.0,
+        "lattice": {
+          "matrix": [
+            [
+              2.512428,
+              0.0,
+              0.0
+            ],
+            [
+              -1.256214,
+              2.175827,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              7.707265
+            ]
+          ],
+          "pbc": [
+            true,
+            true,
+            true
+          ],
+          "a": 2.512428,
+          "b": 2.5124284562400976,
+          "c": 7.707265,
+          "alpha": 90.0,
+          "beta": 90.0,
+          "gamma": 119.99999399294317,
+          "volume": 42.13260173230655
+        },
+        "properties": {},
+        "sites": [
+          {
+            "species": [
+              {
+                "element": "B",
+                "occu": 1.0
+              }
+            ],
+            "abc": [
+              0.333333,
+              0.666667,
+              0.25
+            ],
+            "properties": {},
+            "label": "B",
+            "xyz": [
+              -1.2562140000449418e-06,
+              1.450552058609,
+              1.92681625
+            ]
+          },
+          {
+            "species": [
+              {
+                "element": "B",
+                "occu": 1.0
+              }
+            ],
+            "abc": [
+              0.666667,
+              0.333333,
+              0.75
+            ],
+            "properties": {},
+            "label": "B",
+            "xyz": [
+              1.2562152562139999,
+              0.725274941391,
+              5.78044875
+            ]
+          },
+          {
+            "species": [
+              {
+                "element": "N",
+                "occu": 1.0
+              }
+            ],
+            "abc": [
+              0.333333,
+              0.666667,
+              0.75
+            ],
+            "properties": {},
+            "label": "N",
+            "xyz": [
+              -1.2562140000449418e-06,
+              1.450552058609,
+              5.78044875
+            ]
+          },
+          {
+            "species": [
+              {
+                "element": "N",
+                "occu": 1.0
+              }
+            ],
+            "abc": [
+              0.666667,
+              0.333333,
+              0.25
+            ],
+            "properties": {},
+            "label": "N",
+            "xyz": [
+              1.2562152562139999,
+              0.725274941391,
+              1.92681625
+            ]
+          }
+        ]
+      },
+      "formation_energy_per_atom": -1.4072748981250012,
+      "band_gap": 4.4828,
+      "density": 1.9562409514879866,
+      "is_stable": false,
+      "energy_above_hull": 0.005704095000000464,
+      "deprecated": false,
+      "nsites": 4,
+      "density_atomic": 10.533150433076637,
+      "is_magnetic": false,
+      "material_id": "mp-984",
+      "bulk_modulus": {
+        "voigt": 200.265,
+        "reuss": 4.649,
+        "vrh": 102.457
+      },
+      "theoretical": false,
+      "symmetry": {
+        "crystal_system": "Hexagonal",
+        "symbol": "P6_3/mmc",
+        "hall": "-P 6c 2c",
+        "number": 194,
+        "point_group": "6/mmm",
+        "symprec": 0.1,
+        "angle_tolerance": 5.0,
+        "version": "2.7.0"
+      },
+      "is_gap_direct": false,
+      "is_metal": false,
+      "shear_modulus": {
+        "voigt": 145.021,
+        "reuss": 1.9500000000000002,
+        "vrh": 73.485
+      },
+      "volume": 42.13260173230655,
+      "nelements": 2,
+      "fields_not_requested": [
+        "num_magnetic_sites",
+        "n",
+        "ordering",
+        "warnings",
+        "types_of_magnetic_species",
+        "weighted_surface_energy",
+        "property_name",
+        "energy_per_atom",
+        "possible_species",
+        "vbm",
+        "origins",
+        "bandstructure",
+        "last_updated",
+        "e_ij_max",
+        "has_reconstructed",
+        "dos",
+        "builder_meta",
+        "dos_energy_down",
+        "e_total",
+        "shape_factor",
+        "composition_reduced",
+        "dos_energy_up",
+        "prop_origins",
+        "cbm",
+        "deprecation_reasons",
+        "e_ionic",
+        "homogeneous_poisson",
+        "grain_boundaries",
+        "e_electronic",
+        "equilibrium_reaction_energy_per_atom",
+        "composition",
+        "universal_anisotropy",
+        "uncorrected_energy_per_atom",
+        "surface_anisotropy",
+        "has_props",
+        "phonon_IDs",
+        "total_magnetization_normalized_formula_units",
+        "database_IDs",
+        "efermi",
+        "weighted_work_function",
+        "decomposes_to",
+        "formula_anonymous",
+        "weighted_surface_energy_EV_PER_ANG2",
+        "xas",
+        "task_ids",
+        "total_magnetization_normalized_vol",
+        "num_unique_magnetic_sites"
+      ],
+      "unavailable_fields": []
+    },
+    {
+      "elements": [
+        "B",
+        "N"
+      ],
+      "total_magnetization": 0.0,
+      "chemsys": "B-N",
+      "formula_pretty": "BN",
+      "structure": {
+        "@module": "pymatgen.core.structure",
+        "@class": "Structure",
+        "charge": 0.0,
+        "lattice": {
+          "matrix": [
+            [
+              2.50163994,
+              -0.0,
+              -0.0
+            ],
+            [
+              -1.25081897,
+              2.16648338,
+              0.0
+            ],
+            [
+              -0.0,
+              -0.0,
+              7.36932017
+            ]
+          ],
+          "pbc": [
+            true,
+            true,
+            true
+          ],
+          "a": 2.50163994,
+          "b": 2.5016391289568696,
+          "c": 7.36932017,
+          "alpha": 90.0,
+          "beta": 90.0,
+          "gamma": 119.99998427815865,
+          "volume": 39.93995665343799
+        },
+        "properties": {},
+        "sites": [
+          {
+            "species": [
+              {
+                "element": "B",
+                "occu": 1.0
+              }
+            ],
+            "abc": [
+              0.666667,
+              0.333333,
+              0.75
+            ],
+            "properties": {},
+            "label": "B",
+            "xyz": [
+              1.2508215541529701,
+              0.72216040450554,
+              5.5269901274999995
+            ]
+          },
+          {
+            "species": [
+              {
+                "element": "B",
+                "occu": 1.0
+              }
+            ],
+            "abc": [
+              0.333333,
+              0.666667,
+              0.25
+            ],
+            "properties": {},
+            "label": "B",
+            "xyz": [
+              -5.841529701067216e-07,
+              1.44432297549446,
+              1.8423300425
+            ]
+          },
+          {
+            "species": [
+              {
+                "element": "N",
+                "occu": 1.0
+              }
+            ],
+            "abc": [
+              -0.0,
+              0.0,
+              0.75
+            ],
+            "properties": {},
+            "label": "N",
+            "xyz": [
+              0.0,
+              0.0,
+              5.5269901274999995
+            ]
+          },
+          {
+            "species": [
+              {
+                "element": "N",
+                "occu": 1.0
+              }
+            ],
+            "abc": [
+              0.0,
+              0.0,
+              0.25
+            ],
+            "properties": {},
+            "label": "N",
+            "xyz": [
+              0.0,
+              0.0,
+              1.8423300425
+            ]
+          }
+        ]
+      },
+      "formation_energy_per_atom": -1.4052741006250002,
+      "band_gap": 4.2704,
+      "density": 2.0636357123932183,
+      "is_stable": false,
+      "energy_above_hull": 0.007704892500001392,
+      "deprecated": false,
+      "nsites": 4,
+      "density_atomic": 9.984989163359497,
+      "is_magnetic": false,
+      "material_id": "mp-7991",
+      "bulk_modulus": {
+        "voigt": 190.752,
+        "reuss": 5.059,
+        "vrh": 97.905
+      },
+      "theoretical": false,
+      "symmetry": {
+        "crystal_system": "Hexagonal",
+        "symbol": "P6_3/mmc",
+        "hall": "-P 6c 2c",
+        "number": 194,
+        "point_group": "6/mmm",
+        "symprec": 0.1,
+        "angle_tolerance": 5.0,
+        "version": "2.7.0"
+      },
+      "is_gap_direct": false,
+      "is_metal": false,
+      "shear_modulus": {
+        "voigt": 137.855,
+        "reuss": -1.699,
+        "vrh": 68.078
+      },
+      "volume": 39.93995665343799,
+      "nelements": 2,
+      "fields_not_requested": [
+        "num_magnetic_sites",
+        "n",
+        "ordering",
+        "warnings",
+        "types_of_magnetic_species",
+        "weighted_surface_energy",
+        "property_name",
+        "energy_per_atom",
+        "possible_species",
+        "vbm",
+        "origins",
+        "bandstructure",
+        "last_updated",
+        "e_ij_max",
+        "has_reconstructed",
+        "dos",
+        "builder_meta",
+        "dos_energy_down",
+        "e_total",
+        "shape_factor",
+        "composition_reduced",
+        "dos_energy_up",
+        "prop_origins",
+        "cbm",
+        "deprecation_reasons",
+        "e_ionic",
+        "homogeneous_poisson",
+        "grain_boundaries",
+        "e_electronic",
+        "equilibrium_reaction_energy_per_atom",
+        "composition",
+        "universal_anisotropy",
+        "uncorrected_energy_per_atom",
+        "surface_anisotropy",
+        "has_props",
+        "phonon_IDs",
+        "total_magnetization_normalized_formula_units",
+        "database_IDs",
+        "efermi",
+        "weighted_work_function",
+        "decomposes_to",
+        "formula_anonymous",
+        "weighted_surface_energy_EV_PER_ANG2",
+        "xas",
+        "task_ids",
+        "total_magnetization_normalized_vol",
+        "num_unique_magnetic_sites"
+      ],
+      "unavailable_fields": []
+    },
+    {
+      "elements": [
+        "B",
+        "N"
+      ],
+      "total_magnetization": 0.0,
+      "chemsys": "B-N",
+      "formula_pretty": "BN",
+      "structure": {
+        "@module": "pymatgen.core.structure",
+        "@class": "Structure",
+        "charge": 0.0,
+        "lattice": {
+          "matrix": [
+            [
+              2.48250895,
+              0.11172821,
+              2.69970855
+            ],
+            [
+              1.12678551,
+              2.21487779,
+              2.69970855
+            ],
+            [
+              0.1733252,
+              0.11172821,
+              3.66350148
+            ]
+          ],
+          "pbc": [
+            true,
+            true,
+            true
+          ],
+          "a": 3.669299679050896,
+          "b": 3.6692990427497656,
+          "c": 3.669300738809376,
+          "alpha": 39.871980932224425,
+          "beta": 39.87199350122776,
+          "gamma": 39.871995799899466,
+          "volume": 18.289328952794964
+        },
+        "properties": {},
+        "sites": [
+          {
+            "species": [
+              {
+                "element": "B",
+                "occu": 1.0
+              }
+            ],
+            "abc": [
+              0.9996712,
+              0.9996712,
+              0.9996712
+            ],
+            "properties": {},
+            "label": "B",
+            "xyz": [
+              3.781375934655792,
+              2.437532485711752,
+              9.059938692370896
+            ]
+          },
+          {
+            "species": [
+              {
+                "element": "N",
+                "occu": 1.0
+              }
+            ],
+            "abc": [
+              0.3327618,
+              0.3327618,
+              0.3327618
+            ],
+            "properties": {},
+            "label": "N",
+            "xyz": [
+              1.258711326776988,
+              0.811384480721178,
+              3.015793099934244
+            ]
+          }
+        ]
+      },
+      "formation_energy_per_atom": -1.4129261906250008,
+      "band_gap": 4.3887,
+      "density": 2.2532680426439637,
+      "is_stable": false,
+      "energy_above_hull": 5.280250000083697e-05,
+      "deprecated": false,
+      "nsites": 2,
+      "density_atomic": 9.14466447639748,
+      "is_magnetic": false,
+      "material_id": "mp-13150",
+      "bulk_modulus": {
+        "voigt": 199.736,
+        "reuss": -10.483,
+        "vrh": 94.626
+      },
+      "theoretical": true,
+      "symmetry": {
+        "crystal_system": "Trigonal",
+        "symbol": "R3m",
+        "hall": "R 3 -2\"",
+        "number": 160,
+        "point_group": "3m",
+        "symprec": 0.1,
+        "angle_tolerance": 5.0,
+        "version": "2.7.0"
+      },
+      "is_gap_direct": false,
+      "is_metal": false,
+      "shear_modulus": {
+        "voigt": 133.068,
+        "reuss": 8.979,
+        "vrh": 71.023
+      },
+      "volume": 18.28932895279496,
+      "nelements": 2,
+      "fields_not_requested": [
+        "num_magnetic_sites",
+        "n",
+        "ordering",
+        "warnings",
+        "types_of_magnetic_species",
+        "weighted_surface_energy",
+        "property_name",
+        "energy_per_atom",
+        "possible_species",
+        "vbm",
+        "origins",
+        "bandstructure",
+        "last_updated",
+        "e_ij_max",
+        "has_reconstructed",
+        "dos",
+        "builder_meta",
+        "dos_energy_down",
+        "e_total",
+        "shape_factor",
+        "composition_reduced",
+        "dos_energy_up",
+        "prop_origins",
+        "cbm",
+        "deprecation_reasons",
+        "e_ionic",
+        "homogeneous_poisson",
+        "grain_boundaries",
+        "e_electronic",
+        "equilibrium_reaction_energy_per_atom",
+        "composition",
+        "universal_anisotropy",
+        "uncorrected_energy_per_atom",
+        "surface_anisotropy",
+        "has_props",
+        "phonon_IDs",
+        "total_magnetization_normalized_formula_units",
+        "database_IDs",
+        "efermi",
+        "weighted_work_function",
+        "decomposes_to",
+        "formula_anonymous",
+        "weighted_surface_energy_EV_PER_ANG2",
+        "xas",
+        "task_ids",
+        "total_magnetization_normalized_vol",
+        "num_unique_magnetic_sites"
+      ],
+      "unavailable_fields": []
+    },
+    {
+      "elements": [
+        "B",
+        "N"
+      ],
+      "total_magnetization": 0.0,
+      "chemsys": "B-N",
+      "formula_pretty": "BN",
+      "structure": {
+        "@module": "pymatgen.core.structure",
+        "@class": "Structure",
+        "charge": 0.0,
+        "lattice": {
+          "matrix": [
+            [
+              2.50222507,
+              0.0,
+              0.0
+            ],
+            [
+              -1.25111303,
+              2.16699127,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              6.76565424
+            ]
+          ],
+          "pbc": [
+            true,
+            true,
+            true
+          ],
+          "a": 2.50222507,
+          "b": 2.5022260045991036,
+          "c": 6.76565424,
+          "alpha": 90.0,
+          "beta": 90.0,
+          "gamma": 120.00000073240665,
+          "volume": 36.68540618899864
+        },
+        "properties": {},
+        "sites": [
+          {
+            "species": [
+              {
+                "element": "B",
+                "occu": 1.0
+              }
+            ],
+            "abc": [
+              -0.0,
+              0.0,
+              0.0
+            ],
+            "properties": {},
+            "label": "B",
+            "xyz": [
+              0.0,
+              0.0,
+              0.0
+            ]
+          },
+          {
+            "species": [
+              {
+                "element": "B",
+                "occu": 1.0
+              }
+            ],
+            "abc": [
+              0.333333,
+              0.666667,
+              0.5
+            ],
+            "properties": {},
+            "label": "B",
+            "xyz": [
+              -1.5811126999887293e-06,
+              1.44466156899709,
+              3.38282712
+            ]
+          },
+          {
+            "species": [
+              {
+                "element": "N",
+                "occu": 1.0
+              }
+            ],
+            "abc": [
+              0.333333,
+              0.666667,
+              -0.0
+            ],
+            "properties": {},
+            "label": "N",
+            "xyz": [
+              -1.5811126999887293e-06,
+              1.44466156899709,
+              0.0
+            ]
+          },
+          {
+            "species": [
+              {
+                "element": "N",
+                "occu": 1.0
+              }
+            ],
+            "abc": [
+              0.666667,
+              0.333333,
+              0.5
+            ],
+            "properties": {},
+            "label": "N",
+            "xyz": [
+              1.2511136211127,
+              0.7223297010029099,
+              3.38282712
+            ]
+          }
+        ]
+      },
+      "formation_energy_per_atom": -1.4129789931250016,
+      "band_gap": 4.422000000000001,
+      "density": 2.246711416437543,
+      "is_stable": true,
+      "energy_above_hull": 0.0,
+      "deprecated": false,
+      "nsites": 4,
+      "density_atomic": 9.17135154724966,
+      "is_magnetic": false,
+      "material_id": "mp-604884",
+      "bulk_modulus": {
+        "voigt": 200.391,
+        "reuss": 4.415,
+        "vrh": 102.403
+      },
+      "theoretical": true,
+      "symmetry": {
+        "crystal_system": "Hexagonal",
+        "symbol": "P-6m2",
+        "hall": "P -6 2",
+        "number": 187,
+        "point_group": "-6m2",
+        "symprec": 0.1,
+        "angle_tolerance": 5.0,
+        "version": "2.7.0"
+      },
+      "is_gap_direct": false,
+      "is_metal": false,
+      "shear_modulus": {
+        "voigt": 145.111,
+        "reuss": 1.718,
+        "vrh": 73.415
+      },
+      "volume": 36.68540618899864,
+      "nelements": 2,
+      "fields_not_requested": [
+        "num_magnetic_sites",
+        "n",
+        "ordering",
+        "warnings",
+        "types_of_magnetic_species",
+        "weighted_surface_energy",
+        "property_name",
+        "energy_per_atom",
+        "possible_species",
+        "vbm",
+        "origins",
+        "bandstructure",
+        "last_updated",
+        "e_ij_max",
+        "has_reconstructed",
+        "dos",
+        "builder_meta",
+        "dos_energy_down",
+        "e_total",
+        "shape_factor",
+        "composition_reduced",
+        "dos_energy_up",
+        "prop_origins",
+        "cbm",
+        "deprecation_reasons",
+        "e_ionic",
+        "homogeneous_poisson",
+        "grain_boundaries",
+        "e_electronic",
+        "equilibrium_reaction_energy_per_atom",
+        "composition",
+        "universal_anisotropy",
+        "uncorrected_energy_per_atom",
+        "surface_anisotropy",
+        "has_props",
+        "phonon_IDs",
+        "total_magnetization_normalized_formula_units",
+        "database_IDs",
+        "efermi",
+        "weighted_work_function",
+        "decomposes_to",
+        "formula_anonymous",
+        "weighted_surface_energy_EV_PER_ANG2",
+        "xas",
+        "task_ids",
+        "total_magnetization_normalized_vol",
+        "num_unique_magnetic_sites"
+      ],
+      "unavailable_fields": []
+    },
+    {
+      "elements": [
+        "B",
+        "N"
+      ],
+      "total_magnetization": 0.0,
+      "chemsys": "B-N",
+      "formula_pretty": "BN",
+      "structure": {
+        "@module": "pymatgen.core.structure",
+        "@class": "Structure",
+        "charge": 0.0,
+        "lattice": {
+          "matrix": [
+            [
+              2.50188883,
+              -0.0,
+              0.0
+            ],
+            [
+              -1.25094342,
+              2.16669906,
+              0.0
+            ],
+            [
+              0.0,
+              -0.0,
+              6.85461568
+            ]
+          ],
+          "pbc": [
+            true,
+            true,
+            true
+          ],
+          "a": 2.50188883,
+          "b": 2.501888138315976,
+          "c": 6.85461568,
+          "alpha": 90.0,
+          "beta": 90.0,
+          "gamma": 119.99998283378764,
+          "volume": 37.15777607045509
+        },
+        "properties": {},
+        "sites": [
+          {
+            "species": [
+              {
+                "element": "B",
+                "occu": 1.0
+              }
+            ],
+            "abc": [
+              0.0,
+              0.0,
+              0.0249978
+            ],
+            "properties": {},
+            "label": "B",
+            "xyz": [
+              0.0,
+              0.0,
+              0.171350311845504
+            ]
+          },
+          {
+            "species": [
+              {
+                "element": "B",
+                "occu": 1.0
+              }
+            ],
+            "abc": [
+              0.0,
+              -0.0,
+              0.5249978
+            ],
+            "properties": {},
+            "label": "B",
+            "xyz": [
+              0.0,
+              0.0,
+              3.5986581518455036
+            ]
+          },
+          {
+            "species": [
+              {
+                "element": "N",
+                "occu": 1.0
+              }
+            ],
+            "abc": [
+              0.666667,
+              0.333333,
+              0.5250022
+            ],
+            "properties": {},
+            "label": "N",
+            "xyz": [
+              1.25094599761075,
+              0.72223229776698,
+              3.598688312154496
+            ]
+          },
+          {
+            "species": [
+              {
+                "element": "N",
+                "occu": 1.0
+              }
+            ],
+            "abc": [
+              0.333333,
+              0.666667,
+              0.0250022
+            ],
+            "properties": {},
+            "label": "N",
+            "xyz": [
+              -5.876107500579764e-07,
+              1.44446676223302,
+              0.171380472154496
+            ]
+          }
+        ]
+      },
+      "formation_energy_per_atom": -1.4112335681250006,
+      "band_gap": 3.9706,
+      "density": 2.218149997599205,
+      "is_stable": false,
+      "energy_above_hull": 0.0017454250000010774,
+      "deprecated": false,
+      "nsites": 4,
+      "density_atomic": 9.289444017613773,
+      "is_magnetic": false,
+      "material_id": "mp-629015",
+      "bulk_modulus": {
+        "voigt": 195.562,
+        "reuss": 3.8689999999999998,
+        "vrh": 99.716
+      },
+      "theoretical": true,
+      "symmetry": {
+        "crystal_system": "Hexagonal",
+        "symbol": "P6_3/mmc",
+        "hall": "-P 6c 2c",
+        "number": 194,
+        "point_group": "6/mmm",
+        "symprec": 0.1,
+        "angle_tolerance": 5.0,
+        "version": "2.7.0"
+      },
+      "is_gap_direct": false,
+      "is_metal": false,
+      "shear_modulus": {
+        "voigt": 141.473,
+        "reuss": 0.511,
+        "vrh": 70.992
+      },
+      "volume": 37.15777607045509,
+      "nelements": 2,
+      "fields_not_requested": [
+        "num_magnetic_sites",
+        "n",
+        "ordering",
+        "warnings",
+        "types_of_magnetic_species",
+        "weighted_surface_energy",
+        "property_name",
+        "energy_per_atom",
+        "possible_species",
+        "vbm",
+        "origins",
+        "bandstructure",
+        "last_updated",
+        "e_ij_max",
+        "has_reconstructed",
+        "dos",
+        "builder_meta",
+        "dos_energy_down",
+        "e_total",
+        "shape_factor",
+        "composition_reduced",
+        "dos_energy_up",
+        "prop_origins",
+        "cbm",
+        "deprecation_reasons",
+        "e_ionic",
+        "homogeneous_poisson",
+        "grain_boundaries",
+        "e_electronic",
+        "equilibrium_reaction_energy_per_atom",
+        "composition",
+        "universal_anisotropy",
+        "uncorrected_energy_per_atom",
+        "surface_anisotropy",
+        "has_props",
+        "phonon_IDs",
+        "total_magnetization_normalized_formula_units",
+        "database_IDs",
+        "efermi",
+        "weighted_work_function",
+        "decomposes_to",
+        "formula_anonymous",
+        "weighted_surface_energy_EV_PER_ANG2",
+        "xas",
+        "task_ids",
+        "total_magnetization_normalized_vol",
+        "num_unique_magnetic_sites"
+      ],
+      "unavailable_fields": []
+    },
+    {
+      "elements": [
+        "B",
+        "N"
+      ],
+      "total_magnetization": 0.0,
+      "chemsys": "B-N",
+      "formula_pretty": "BN",
+      "structure": {
+        "@module": "pymatgen.core.structure",
+        "@class": "Structure",
+        "charge": 0.0,
+        "lattice": {
+          "matrix": [
+            [
+              1.2516321,
+              0.0,
+              3.49531583
+            ],
+            [
+              1.2516321,
+              0.0,
+              -3.49531583
+            ],
+            [
+              -1.2516321,
+              2.16609124,
+              0.0
+            ]
+          ],
+          "pbc": [
+            true,
+            true,
+            true
+          ],
+          "a": 3.7126561469113994,
+          "b": 3.7126561469113994,
+          "c": 2.5017062524915166,
+          "alpha": 99.7103748468172,
+          "beta": 99.7103748468172,
+          "gamma": 140.5962850097191,
+          "volume": 18.952646323898716
+        },
+        "properties": {},
+        "sites": [
+          {
+            "species": [
+              {
+                "element": "B",
+                "occu": 1.0
+              }
+            ],
+            "abc": [
+              4.865e-05,
+              4.865e-05,
+              9.731e-05
+            ],
+            "properties": {},
+            "label": "B",
+            "xyz": [
+              -1.2516321000005616e-08,
+              0.0002107823385644,
+              0.0
+            ]
+          },
+          {
+            "species": [
+              {
+                "element": "N",
+                "occu": 1.0
+              }
+            ],
+            "abc": [
+              0.66665135,
+              0.66665135,
+              0.33330269
+            ],
+            "properties": {},
+            "label": "N",
+            "xyz": [
+              1.251632112516321,
+              0.7219640370774356,
+              0.0
+            ]
+          }
+        ]
+      },
+      "formation_energy_per_atom": -1.4116915706250008,
+      "band_gap": 3.7682,
+      "density": 2.1744066631354984,
+      "is_stable": false,
+      "energy_above_hull": 0.001287422500000801,
+      "deprecated": false,
+      "nsites": 2,
+      "density_atomic": 9.476323161949358,
+      "is_magnetic": false,
+      "material_id": "mp-685145",
+      "bulk_modulus": null,
+      "theoretical": false,
+      "symmetry": {
+        "crystal_system": "Orthorhombic",
+        "symbol": "Fmm2",
+        "hall": "F 2 -2",
+        "number": 42,
+        "point_group": "mm2",
+        "symprec": 0.1,
+        "angle_tolerance": 5.0,
+        "version": "2.7.0"
+      },
+      "is_gap_direct": false,
+      "is_metal": false,
+      "shear_modulus": null,
+      "volume": 18.952646323898716,
+      "nelements": 2,
+      "fields_not_requested": [
+        "num_magnetic_sites",
+        "n",
+        "ordering",
+        "warnings",
+        "types_of_magnetic_species",
+        "weighted_surface_energy",
+        "property_name",
+        "energy_per_atom",
+        "possible_species",
+        "vbm",
+        "origins",
+        "bandstructure",
+        "last_updated",
+        "e_ij_max",
+        "has_reconstructed",
+        "dos",
+        "builder_meta",
+        "dos_energy_down",
+        "e_total",
+        "shape_factor",
+        "composition_reduced",
+        "dos_energy_up",
+        "prop_origins",
+        "cbm",
+        "deprecation_reasons",
+        "e_ionic",
+        "homogeneous_poisson",
+        "grain_boundaries",
+        "e_electronic",
+        "equilibrium_reaction_energy_per_atom",
+        "composition",
+        "universal_anisotropy",
+        "uncorrected_energy_per_atom",
+        "surface_anisotropy",
+        "has_props",
+        "phonon_IDs",
+        "total_magnetization_normalized_formula_units",
+        "database_IDs",
+        "efermi",
+        "weighted_work_function",
+        "decomposes_to",
+        "formula_anonymous",
+        "weighted_surface_energy_EV_PER_ANG2",
+        "xas",
+        "task_ids",
+        "total_magnetization_normalized_vol",
+        "num_unique_magnetic_sites"
+      ],
+      "unavailable_fields": []
+    },
+    {
+      "elements": [
+        "Cr",
+        "N"
+      ],
+      "total_magnetization": 2.9433927,
+      "chemsys": "Cr-N",
+      "formula_pretty": "CrN",
+      "structure": {
+        "@module": "pymatgen.core.structure",
+        "@class": "Structure",
+        "charge": 0.0,
+        "lattice": {
+          "matrix": [
+            [
+              2.566364,
+              3e-08,
+              1.48169102
+            ],
+            [
+              0.85545538,
+              2.4195915,
+              1.48169102
+            ],
+            [
+              -0.0,
+              -0.0,
+              2.96338203
+            ]
+          ],
+          "pbc": [
+            true,
+            true,
+            true
+          ],
+          "a": 2.963381929357848,
+          "b": 2.9633823939532062,
+          "c": 2.96338203,
+          "alpha": 60.000003951119375,
+          "beta": 59.99999876492027,
+          "gamma": 59.99999002394092,
+          "volume": 18.40127627696478
+        },
+        "properties": {},
+        "sites": [
+          {
+            "species": [
+              {
+                "element": "Cr",
+                "occu": 1.0
+              }
+            ],
+            "abc": [
+              -0.0,
+              0.0,
+              -0.0
+            ],
+            "properties": {},
+            "label": "Cr",
+            "xyz": [
+              0.0,
+              0.0,
+              0.0
+            ]
+          },
+          {
+            "species": [
+              {
+                "element": "N",
+                "occu": 1.0
+              }
+            ],
+            "abc": [
+              0.5,
+              0.5,
+              0.5
+            ],
+            "properties": {},
+            "label": "N",
+            "xyz": [
+              1.71090969,
+              1.209795765,
+              2.963382035
+            ]
+          }
+        ]
+      },
+      "formation_energy_per_atom": -0.7491868193749998,
+      "band_gap": 0.0,
+      "density": 5.956120999895725,
+      "is_stable": true,
+      "energy_above_hull": 0.0,
+      "deprecated": false,
+      "nsites": 2,
+      "density_atomic": 9.20063813848239,
+      "is_magnetic": false,
+      "material_id": "mp-2132",
+      "bulk_modulus": {
+        "voigt": -28.194,
+        "reuss": 283.987,
+        "vrh": 127.896
+      },
+      "theoretical": false,
+      "symmetry": {
+        "crystal_system": "Cubic",
+        "symbol": "Fm-3m",
+        "hall": "-F 4 2 3",
+        "number": 225,
+        "point_group": "m-3m",
+        "symprec": 0.1,
+        "angle_tolerance": 5.0,
+        "version": "2.7.0"
+      },
+      "is_gap_direct": false,
+      "is_metal": true,
+      "shear_modulus": {
+        "voigt": 106.638,
+        "reuss": 87.849,
+        "vrh": 97.244
+      },
+      "volume": 18.40127627696478,
+      "nelements": 2,
+      "fields_not_requested": [
+        "num_magnetic_sites",
+        "n",
+        "ordering",
+        "warnings",
+        "types_of_magnetic_species",
+        "weighted_surface_energy",
+        "property_name",
+        "energy_per_atom",
+        "possible_species",
+        "vbm",
+        "origins",
+        "bandstructure",
+        "last_updated",
+        "e_ij_max",
+        "has_reconstructed",
+        "dos",
+        "builder_meta",
+        "dos_energy_down",
+        "e_total",
+        "shape_factor",
+        "composition_reduced",
+        "dos_energy_up",
+        "prop_origins",
+        "cbm",
+        "deprecation_reasons",
+        "e_ionic",
+        "homogeneous_poisson",
+        "grain_boundaries",
+        "e_electronic",
+        "equilibrium_reaction_energy_per_atom",
+        "composition",
+        "universal_anisotropy",
+        "uncorrected_energy_per_atom",
+        "surface_anisotropy",
+        "has_props",
+        "phonon_IDs",
+        "total_magnetization_normalized_formula_units",
+        "database_IDs",
+        "efermi",
+        "weighted_work_function",
+        "decomposes_to",
+        "formula_anonymous",
+        "weighted_surface_energy_EV_PER_ANG2",
+        "xas",
+        "task_ids",
+        "total_magnetization_normalized_vol",
+        "num_unique_magnetic_sites"
+      ],
+      "unavailable_fields": []
+    },
+    {
+      "elements": [
+        "Cr",
+        "N"
+      ],
+      "total_magnetization": 0.0001241,
+      "chemsys": "Cr-N",
+      "formula_pretty": "CrN",
+      "structure": {
+        "@module": "pymatgen.core.structure",
+        "@class": "Structure",
+        "charge": 0.0,
+        "lattice": {
+          "matrix": [
+            [
+              -2.127788,
+              2.127835,
+              -4e-06
+            ],
+            [
+              6.7e-05,
+              -2.127776,
+              2.127766
+            ],
+            [
+              1.92357,
+              1.923616,
+              4.051465
+            ]
+          ],
+          "pbc": [
+            true,
+            true,
+            true
+          ],
+          "a": 3.009179881659619,
+          "b": 3.009122606578369,
+          "c": 4.8800398263314415,
+          "alpha": 72.04154709276862,
+          "beta": 89.99932859059652,
+          "gamma": 120.0015468755256,
+          "volume": 35.76031329104303
+        },
+        "properties": {},
+        "sites": [
+          {
+            "species": [
+              {
+                "element": "Cr",
+                "occu": 1.0
+              }
+            ],
+            "abc": [
+              0.5,
+              1e-06,
+              0.5
+            ],
+            "properties": {
+              "magmom": -2.493
+            },
+            "label": "Cr",
+            "xyz": [
+              -0.10210899993299993,
+              2.0257233722240002,
+              2.025732627766
+            ]
+          },
+          {
+            "species": [
+              {
+                "element": "Cr",
+                "occu": 1.0
+              }
+            ],
+            "abc": [
+              4e-06,
+              2e-06,
+              0.0
+            ],
+            "properties": {
+              "magmom": 2.493
+            },
+            "label": "Cr",
+            "xyz": [
+              -8.511018e-06,
+              4.2557880000000005e-06,
+              4.255516e-06
+            ]
+          },
+          {
+            "species": [
+              {
+                "element": "N",
+                "occu": 1.0
+              }
+            ],
+            "abc": [
+              0.249998,
+              0.499987,
+              0.249955
+            ],
+            "properties": {
+              "magmom": 0.0
+            },
+            "label": "N",
+            "xyz": [
+              -0.0511033059449999,
+              -0.05108840730199993,
+              2.076538273125
+            ]
+          },
+          {
+            "species": [
+              {
+                "element": "N",
+                "occu": 1.0
+              }
+            ],
+            "abc": [
+              0.749999,
+              0.50001,
+              0.750045
+            ],
+            "properties": {
+              "magmom": 0.0
+            },
+            "label": "N",
+            "xyz": [
+              -0.1530413108919999,
+              1.9747634071250002,
+              4.1026823435890005
+            ]
+          }
+        ]
+      },
+      "formation_energy_per_atom": -0.708122064374999,
+      "band_gap": 0.0,
+      "density": 6.129712967898676,
+      "is_stable": false,
+      "energy_above_hull": 0.04106475500000073,
+      "deprecated": false,
+      "nsites": 4,
+      "density_atomic": 8.940078322760758,
+      "is_magnetic": true,
+      "material_id": "mp-1232560",
+      "bulk_modulus": null,
+      "theoretical": true,
+      "symmetry": {
+        "crystal_system": "Trigonal",
+        "symbol": "R-3m",
+        "hall": "-R 3 2\"",
+        "number": 166,
+        "point_group": "-3m",
+        "symprec": 0.1,
+        "angle_tolerance": 5.0,
+        "version": "2.7.0"
+      },
+      "is_gap_direct": false,
+      "is_metal": true,
+      "shear_modulus": null,
+      "volume": 35.76031329104303,
+      "nelements": 2,
+      "fields_not_requested": [
+        "num_magnetic_sites",
+        "n",
+        "ordering",
+        "warnings",
+        "types_of_magnetic_species",
+        "weighted_surface_energy",
+        "property_name",
+        "energy_per_atom",
+        "possible_species",
+        "vbm",
+        "origins",
+        "bandstructure",
+        "last_updated",
+        "e_ij_max",
+        "has_reconstructed",
+        "dos",
+        "builder_meta",
+        "dos_energy_down",
+        "e_total",
+        "shape_factor",
+        "composition_reduced",
+        "dos_energy_up",
+        "prop_origins",
+        "cbm",
+        "deprecation_reasons",
+        "e_ionic",
+        "homogeneous_poisson",
+        "grain_boundaries",
+        "e_electronic",
+        "equilibrium_reaction_energy_per_atom",
+        "composition",
+        "universal_anisotropy",
+        "uncorrected_energy_per_atom",
+        "surface_anisotropy",
+        "has_props",
+        "phonon_IDs",
+        "total_magnetization_normalized_formula_units",
+        "database_IDs",
+        "efermi",
+        "weighted_work_function",
+        "decomposes_to",
+        "formula_anonymous",
+        "weighted_surface_energy_EV_PER_ANG2",
+        "xas",
+        "task_ids",
+        "total_magnetization_normalized_vol",
+        "num_unique_magnetic_sites"
+      ],
+      "unavailable_fields": []
+    },
+    {
+      "elements": [
+        "Cr",
+        "N"
+      ],
+      "total_magnetization": 0.0003595,
+      "chemsys": "Cr-N",
+      "formula_pretty": "CrN",
+      "structure": {
+        "@module": "pymatgen.core.structure",
+        "@class": "Structure",
+        "charge": 0.0,
+        "lattice": {
+          "matrix": [
+            [
+              -2.10805,
+              2.108114,
+              4.4e-05
+            ],
+            [
+              -1.985683,
+              -1.98568,
+              4.105086
+            ],
+            [
+              4.142295,
+              2.034377,
+              2.163151
+            ]
+          ],
+          "pbc": [
+            true,
+            true,
+            true
+          ],
+          "a": 2.981278155662769,
+          "b": 4.973690089489392,
+          "c": 5.096716579716298,
+          "alpha": 97.67378141964731,
+          "beta": 107.00339936345053,
+          "gamma": 89.99976868161623,
+          "volume": 71.56231405539805
+        },
+        "properties": {},
+        "sites": [
+          {
+            "species": [
+              {
+                "element": "Cr",
+                "occu": 1.0
+              }
+            ],
+            "abc": [
+              0.748763,
+              0.261682,
+              0.497623
+            ],
+            "properties": {
+              "magmom": -2.421
+            },
+            "label": "Cr",
+            "xyz": [
+              -0.036746076170999675,
+              2.071213835093,
+              2.150693750297
+            ]
+          },
+          {
+            "species": [
+              {
+                "element": "Cr",
+                "occu": 1.0
+              }
+            ],
+            "abc": [
+              0.001231,
+              0.988318,
+              0.002363
+            ],
+            "properties": {
+              "magmom": -2.422
+            },
+            "label": "Cr",
+            "xyz": [
+              -1.9552930176590002,
+              -1.9550809650549998,
+              4.062241965325001
+            ]
+          },
+          {
+            "species": [
+              {
+                "element": "Cr",
+                "occu": 1.0
+              }
+            ],
+            "abc": [
+              0.501236,
+              0.488382,
+              0.002384
+            ],
+            "properties": {
+              "magmom": 2.422
+            },
+            "label": "Cr",
+            "xyz": [
+              -2.016527153426,
+              0.09174221391200012,
+              2.0100291172199998
+            ]
+          },
+          {
+            "species": [
+              {
+                "element": "Cr",
+                "occu": 1.0
+              }
+            ],
+            "abc": [
+              0.248761,
+              0.761635,
+              0.497614
+            ],
+            "properties": {
+              "magmom": 2.421
+            },
+            "label": "Cr",
+            "xyz": [
+              0.024497686374999716,
+              0.02438763643200037,
+              4.2030023428079994
+            ]
+          },
+          {
+            "species": [
+              {
+                "element": "N",
+                "occu": 1.0
+              }
+            ],
+            "abc": [
+              0.375003,
+              0.124999,
+              0.750005
+            ],
+            "properties": {
+              "magmom": -0.01
+            },
+            "label": "N",
+            "xyz": [
+              2.068008498008,
+              2.068133981907,
+              2.135522210801
+            ]
+          },
+          {
+            "species": [
+              {
+                "element": "N",
+                "occu": 1.0
+              }
+            ],
+            "abc": [
+              0.125023,
+              0.374966,
+              0.250039
+            ],
+            "properties": {
+              "magmom": 0.0
+            },
+            "label": "N",
+            "xyz": [
+              0.02761695257699981,
+              0.02767384044499993,
+              2.080145290977
+            ]
+          },
+          {
+            "species": [
+              {
+                "element": "N",
+                "occu": 1.0
+              }
+            ],
+            "abc": [
+              0.874998,
+              0.624994,
+              0.749995
+            ],
+            "properties": {
+              "magmom": 0.01
+            },
+            "label": "N",
+            "xyz": [
+              0.02112104372299939,
+              2.129330025967,
+              4.188045053641
+            ]
+          },
+          {
+            "species": [
+              {
+                "element": "N",
+                "occu": 1.0
+              }
+            ],
+            "abc": [
+              0.624986,
+              0.875024,
+              0.249977
+            ],
+            "properties": {
+              "magmom": -0.0
+            },
+            "label": "N",
+            "xyz": [
+              -2.0195435414769998,
+              0.08857153941300022,
+              4.132814268975
+            ]
+          }
+        ]
+      },
+      "formation_energy_per_atom": -0.701616664374999,
+      "band_gap": 0.0,
+      "density": 6.126142202347949,
+      "is_stable": false,
+      "energy_above_hull": 0.047570155000000724,
+      "deprecated": false,
+      "nsites": 8,
+      "density_atomic": 8.945289256924756,
+      "is_magnetic": true,
+      "material_id": "mp-1232782",
+      "bulk_modulus": null,
+      "theoretical": true,
+      "symmetry": {
+        "crystal_system": "Monoclinic",
+        "symbol": "C2/m",
+        "hall": "-C 2y",
+        "number": 12,
+        "point_group": "2/m",
+        "symprec": 0.1,
+        "angle_tolerance": 5.0,
+        "version": "2.7.0"
+      },
+      "is_gap_direct": false,
+      "is_metal": true,
+      "shear_modulus": null,
+      "volume": 71.56231405539805,
+      "nelements": 2,
+      "fields_not_requested": [
+        "num_magnetic_sites",
+        "n",
+        "ordering",
+        "warnings",
+        "types_of_magnetic_species",
+        "weighted_surface_energy",
+        "property_name",
+        "energy_per_atom",
+        "possible_species",
+        "vbm",
+        "origins",
+        "bandstructure",
+        "last_updated",
+        "e_ij_max",
+        "has_reconstructed",
+        "dos",
+        "builder_meta",
+        "dos_energy_down",
+        "e_total",
+        "shape_factor",
+        "composition_reduced",
+        "dos_energy_up",
+        "prop_origins",
+        "cbm",
+        "deprecation_reasons",
+        "e_ionic",
+        "homogeneous_poisson",
+        "grain_boundaries",
+        "e_electronic",
+        "equilibrium_reaction_energy_per_atom",
+        "composition",
+        "universal_anisotropy",
+        "uncorrected_energy_per_atom",
+        "surface_anisotropy",
+        "has_props",
+        "phonon_IDs",
+        "total_magnetization_normalized_formula_units",
+        "database_IDs",
+        "efermi",
+        "weighted_work_function",
+        "decomposes_to",
+        "formula_anonymous",
+        "weighted_surface_energy_EV_PER_ANG2",
+        "xas",
+        "task_ids",
+        "total_magnetization_normalized_vol",
+        "num_unique_magnetic_sites"
+      ],
+      "unavailable_fields": []
+    },
+    {
+      "elements": [
+        "Cr",
+        "N"
+      ],
+      "total_magnetization": 0.0001518,
+      "chemsys": "Cr-N",
+      "formula_pretty": "CrN",
+      "structure": {
+        "@module": "pymatgen.core.structure",
+        "@class": "Structure",
+        "charge": 0.0,
+        "lattice": {
+          "matrix": [
+            [
+              -2.123567,
+              2.123548,
+              3e-06
+            ],
+            [
+              -5e-06,
+              1e-06,
+              4.109614
+            ],
+            [
+              4.051172,
+              4.051178,
+              -3e-06
+            ]
+          ],
+          "pbc": [
+            true,
+            true,
+            true
+          ],
+          "a": 3.003163817010654,
+          "b": 4.1096140000031625,
+          "c": 5.72922662854918,
+          "alpha": 90.00006943541099,
+          "beta": 90.00021389085522,
+          "gamma": 89.99988361398215,
+          "volume": 70.70922167159108
+        },
+        "properties": {},
+        "sites": [
+          {
+            "species": [
+              {
+                "element": "Cr",
+                "occu": 1.0
+              }
+            ],
+            "abc": [
+              0.5,
+              0.5,
+              0.228615
+            ],
+            "properties": {
+              "magmom": -2.382
+            },
+            "label": "Cr",
+            "xyz": [
+              -0.13562731321999977,
+              1.9879345584700001,
+              2.054807814155
+            ]
+          },
+          {
+            "species": [
+              {
+                "element": "Cr",
+                "occu": 1.0
+              }
+            ],
+            "abc": [
+              0.0,
+              0.0,
+              0.521368
+            ],
+            "properties": {
+              "magmom": -2.382
+            },
+            "label": "Cr",
+            "xyz": [
+              2.1121514432960002,
+              2.1121545715040004,
+              -1.5641040000000003e-06
+            ]
+          },
+          {
+            "species": [
+              {
+                "element": "Cr",
+                "occu": 1.0
+              }
+            ],
+            "abc": [
+              0.499998,
+              0.499999,
+              0.728678
+            ],
+            "properties": {
+              "magmom": 2.383
+            },
+            "label": "Cr",
+            "xyz": [
+              1.8902181577550003,
+              4.013774535587,
+              2.054802204346
+            ]
+          },
+          {
+            "species": [
+              {
+                "element": "Cr",
+                "occu": 1.0
+              }
+            ],
+            "abc": [
+              2e-06,
+              0.999999,
+              0.02132
+            ],
+            "properties": {
+              "magmom": 2.383
+            },
+            "label": "Cr",
+            "xyz": [
+              0.086361739911,
+              0.08637636205499999,
+              4.109609826431999
+            ]
+          },
+          {
+            "species": [
+              {
+                "element": "N",
+                "occu": 1.0
+              }
+            ],
+            "abc": [
+              0.0,
+              0.5,
+              0.482432
+            ],
+            "properties": {
+              "magmom": 0.015
+            },
+            "label": "N",
+            "xyz": [
+              1.9544125103040002,
+              1.9544184048960003,
+              2.054805552704
+            ]
+          },
+          {
+            "species": [
+              {
+                "element": "N",
+                "occu": 1.0
+              }
+            ],
+            "abc": [
+              0.5,
+              0.0,
+              0.767425
+            ],
+            "properties": {
+              "magmom": -0.015
+            },
+            "label": "N",
+            "xyz": [
+              2.0471871721,
+              4.1707492766500005,
+              -8.022750000000003e-07
+            ]
+          },
+          {
+            "species": [
+              {
+                "element": "N",
+                "occu": 1.0
+              }
+            ],
+            "abc": [
+              0.0,
+              0.5,
+              0.98259
+            ],
+            "properties": {
+              "magmom": -0.015
+            },
+            "label": "N",
+            "xyz": [
+              3.9806385954800003,
+              3.98064749102,
+              2.0548040522299997
+            ]
+          },
+          {
+            "species": [
+              {
+                "element": "N",
+                "occu": 1.0
+              }
+            ],
+            "abc": [
+              0.500001,
+              1e-06,
+              0.267573
+            ],
+            "properties": {
+              "magmom": 0.015
+            },
+            "label": "N",
+            "xyz": [
+              0.022198621984000022,
+              2.1457619745430003,
+              4.806897999999999e-06
+            ]
+          }
+        ]
+      },
+      "formation_energy_per_atom": -0.7266751643749991,
+      "band_gap": 0.0,
+      "density": 6.200052862533326,
+      "is_stable": false,
+      "energy_above_hull": 0.02251165500000063,
+      "deprecated": false,
+      "nsites": 8,
+      "density_atomic": 8.838652708948885,
+      "is_magnetic": true,
+      "material_id": "mp-1232890",
+      "bulk_modulus": null,
+      "theoretical": true,
+      "symmetry": {
+        "crystal_system": "Orthorhombic",
+        "symbol": "Pmmn",
+        "hall": "P 2 2ab -1ab",
+        "number": 59,
+        "point_group": "mmm",
+        "symprec": 0.1,
+        "angle_tolerance": 5.0,
+        "version": "2.7.0"
+      },
+      "is_gap_direct": false,
+      "is_metal": true,
+      "shear_modulus": null,
+      "volume": 70.70922167159108,
+      "nelements": 2,
+      "fields_not_requested": [
+        "num_magnetic_sites",
+        "n",
+        "ordering",
+        "warnings",
+        "types_of_magnetic_species",
+        "weighted_surface_energy",
+        "property_name",
+        "energy_per_atom",
+        "possible_species",
+        "vbm",
+        "origins",
+        "bandstructure",
+        "last_updated",
+        "e_ij_max",
+        "has_reconstructed",
+        "dos",
+        "builder_meta",
+        "dos_energy_down",
+        "e_total",
+        "shape_factor",
+        "composition_reduced",
+        "dos_energy_up",
+        "prop_origins",
+        "cbm",
+        "deprecation_reasons",
+        "e_ionic",
+        "homogeneous_poisson",
+        "grain_boundaries",
+        "e_electronic",
+        "equilibrium_reaction_energy_per_atom",
+        "composition",
+        "universal_anisotropy",
+        "uncorrected_energy_per_atom",
+        "surface_anisotropy",
+        "has_props",
+        "phonon_IDs",
+        "total_magnetization_normalized_formula_units",
+        "database_IDs",
+        "efermi",
+        "weighted_work_function",
+        "decomposes_to",
+        "formula_anonymous",
+        "weighted_surface_energy_EV_PER_ANG2",
+        "xas",
+        "task_ids",
+        "total_magnetization_normalized_vol",
+        "num_unique_magnetic_sites"
+      ],
+      "unavailable_fields": []
+    },
+    {
+      "elements": [
+        "Ga",
+        "N"
+      ],
+      "total_magnetization": 0.0,
+      "chemsys": "Ga-N",
+      "formula_pretty": "GaN",
+      "structure": {
+        "@module": "pymatgen.core.structure",
+        "@class": "Structure",
+        "charge": 0.0,
+        "lattice": {
+          "matrix": [
+            [
+              3.18892989,
+              -0.0,
+              0.0
+            ],
+            [
+              -1.59446545,
+              2.76169519,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              5.19235725
+            ]
+          ],
+          "pbc": [
+            true,
+            true,
+            true
+          ],
+          "a": 3.18892989,
+          "b": 3.188930917049292,
+          "c": 5.19235725,
+          "alpha": 90.0,
+          "beta": 90.0,
+          "gamma": 119.9999998231426,
+          "volume": 45.72832358928343
+        },
+        "properties": {},
+        "sites": [
+          {
+            "species": [
+              {
+                "element": "Ga",
+                "occu": 1.0
+              }
+            ],
+            "abc": [
+              0.666667,
+              0.333333,
+              0.49908371
+            ],
+            "properties": {},
+            "label": "Ga",
+            "xyz": [
+              1.5944663711317801,
+              0.92056414276827,
+              2.5914209199753975
+            ]
+          },
+          {
+            "species": [
+              {
+                "element": "Ga",
+                "occu": 1.0
+              }
+            ],
+            "abc": [
+              0.333333,
+              0.666667,
+              0.99908371
+            ],
+            "properties": {},
+            "label": "Ga",
+            "xyz": [
+              -1.9311317802639394e-06,
+              1.8411310472317302,
+              5.187599544975397
+            ]
+          },
+          {
+            "species": [
+              {
+                "element": "N",
+                "occu": 1.0
+              }
+            ],
+            "abc": [
+              0.666667,
+              0.333333,
+              0.87591629
+            ],
+            "properties": {},
+            "label": "N",
+            "xyz": [
+              1.5944663711317801,
+              0.92056414276827,
+              4.5480702987746024
+            ]
+          },
+          {
+            "species": [
+              {
+                "element": "N",
+                "occu": 1.0
+              }
+            ],
+            "abc": [
+              0.333333,
+              0.666667,
+              0.37591629
+            ],
+            "properties": {},
+            "label": "N",
+            "xyz": [
+              -1.9311317802639394e-06,
+              1.8411310472317302,
+              1.9518916737746024
+            ]
+          }
+        ]
+      },
+      "formation_energy_per_atom": -0.670049406875,
+      "band_gap": 1.7375999999999996,
+      "density": 6.080976828616325,
+      "is_stable": true,
+      "energy_above_hull": 0.0,
+      "deprecated": false,
+      "nsites": 4,
+      "density_atomic": 11.432080897320857,
+      "is_magnetic": false,
+      "material_id": "mp-804",
+      "bulk_modulus": {
+        "voigt": 172.144,
+        "reuss": 172.144,
+        "vrh": 172.144
+      },
+      "theoretical": false,
+      "symmetry": {
+        "crystal_system": "Hexagonal",
+        "symbol": "P6_3mc",
+        "hall": "P 6c -2c",
+        "number": 186,
+        "point_group": "6mm",
+        "symprec": 0.1,
+        "angle_tolerance": 5.0,
+        "version": "2.7.0"
+      },
+      "is_gap_direct": true,
+      "is_metal": false,
+      "shear_modulus": {
+        "voigt": 106.225,
+        "reuss": 103.485,
+        "vrh": 104.855
+      },
+      "volume": 45.72832358928343,
+      "nelements": 2,
+      "fields_not_requested": [
+        "num_magnetic_sites",
+        "n",
+        "ordering",
+        "warnings",
+        "types_of_magnetic_species",
+        "weighted_surface_energy",
+        "property_name",
+        "energy_per_atom",
+        "possible_species",
+        "vbm",
+        "origins",
+        "bandstructure",
+        "last_updated",
+        "e_ij_max",
+        "has_reconstructed",
+        "dos",
+        "builder_meta",
+        "dos_energy_down",
+        "e_total",
+        "shape_factor",
+        "composition_reduced",
+        "dos_energy_up",
+        "prop_origins",
+        "cbm",
+        "deprecation_reasons",
+        "e_ionic",
+        "homogeneous_poisson",
+        "grain_boundaries",
+        "e_electronic",
+        "equilibrium_reaction_energy_per_atom",
+        "composition",
+        "universal_anisotropy",
+        "uncorrected_energy_per_atom",
+        "surface_anisotropy",
+        "has_props",
+        "phonon_IDs",
+        "total_magnetization_normalized_formula_units",
+        "database_IDs",
+        "efermi",
+        "weighted_work_function",
+        "decomposes_to",
+        "formula_anonymous",
+        "weighted_surface_energy_EV_PER_ANG2",
+        "xas",
+        "task_ids",
+        "total_magnetization_normalized_vol",
+        "num_unique_magnetic_sites"
+      ],
+      "unavailable_fields": []
+    },
+    {
+      "elements": [
+        "Ga",
+        "N"
+      ],
+      "total_magnetization": 0.0,
+      "chemsys": "Ga-N",
+      "formula_pretty": "GaN",
+      "structure": {
+        "@module": "pymatgen.core.structure",
+        "@class": "Structure",
+        "charge": 0.0,
+        "lattice": {
+          "matrix": [
+            [
+              2.75996222,
+              0.0,
+              1.59346579
+            ],
+            [
+              0.91998808,
+              2.60211902,
+              1.59346579
+            ],
+            [
+              0.0,
+              -0.0,
+              3.18693158
+            ]
+          ],
+          "pbc": [
+            true,
+            true,
+            true
+          ],
+          "a": 3.1869302910053823,
+          "b": 3.1869318608166335,
+          "c": 3.18693158,
+          "alpha": 60.00000291482207,
+          "beta": 59.999986620478744,
+          "gamma": 59.99999526923677,
+          "volume": 22.887746471078287
+        },
+        "properties": {},
+        "sites": [
+          {
+            "species": [
+              {
+                "element": "Ga",
+                "occu": 1.0
+              }
+            ],
+            "abc": [
+              0.0,
+              -0.0,
+              0.0
+            ],
+            "properties": {},
+            "label": "Ga",
+            "xyz": [
+              0.0,
+              0.0,
+              0.0
+            ]
+          },
+          {
+            "species": [
+              {
+                "element": "N",
+                "occu": 1.0
+              }
+            ],
+            "abc": [
+              0.25,
+              0.25,
+              0.25
+            ],
+            "properties": {},
+            "label": "N",
+            "xyz": [
+              0.919987575,
+              0.650529755,
+              1.59346579
+            ]
+          }
+        ]
+      },
+      "formation_energy_per_atom": -0.6633181693749997,
+      "band_gap": 1.5703999999999998,
+      "density": 6.074710686551947,
+      "is_stable": false,
+      "energy_above_hull": 0.0067312375000003755,
+      "deprecated": false,
+      "nsites": 2,
+      "density_atomic": 11.443873235539144,
+      "is_magnetic": false,
+      "material_id": "mp-830",
+      "bulk_modulus": {
+        "voigt": 171.704,
+        "reuss": 171.704,
+        "vrh": 171.704
+      },
+      "theoretical": true,
+      "symmetry": {
+        "crystal_system": "Cubic",
+        "symbol": "F-43m",
+        "hall": "F -4 2 3",
+        "number": 216,
+        "point_group": "-43m",
+        "symprec": 0.1,
+        "angle_tolerance": 5.0,
+        "version": "2.7.0"
+      },
+      "is_gap_direct": true,
+      "is_metal": false,
+      "shear_modulus": {
+        "voigt": 112.066,
+        "reuss": 94.227,
+        "vrh": 103.147
+      },
+      "volume": 22.887746471078287,
+      "nelements": 2,
+      "fields_not_requested": [
+        "num_magnetic_sites",
+        "n",
+        "ordering",
+        "warnings",
+        "types_of_magnetic_species",
+        "weighted_surface_energy",
+        "property_name",
+        "energy_per_atom",
+        "possible_species",
+        "vbm",
+        "origins",
+        "bandstructure",
+        "last_updated",
+        "e_ij_max",
+        "has_reconstructed",
+        "dos",
+        "builder_meta",
+        "dos_energy_down",
+        "e_total",
+        "shape_factor",
+        "composition_reduced",
+        "dos_energy_up",
+        "prop_origins",
+        "cbm",
+        "deprecation_reasons",
+        "e_ionic",
+        "homogeneous_poisson",
+        "grain_boundaries",
+        "e_electronic",
+        "equilibrium_reaction_energy_per_atom",
+        "composition",
+        "universal_anisotropy",
+        "uncorrected_energy_per_atom",
+        "surface_anisotropy",
+        "has_props",
+        "phonon_IDs",
+        "total_magnetization_normalized_formula_units",
+        "database_IDs",
+        "efermi",
+        "weighted_work_function",
+        "decomposes_to",
+        "formula_anonymous",
+        "weighted_surface_energy_EV_PER_ANG2",
+        "xas",
+        "task_ids",
+        "total_magnetization_normalized_vol",
+        "num_unique_magnetic_sites"
+      ],
+      "unavailable_fields": []
+    },
+    {
+      "elements": [
+        "Hf",
+        "N"
+      ],
+      "total_magnetization": 4e-07,
+      "chemsys": "Hf-N",
+      "formula_pretty": "HfN",
+      "structure": {
+        "@module": "pymatgen.core.structure",
+        "@class": "Structure",
+        "charge": 0.0,
+        "lattice": {
+          "matrix": [
+            [
+              2.76285319,
+              0.0,
+              1.59513462
+            ],
+            [
+              0.92095106,
+              2.60484263,
+              1.59513462
+            ],
+            [
+              0.0,
+              0.0,
+              3.19026823
+            ]
+          ],
+          "pbc": [
+            true,
+            true,
+            true
+          ],
+          "a": 3.190268359466915,
+          "b": 3.190268082450593,
+          "c": 3.19026823,
+          "alpha": 59.999987997426075,
+          "beta": 59.99999086979587,
+          "gamma": 59.999991100692235,
+          "volume": 22.95971528254751
+        },
+        "properties": {},
+        "sites": [
+          {
+            "species": [
+              {
+                "element": "Hf",
+                "occu": 1.0
+              }
+            ],
+            "abc": [
+              0.0,
+              -0.0,
+              0.0
+            ],
+            "properties": {},
+            "label": "Hf",
+            "xyz": [
+              0.0,
+              0.0,
+              0.0
+            ]
+          },
+          {
+            "species": [
+              {
+                "element": "N",
+                "occu": 1.0
+              }
+            ],
+            "abc": [
+              0.5,
+              0.5,
+              0.5
+            ],
+            "properties": {},
+            "label": "N",
+            "xyz": [
+              1.841902125,
+              1.302421315,
+              3.190268735
+            ]
+          }
+        ]
+      },
+      "formation_energy_per_atom": -1.9824780593750013,
+      "band_gap": 0.0,
+      "density": 13.922136535863249,
+      "is_stable": true,
+      "energy_above_hull": 0.0,
+      "deprecated": false,
+      "nsites": 2,
+      "density_atomic": 11.479857641273755,
+      "is_magnetic": false,
+      "material_id": "mp-2828",
+      "bulk_modulus": {
+        "voigt": 270.382,
+        "reuss": 270.382,
+        "vrh": 270.382
+      },
+      "theoretical": false,
+      "symmetry": {
+        "crystal_system": "Cubic",
+        "symbol": "Fm-3m",
+        "hall": "-F 4 2 3",
+        "number": 225,
+        "point_group": "m-3m",
+        "symprec": 0.1,
+        "angle_tolerance": 5.0,
+        "version": "2.7.0"
+      },
+      "is_gap_direct": false,
+      "is_metal": true,
+      "shear_modulus": {
+        "voigt": 171.029,
+        "reuss": 157.492,
+        "vrh": 164.261
+      },
+      "volume": 22.95971528254751,
+      "nelements": 2,
+      "fields_not_requested": [
+        "num_magnetic_sites",
+        "n",
+        "ordering",
+        "warnings",
+        "types_of_magnetic_species",
+        "weighted_surface_energy",
+        "property_name",
+        "energy_per_atom",
+        "possible_species",
+        "vbm",
+        "origins",
+        "bandstructure",
+        "last_updated",
+        "e_ij_max",
+        "has_reconstructed",
+        "dos",
+        "builder_meta",
+        "dos_energy_down",
+        "e_total",
+        "shape_factor",
+        "composition_reduced",
+        "dos_energy_up",
+        "prop_origins",
+        "cbm",
+        "deprecation_reasons",
+        "e_ionic",
+        "homogeneous_poisson",
+        "grain_boundaries",
+        "e_electronic",
+        "equilibrium_reaction_energy_per_atom",
+        "composition",
+        "universal_anisotropy",
+        "uncorrected_energy_per_atom",
+        "surface_anisotropy",
+        "has_props",
+        "phonon_IDs",
+        "total_magnetization_normalized_formula_units",
+        "database_IDs",
+        "efermi",
+        "weighted_work_function",
+        "decomposes_to",
+        "formula_anonymous",
+        "weighted_surface_energy_EV_PER_ANG2",
+        "xas",
+        "task_ids",
+        "total_magnetization_normalized_vol",
+        "num_unique_magnetic_sites"
+      ],
+      "unavailable_fields": []
+    },
+    {
+      "elements": [
+        "Hf",
+        "N"
+      ],
+      "total_magnetization": 0.0,
+      "chemsys": "Hf-N",
+      "formula_pretty": "HfN",
+      "structure": {
+        "@module": "pymatgen.core.structure",
+        "@class": "Structure",
+        "charge": 0.0,
+        "lattice": {
+          "matrix": [
+            [
+              1.56695372,
+              -2.7140448,
+              -0.0
+            ],
+            [
+              1.56695372,
+              2.7140448,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              5.41676772
+            ]
+          ],
+          "pbc": [
+            true,
+            true,
+            true
+          ],
+          "a": 3.133908603809128,
+          "b": 3.133908603809128,
+          "c": 5.41676772,
+          "alpha": 90.0,
+          "beta": 90.0,
+          "gamma": 120.00002456899583,
+          "volume": 46.0726709681199
+        },
+        "properties": {},
+        "sites": [
+          {
+            "species": [
+              {
+                "element": "Hf",
+                "occu": 1.0
+              }
+            ],
+            "abc": [
+              0.333333,
+              0.666667,
+              0.25
+            ],
+            "properties": {},
+            "label": "Hf",
+            "xyz": [
+              1.56695372,
+              0.9046834093632001,
+              1.35419193
+            ]
+          },
+          {
+            "species": [
+              {
+                "element": "Hf",
+                "occu": 1.0
+              }
+            ],
+            "abc": [
+              0.666667,
+              0.333333,
+              0.75
+            ],
+            "properties": {},
+            "label": "Hf",
+            "xyz": [
+              1.56695372,
+              -0.9046834093632001,
+              4.06257579
+            ]
+          },
+          {
+            "species": [
+              {
+                "element": "N",
+                "occu": 1.0
+              }
+            ],
+            "abc": [
+              -0.0,
+              -0.0,
+              0.5
+            ],
+            "properties": {},
+            "label": "N",
+            "xyz": [
+              0.0,
+              0.0,
+              2.70838386
+            ]
+          },
+          {
+            "species": [
+              {
+                "element": "N",
+                "occu": 1.0
+              }
+            ],
+            "abc": [
+              -0.0,
+              0.0,
+              0.0
+            ],
+            "properties": {},
+            "label": "N",
+            "xyz": [
+              0.0,
+              0.0,
+              0.0
+            ]
+          }
+        ]
+      },
+      "formation_energy_per_atom": -1.9617267118749986,
+      "band_gap": 0.0,
+      "density": 13.875830694050878,
+      "is_stable": false,
+      "energy_above_hull": 0.020751347500002737,
+      "deprecated": false,
+      "nsites": 4,
+      "density_atomic": 11.518167742029975,
+      "is_magnetic": false,
+      "material_id": "mp-1096994",
+      "bulk_modulus": null,
+      "theoretical": true,
+      "symmetry": {
+        "crystal_system": "Hexagonal",
+        "symbol": "P6_3/mmc",
+        "hall": "-P 6c 2c",
+        "number": 194,
+        "point_group": "6/mmm",
+        "symprec": 0.1,
+        "angle_tolerance": 5.0,
+        "version": "2.7.0"
+      },
+      "is_gap_direct": false,
+      "is_metal": true,
+      "shear_modulus": null,
+      "volume": 46.0726709681199,
+      "nelements": 2,
+      "fields_not_requested": [
+        "num_magnetic_sites",
+        "n",
+        "ordering",
+        "warnings",
+        "types_of_magnetic_species",
+        "weighted_surface_energy",
+        "property_name",
+        "energy_per_atom",
+        "possible_species",
+        "vbm",
+        "origins",
+        "bandstructure",
+        "last_updated",
+        "e_ij_max",
+        "has_reconstructed",
+        "dos",
+        "builder_meta",
+        "dos_energy_down",
+        "e_total",
+        "shape_factor",
+        "composition_reduced",
+        "dos_energy_up",
+        "prop_origins",
+        "cbm",
+        "deprecation_reasons",
+        "e_ionic",
+        "homogeneous_poisson",
+        "grain_boundaries",
+        "e_electronic",
+        "equilibrium_reaction_energy_per_atom",
+        "composition",
+        "universal_anisotropy",
+        "uncorrected_energy_per_atom",
+        "surface_anisotropy",
+        "has_props",
+        "phonon_IDs",
+        "total_magnetization_normalized_formula_units",
+        "database_IDs",
+        "efermi",
+        "weighted_work_function",
+        "decomposes_to",
+        "formula_anonymous",
+        "weighted_surface_energy_EV_PER_ANG2",
+        "xas",
+        "task_ids",
+        "total_magnetization_normalized_vol",
+        "num_unique_magnetic_sites"
+      ],
+      "unavailable_fields": []
+    },
+    {
+      "elements": [
+        "N",
+        "Si"
+      ],
+      "total_magnetization": 0.0,
+      "chemsys": "N-Si",
+      "formula_pretty": "Si3N4",
+      "structure": {
+        "@module": "pymatgen.core.structure",
+        "@class": "Structure",
+        "charge": 0.0,
+        "lattice": {
+          "matrix": [
+            [
+              7.6045442,
+              9.8e-07,
+              0.0
+            ],
+            [
+              -3.80227308,
+              6.58572844,
+              -0.0
+            ],
+            [
+              -0.0,
+              -0.0,
+              2.90519908
+            ]
+          ],
+          "pbc": [
+            true,
+            true,
+            true
+          ],
+          "a": 7.604544200000063,
+          "b": 7.6045446714657094,
+          "c": 2.90519908,
+          "alpha": 90.0,
+          "beta": 90.0,
+          "gamma": 119.99999909139231,
+          "volume": 145.49663109055865
+        },
+        "properties": {},
+        "sites": [
+          {
+            "species": [
+              {
+                "element": "Si",
+                "occu": 1.0
+              }
+            ],
+            "abc": [
+              0.23108242,
+              0.82494614,
+              0.75
+            ],
+            "properties": {},
+            "label": "Si",
+            "xyz": [
+              -1.379394023838947,
+              5.432871482126993,
+              2.1788993100000003
+            ]
+          },
+          {
+            "species": [
+              {
+                "element": "Si",
+                "occu": 1.0
+              }
+            ],
+            "abc": [
+              0.40613627,
+              0.23108242,
+              0.25
+            ],
+            "properties": {},
+            "label": "Si",
+            "xyz": [
+              2.2098427516108807,
+              1.5218464633915694,
+              0.72629977
+            ]
+          },
+          {
+            "species": [
+              {
+                "element": "Si",
+                "occu": 1.0
+              }
+            ],
+            "abc": [
+              0.82494614,
+              0.59386373,
+              0.25
+            ],
+            "properties": {},
+            "label": "Si",
+            "xyz": [
+              4.015307310481999,
+              3.9110260645926984,
+              0.72629977
+            ]
+          },
+          {
+            "species": [
+              {
+                "element": "Si",
+                "occu": 1.0
+              }
+            ],
+            "abc": [
+              0.17505386,
+              0.40613627,
+              0.75
+            ],
+            "properties": {},
+            "label": "Si",
+            "xyz": [
+              -0.21303619048199973,
+              2.6747033554073014,
+              2.1788993100000003
+            ]
+          },
+          {
+            "species": [
+              {
+                "element": "Si",
+                "occu": 1.0
+              }
+            ],
+            "abc": [
+              0.59386373,
+              0.76891758,
+              0.75
+            ],
+            "properties": {},
+            "label": "Si",
+            "xyz": [
+              1.59242836838912,
+              5.06388295660843,
+              2.1788993100000003
+            ]
+          },
+          {
+            "species": [
+              {
+                "element": "Si",
+                "occu": 1.0
+              }
+            ],
+            "abc": [
+              0.76891758,
+              0.17505386,
+              0.25
+            ],
+            "properties": {},
+            "label": "Si",
+            "xyz": [
+              5.181665143838947,
+              1.1528579378730066,
+              0.72629977
+            ]
+          },
+          {
+            "species": [
+              {
+                "element": "N",
+                "occu": 1.0
+              }
+            ],
+            "abc": [
+              0.333333,
+              0.666667,
+              0.75
+            ],
+            "properties": {},
+            "label": "N",
+            "xyz": [
+              -4.455605759901005e-06,
+              4.39048814857582,
+              2.1788993100000003
+            ]
+          },
+          {
+            "species": [
+              {
+                "element": "N",
+                "occu": 1.0
+              }
+            ],
+            "abc": [
+              0.666667,
+              0.333333,
+              0.25
+            ],
+            "properties": {},
+            "label": "N",
+            "xyz": [
+              3.8022755756057607,
+              2.19524127142418,
+              0.72629977
+            ]
+          },
+          {
+            "species": [
+              {
+                "element": "N",
+                "occu": 1.0
+              }
+            ],
+            "abc": [
+              0.96919448,
+              0.66985339,
+              0.75
+            ],
+            "properties": {},
+            "label": "N",
+            "xyz": [
+              4.823316749212275,
+              4.411473470964001,
+              2.1788993100000003
+            ]
+          },
+          {
+            "species": [
+              {
+                "element": "N",
+                "occu": 1.0
+              }
+            ],
+            "abc": [
+              0.29934008,
+              0.96919448,
+              0.25
+            ],
+            "properties": {},
+            "label": "N",
+            "xyz": [
+              -1.4087972113970624,
+              6.382851944180289,
+              0.72629977
+            ]
+          },
+          {
+            "species": [
+              {
+                "element": "N",
+                "occu": 1.0
+              }
+            ],
+            "abc": [
+              0.66985339,
+              0.70065992,
+              0.25
+            ],
+            "properties": {},
+            "label": "N",
+            "xyz": [
+              2.4298293597238847,
+              4.614356618368447,
+              0.72629977
+            ]
+          },
+          {
+            "species": [
+              {
+                "element": "N",
+                "occu": 1.0
+              }
+            ],
+            "abc": [
+              0.33014661,
+              0.29934008,
+              0.75
+            ],
+            "properties": {},
+            "label": "N",
+            "xyz": [
+              1.3724417602761156,
+              1.971372801631553,
+              2.1788993100000003
+            ]
+          },
+          {
+            "species": [
+              {
+                "element": "N",
+                "occu": 1.0
+              }
+            ],
+            "abc": [
+              0.03080552,
+              0.33014661,
+              0.25
+            ],
+            "properties": {},
+            "label": "N",
+            "xyz": [
+              -1.021045629212275,
+              2.174255949035998,
+              0.72629977
+            ]
+          },
+          {
+            "species": [
+              {
+                "element": "N",
+                "occu": 1.0
+              }
+            ],
+            "abc": [
+              0.70065992,
+              0.03080552,
+              0.75
+            ],
+            "properties": {},
+            "label": "N",
+            "xyz": [
+              5.211068331397062,
+              0.20287747581971038,
+              2.1788993100000003
+            ]
+          }
+        ]
+      },
+      "formation_energy_per_atom": -1.3209434628571444,
+      "band_gap": 4.2503,
+      "density": 3.2020796443326165,
+      "is_stable": true,
+      "energy_above_hull": 0.0,
+      "deprecated": false,
+      "nsites": 14,
+      "density_atomic": 10.392616506468475,
+      "is_magnetic": false,
+      "material_id": "mp-988",
+      "bulk_modulus": {
+        "voigt": 234.755,
+        "reuss": 234.383,
+        "vrh": 234.569
+      },
+      "theoretical": false,
+      "symmetry": {
+        "crystal_system": "Hexagonal",
+        "symbol": "P6_3/m",
+        "hall": "-P 6c",
+        "number": 176,
+        "point_group": "6/m",
+        "symprec": 0.1,
+        "angle_tolerance": 5.0,
+        "version": "2.7.0"
+      },
+      "is_gap_direct": false,
+      "is_metal": false,
+      "shear_modulus": {
+        "voigt": 126.611,
+        "reuss": 118.118,
+        "vrh": 122.364
+      },
+      "volume": 145.49663109055865,
+      "nelements": 2,
+      "fields_not_requested": [
+        "num_magnetic_sites",
+        "n",
+        "ordering",
+        "warnings",
+        "types_of_magnetic_species",
+        "weighted_surface_energy",
+        "property_name",
+        "energy_per_atom",
+        "possible_species",
+        "vbm",
+        "origins",
+        "bandstructure",
+        "last_updated",
+        "e_ij_max",
+        "has_reconstructed",
+        "dos",
+        "builder_meta",
+        "dos_energy_down",
+        "e_total",
+        "shape_factor",
+        "composition_reduced",
+        "dos_energy_up",
+        "prop_origins",
+        "cbm",
+        "deprecation_reasons",
+        "e_ionic",
+        "homogeneous_poisson",
+        "grain_boundaries",
+        "e_electronic",
+        "equilibrium_reaction_energy_per_atom",
+        "composition",
+        "universal_anisotropy",
+        "uncorrected_energy_per_atom",
+        "surface_anisotropy",
+        "has_props",
+        "phonon_IDs",
+        "total_magnetization_normalized_formula_units",
+        "database_IDs",
+        "efermi",
+        "weighted_work_function",
+        "decomposes_to",
+        "formula_anonymous",
+        "weighted_surface_energy_EV_PER_ANG2",
+        "xas",
+        "task_ids",
+        "total_magnetization_normalized_vol",
+        "num_unique_magnetic_sites"
+      ],
+      "unavailable_fields": []
+    },
+    {
+      "elements": [
+        "N",
+        "Si"
+      ],
+      "total_magnetization": 0.0,
+      "chemsys": "N-Si",
+      "formula_pretty": "Si3N4",
+      "structure": {
+        "@module": "pymatgen.core.structure",
+        "@class": "Structure",
+        "charge": 0.0,
+        "lattice": {
+          "matrix": [
+            [
+              7.75216937,
+              -0.00023479,
+              -0.00028881
+            ],
+            [
+              -3.87629451,
+              6.71362688,
+              0.00226937
+            ],
+            [
+              0.00019958,
+              -0.00191265,
+              5.61885163
+            ]
+          ],
+          "pbc": [
+            true,
+            true,
+            true
+          ],
+          "a": 7.752169378935406,
+          "b": 7.752319018342503,
+          "c": 5.618851959076325,
+          "alpha": 90.00113541027198,
+          "beta": 90.0000988555442,
+          "gamma": 120.00288814036473,
+          "volume": 292.42902133025774
+        },
+        "properties": {},
+        "sites": [
+          {
+            "species": [
+              {
+                "element": "Si",
+                "occu": 1.0
+              }
+            ],
+            "abc": [
+              0.08194295,
+              0.5696773,
+              0.19639718
+            ],
+            "properties": {},
+            "label": "Si",
+            "xyz": [
+              -1.5729621664349973,
+              3.824205955754267,
+              1.104795757601315
+            ]
+          },
+          {
+            "species": [
+              {
+                "element": "Si",
+                "occu": 1.0
+              }
+            ],
+            "abc": [
+              0.4876598,
+              0.91797367,
+              0.19632482
+            ],
+            "properties": {},
+            "label": "Si",
+            "xyz": [
+              0.22212424970234965,
+              6.1624427077328345,
+              1.1050624157471065
+            ]
+          },
+          {
+            "species": [
+              {
+                "element": "Si",
+                "occu": 1.0
+              }
+            ],
+            "abc": [
+              0.91387376,
+              0.1672709,
+              0.98847927
+            ],
+            "properties": {},
+            "label": "Si",
+            "xyz": [
+              6.436310179658678,
+              1.1208892271859159,
+              5.554234021142417
+            ]
+          },
+          {
+            "species": [
+              {
+                "element": "Si",
+                "occu": 1.0
+              }
+            ],
+            "abc": [
+              0.56969795,
+              0.08196973,
+              0.69633305
+            ],
+            "properties": {},
+            "label": "Si",
+            "xyz": [
+              4.0987951579067285,
+              0.5488485818845794,
+              3.912613578196602
+            ]
+          },
+          {
+            "species": [
+              {
+                "element": "Si",
+                "occu": 1.0
+              }
+            ],
+            "abc": [
+              0.08614748,
+              0.25342016,
+              0.48846905
+            ],
+            "properties": {},
+            "label": "Si",
+            "xyz": [
+              -0.314403830519635,
+              1.7004139012145891,
+              2.745185341651852
+            ]
+          },
+          {
+            "species": [
+              {
+                "element": "Si",
+                "occu": 1.0
+              }
+            ],
+            "abc": [
+              0.16727227,
+              0.91388606,
+              0.48844407
+            ],
+            "properties": {},
+            "label": "Si",
+            "xyz": [
+              -2.24567106553167,
+              6.134516521266534,
+              2.7465203945870176
+            ]
+          },
+          {
+            "species": [
+              {
+                "element": "Si",
+                "occu": 1.0
+              }
+            ],
+            "abc": [
+              0.43027306,
+              0.51232874,
+              0.19621747
+            ],
+            "properties": {},
+            "label": "Si",
+            "xyz": [
+              1.3496517153736172,
+              3.439107681104778,
+              1.1035552474542112
+            ]
+          },
+          {
+            "species": [
+              {
+                "element": "Si",
+                "occu": 1.0
+              }
+            ],
+            "abc": [
+              0.74660292,
+              0.83273085,
+              0.48834894
+            ],
+            "properties": {},
+            "label": "Si",
+            "xyz": [
+              2.559979730495371,
+              5.5895348828655695,
+              2.745634385547511
+            ]
+          },
+          {
+            "species": [
+              {
+                "element": "Si",
+                "occu": 1.0
+              }
+            ],
+            "abc": [
+              0.91801529,
+              0.48768904,
+              0.69639262
+            ],
+            "properties": {},
+            "label": "Si",
+            "xyz": [
+              5.226322650029597,
+              3.2726147518708135,
+              3.9137684228877707
+            ]
+          },
+          {
+            "species": [
+              {
+                "element": "Si",
+                "occu": 1.0
+              }
+            ],
+            "abc": [
+              0.51235082,
+              0.43028155,
+              0.69621394
+            ],
+            "properties": {},
+            "label": "Si",
+            "xyz": [
+              2.304071273857238,
+              2.887297871606695,
+              3.9127513275985217
+            ]
+          },
+          {
+            "species": [
+              {
+                "element": "Si",
+                "occu": 1.0
+              }
+            ],
+            "abc": [
+              0.83273211,
+              0.74661845,
+              0.98835678
+            ],
+            "properties": {},
+            "label": "Si",
+            "xyz": [
+              3.5615646140039128,
+              5.010431797256563,
+              5.554883956475739
+            ]
+          },
+          {
+            "species": [
+              {
+                "element": "Si",
+                "occu": 1.0
+              }
+            ],
+            "abc": [
+              0.25342714,
+              0.08615076,
+              0.98842568
+            ],
+            "properties": {},
+            "label": "Si",
+            "xyz": [
+              1.6308616642115885,
+              0.5764340435333762,
+              5.553939558859776
+            ]
+          },
+          {
+            "species": [
+              {
+                "element": "N",
+                "occu": 1.0
+              }
+            ],
+            "abc": [
+              0.34455661,
+              0.39008463,
+              0.46906888
+            ],
+            "properties": {},
+            "label": "N",
+            "xyz": [
+              1.1590719053357248,
+              2.6179045944030603,
+              2.6364141759325235
+            ]
+          },
+          {
+            "species": [
+              {
+                "element": "N",
+                "occu": 1.0
+              }
+            ],
+            "abc": [
+              0.04553717,
+              0.65547847,
+              0.46923354
+            ],
+            "properties": {},
+            "label": "N",
+            "xyz": [
+              -2.187722090583804,
+              4.3997297042508485,
+              2.6380280126650666
+            ]
+          },
+          {
+            "species": [
+              {
+                "element": "N",
+                "occu": 1.0
+              }
+            ],
+            "abc": [
+              0.39010237,
+              0.34455444,
+              0.96906532
+            ],
+            "properties": {},
+            "label": "N",
+            "xyz": [
+              1.6887385657668477,
+              2.3112648750875966,
+              5.445703508902494
+            ]
+          },
+          {
+            "species": [
+              {
+                "element": "N",
+                "occu": 1.0
+              }
+            ],
+            "abc": [
+              0.60989362,
+              0.95441213,
+              0.46916457
+            ],
+            "properties": {},
+            "label": "N",
+            "xyz": [
+              1.0285097759908937,
+              6.406526386028204,
+              2.638155879761815
+            ]
+          },
+          {
+            "species": [
+              {
+                "element": "N",
+                "occu": 1.0
+              }
+            ],
+            "abc": [
+              1.998e-05,
+              1.973e-05,
+              0.98900807
+            ],
+            "properties": {},
+            "label": "N",
+            "xyz": [
+              0.0002757952839409,
+              -0.0017591711178473,
+              5.5570896452069
+            ]
+          },
+          {
+            "species": [
+              {
+                "element": "N",
+                "occu": 1.0
+              }
+            ],
+            "abc": [
+              0.99648297,
+              0.31481679,
+              0.73484545
+            ],
+            "properties": {},
+            "label": "N",
+            "xyz": [
+              6.504728823482717,
+              2.1119229972328464,
+              4.12941419606274
+            ]
+          },
+          {
+            "species": [
+              {
+                "element": "N",
+                "occu": 1.0
+              }
+            ],
+            "abc": [
+              8.06e-06,
+              1.881e-05,
+              0.48900836
+            ],
+            "properties": {},
+            "label": "N",
+            "xyz": [
+              8.716567387790001e-05,
+              -0.0008090204105485998,
+              2.7476654610286677
+            ]
+          },
+          {
+            "species": [
+              {
+                "element": "N",
+                "occu": 1.0
+              }
+            ],
+            "abc": [
+              0.66669869,
+              0.3332928,
+              0.64074727
+            ],
+            "properties": {},
+            "label": "N",
+            "xyz": [
+              3.8765479931147437,
+              2.236221441539073,
+              3.6008276578904272
+            ]
+          },
+          {
+            "species": [
+              {
+                "element": "N",
+                "occu": 1.0
+              }
+            ],
+            "abc": [
+              0.68160746,
+              0.6852773,
+              0.23464202
+            ],
+            "properties": {},
+            "label": "N",
+            "xyz": [
+              2.627646667812229,
+              4.600087278858736,
+              1.319776989239271
+            ]
+          },
+          {
+            "species": [
+              {
+                "element": "N",
+                "occu": 1.0
+              }
+            ],
+            "abc": [
+              0.65546389,
+              0.04551855,
+              0.96917387
+            ],
+            "properties": {},
+            "label": "N",
+            "xyz": [
+              4.905017213451863,
+              0.3035869740494354,
+              5.445558173108651
+            ]
+          },
+          {
+            "species": [
+              {
+                "element": "N",
+                "occu": 1.0
+              }
+            ],
+            "abc": [
+              0.95441688,
+              0.60990772,
+              0.96922766
+            ],
+            "properties": {},
+            "label": "N",
+            "xyz": [
+              5.0348127951607315,
+              4.09261498248836,
+              5.44705487837551
+            ]
+          },
+          {
+            "species": [
+              {
+                "element": "N",
+                "occu": 1.0
+              }
+            ],
+            "abc": [
+              0.33326093,
+              0.66665132,
+              0.14074341
+            ],
+            "properties": {},
+            "label": "N",
+            "xyz": [
+              -0.0006135884667714505,
+              4.4753007823225905,
+              0.7922329681071335
+            ]
+          },
+          {
+            "species": [
+              {
+                "element": "N",
+                "occu": 1.0
+              }
+            ],
+            "abc": [
+              0.00351565,
+              0.31834364,
+              0.23485088
+            ],
+            "properties": {},
+            "label": "N",
+            "xyz": [
+              -1.2066929182411454,
+              2.1367904056059475,
+              1.3203136740463648
+            ]
+          },
+          {
+            "species": [
+              {
+                "element": "N",
+                "occu": 1.0
+              }
+            ],
+            "abc": [
+              0.31836574,
+              0.00356362,
+              0.73478478
+            ],
+            "properties": {},
+            "label": "N",
+            "xyz": [
+              2.4543581457900503,
+              0.022444679820543996,
+              4.128562798765142
+            ]
+          },
+          {
+            "species": [
+              {
+                "element": "N",
+                "occu": 1.0
+              }
+            ],
+            "abc": [
+              0.68528252,
+              0.68161728,
+              0.73464333
+            ],
+            "properties": {},
+            "label": "N",
+            "xyz": [
+              2.670423461071081,
+              4.574558079832491,
+              4.12920079760124
+            ]
+          },
+          {
+            "species": [
+              {
+                "element": "N",
+                "occu": 1.0
+              }
+            ],
+            "abc": [
+              0.31478692,
+              0.99644454,
+              0.23478171
+            ],
+            "properties": {},
+            "label": "N",
+            "xyz": [
+              -1.4221841228871532,
+              6.689233884114657,
+              1.321373981663062
+            ]
+          }
+        ]
+      },
+      "formation_energy_per_atom": -1.317403839285715,
+      "band_gap": 4.6579999999999995,
+      "density": 3.1863581707089885,
+      "is_stable": false,
+      "energy_above_hull": 0.003539623571429118,
+      "deprecated": false,
+      "nsites": 28,
+      "density_atomic": 10.443893618937777,
+      "is_magnetic": false,
+      "material_id": "mp-2245",
+      "bulk_modulus": {
+        "voigt": 222.077,
+        "reuss": 221.976,
+        "vrh": 222.026
+      },
+      "theoretical": false,
+      "symmetry": {
+        "crystal_system": "Trigonal",
+        "symbol": "P31c",
+        "hall": "P 3 -2c",
+        "number": 159,
+        "point_group": "3m",
+        "symprec": 0.1,
+        "angle_tolerance": 5.0,
+        "version": "2.7.0"
+      },
+      "is_gap_direct": false,
+      "is_metal": false,
+      "shear_modulus": {
+        "voigt": 134.653,
+        "reuss": 132.577,
+        "vrh": 133.615
+      },
+      "volume": 292.42902133025774,
+      "nelements": 2,
+      "fields_not_requested": [
+        "num_magnetic_sites",
+        "n",
+        "ordering",
+        "warnings",
+        "types_of_magnetic_species",
+        "weighted_surface_energy",
+        "property_name",
+        "energy_per_atom",
+        "possible_species",
+        "vbm",
+        "origins",
+        "bandstructure",
+        "last_updated",
+        "e_ij_max",
+        "has_reconstructed",
+        "dos",
+        "builder_meta",
+        "dos_energy_down",
+        "e_total",
+        "shape_factor",
+        "composition_reduced",
+        "dos_energy_up",
+        "prop_origins",
+        "cbm",
+        "deprecation_reasons",
+        "e_ionic",
+        "homogeneous_poisson",
+        "grain_boundaries",
+        "e_electronic",
+        "equilibrium_reaction_energy_per_atom",
+        "composition",
+        "universal_anisotropy",
+        "uncorrected_energy_per_atom",
+        "surface_anisotropy",
+        "has_props",
+        "phonon_IDs",
+        "total_magnetization_normalized_formula_units",
+        "database_IDs",
+        "efermi",
+        "weighted_work_function",
+        "decomposes_to",
+        "formula_anonymous",
+        "weighted_surface_energy_EV_PER_ANG2",
+        "xas",
+        "task_ids",
+        "total_magnetization_normalized_vol",
+        "num_unique_magnetic_sites"
+      ],
+      "unavailable_fields": []
+    },
+    {
+      "elements": [
+        "N",
+        "Ta"
+      ],
+      "total_magnetization": 2e-07,
+      "chemsys": "N-Ta",
+      "formula_pretty": "TaN",
+      "structure": {
+        "@module": "pymatgen.core.structure",
+        "@class": "Structure",
+        "charge": 0.0,
+        "lattice": {
+          "matrix": [
+            [
+              5.20849575,
+              0.0,
+              0.0
+            ],
+            [
+              -2.60424737,
+              4.51068934,
+              -0.0
+            ],
+            [
+              0.0,
+              -0.0,
+              2.91474775
+            ]
+          ],
+          "pbc": [
+            true,
+            true,
+            true
+          ],
+          "a": 5.20849575,
+          "b": 5.208495242019671,
+          "c": 2.91474775,
+          "alpha": 90.0,
+          "beta": 90.0,
+          "gamma": 119.99999681161718,
+          "volume": 68.47881040118597
+        },
+        "properties": {},
+        "sites": [
+          {
+            "species": [
+              {
+                "element": "Ta",
+                "occu": 1.0
+              }
+            ],
+            "abc": [
+              0.0,
+              -0.0,
+              0.0
+            ],
+            "properties": {},
+            "label": "Ta",
+            "xyz": [
+              0.0,
+              0.0,
+              0.0
+            ]
+          },
+          {
+            "species": [
+              {
+                "element": "Ta",
+                "occu": 1.0
+              }
+            ],
+            "abc": [
+              0.333333,
+              0.666667,
+              0.5
+            ],
+            "properties": {},
+            "label": "Ta",
+            "xyz": [
+              -2.2675810400496488e-06,
+              3.00712773022978,
+              1.457373875
+            ]
+          },
+          {
+            "species": [
+              {
+                "element": "Ta",
+                "occu": 1.0
+              }
+            ],
+            "abc": [
+              0.666667,
+              0.333333,
+              0.5
+            ],
+            "properties": {},
+            "label": "Ta",
+            "xyz": [
+              2.6042506475810403,
+              1.50356160977022,
+              1.457373875
+            ]
+          },
+          {
+            "species": [
+              {
+                "element": "N",
+                "occu": 1.0
+              }
+            ],
+            "abc": [
+              0.39239217,
+              -0.0,
+              0.0
+            ],
+            "properties": {},
+            "label": "N",
+            "xyz": [
+              2.0437729497782775,
+              0.0,
+              0.0
+            ]
+          },
+          {
+            "species": [
+              {
+                "element": "N",
+                "occu": 1.0
+              }
+            ],
+            "abc": [
+              0.60760783,
+              0.60760783,
+              -0.0
+            ],
+            "properties": {},
+            "label": "N",
+            "xyz": [
+              1.5823617069528155,
+              2.740730161681532,
+              0.0
+            ]
+          },
+          {
+            "species": [
+              {
+                "element": "N",
+                "occu": 1.0
+              }
+            ],
+            "abc": [
+              -0.0,
+              0.39239217,
+              0.0
+            ],
+            "properties": {},
+            "label": "N",
+            "xyz": [
+              -1.0218862767310928,
+              1.7699591783184676,
+              0.0
+            ]
+          }
+        ]
+      },
+      "formation_energy_per_atom": -1.358706148041667,
+      "band_gap": 0.0,
+      "density": 14.18233004596483,
+      "is_stable": true,
+      "energy_above_hull": 0.0,
+      "deprecated": false,
+      "nsites": 6,
+      "density_atomic": 11.413135066864328,
+      "is_magnetic": false,
+      "material_id": "mp-1279",
+      "bulk_modulus": {
+        "voigt": 306.824,
+        "reuss": 305.785,
+        "vrh": 306.305
+      },
+      "theoretical": false,
+      "symmetry": {
+        "crystal_system": "Hexagonal",
+        "symbol": "P-62m",
+        "hall": "P -6 -2",
+        "number": 189,
+        "point_group": "-6m2",
+        "symprec": 0.1,
+        "angle_tolerance": 5.0,
+        "version": "2.7.0"
+      },
+      "is_gap_direct": false,
+      "is_metal": true,
+      "shear_modulus": {
+        "voigt": 183.033,
+        "reuss": 179.62,
+        "vrh": 181.327
+      },
+      "volume": 68.47881040118597,
+      "nelements": 2,
+      "fields_not_requested": [
+        "num_magnetic_sites",
+        "n",
+        "ordering",
+        "warnings",
+        "types_of_magnetic_species",
+        "weighted_surface_energy",
+        "property_name",
+        "energy_per_atom",
+        "possible_species",
+        "vbm",
+        "origins",
+        "bandstructure",
+        "last_updated",
+        "e_ij_max",
+        "has_reconstructed",
+        "dos",
+        "builder_meta",
+        "dos_energy_down",
+        "e_total",
+        "shape_factor",
+        "composition_reduced",
+        "dos_energy_up",
+        "prop_origins",
+        "cbm",
+        "deprecation_reasons",
+        "e_ionic",
+        "homogeneous_poisson",
+        "grain_boundaries",
+        "e_electronic",
+        "equilibrium_reaction_energy_per_atom",
+        "composition",
+        "universal_anisotropy",
+        "uncorrected_energy_per_atom",
+        "surface_anisotropy",
+        "has_props",
+        "phonon_IDs",
+        "total_magnetization_normalized_formula_units",
+        "database_IDs",
+        "efermi",
+        "weighted_work_function",
+        "decomposes_to",
+        "formula_anonymous",
+        "weighted_surface_energy_EV_PER_ANG2",
+        "xas",
+        "task_ids",
+        "total_magnetization_normalized_vol",
+        "num_unique_magnetic_sites"
+      ],
+      "unavailable_fields": []
+    },
+    {
+      "elements": [
+        "N",
+        "Ta"
+      ],
+      "total_magnetization": 0.0,
+      "chemsys": "N-Ta",
+      "formula_pretty": "TaN",
+      "structure": {
+        "@module": "pymatgen.core.structure",
+        "@class": "Structure",
+        "charge": 0.0,
+        "lattice": {
+          "matrix": [
+            [
+              2.93994249,
+              -6e-08,
+              0.0
+            ],
+            [
+              -1.4699713,
+              2.54606413,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              2.89017508
+            ]
+          ],
+          "pbc": [
+            true,
+            true,
+            true
+          ],
+          "a": 2.9399424900000004,
+          "b": 2.939941866244356,
+          "c": 2.89017508,
+          "alpha": 90.0,
+          "beta": 90.0,
+          "gamma": 120.00000942542054,
+          "volume": 21.633775589454707
+        },
+        "properties": {},
+        "sites": [
+          {
+            "species": [
+              {
+                "element": "Ta",
+                "occu": 1.0
+              }
+            ],
+            "abc": [
+              0.33333306,
+              0.66666695,
+              0.5
+            ],
+            "properties": {},
+            "label": "Ta",
+            "xyz": [
+              -1.2567428155918492e-06,
+              1.6973767880515198,
+              1.44508754
+            ]
+          },
+          {
+            "species": [
+              {
+                "element": "N",
+                "occu": 1.0
+              }
+            ],
+            "abc": [
+              -6e-08,
+              5e-08,
+              -0.0
+            ],
+            "properties": {},
+            "label": "N",
+            "xyz": [
+              -2.4989511439999997e-07,
+              1.273032101e-07,
+              0.0
+            ]
+          }
+        ]
+      },
+      "formation_energy_per_atom": -1.3380643230416709,
+      "band_gap": 0.0,
+      "density": 14.96408684726721,
+      "is_stable": false,
+      "energy_above_hull": 0.020641824999998448,
+      "deprecated": false,
+      "nsites": 2,
+      "density_atomic": 10.816887794727354,
+      "is_magnetic": false,
+      "material_id": "mp-1459",
+      "bulk_modulus": {
+        "voigt": 338.756,
+        "reuss": 337.201,
+        "vrh": 337.979
+      },
+      "theoretical": false,
+      "symmetry": {
+        "crystal_system": "Hexagonal",
+        "symbol": "P-6m2",
+        "hall": "P -6 2",
+        "number": 187,
+        "point_group": "-6m2",
+        "symprec": 0.1,
+        "angle_tolerance": 5.0,
+        "version": "2.7.0"
+      },
+      "is_gap_direct": false,
+      "is_metal": true,
+      "shear_modulus": {
+        "voigt": 237.968,
+        "reuss": 232.62,
+        "vrh": 235.294
+      },
+      "volume": 21.633775589454707,
+      "nelements": 2,
+      "fields_not_requested": [
+        "num_magnetic_sites",
+        "n",
+        "ordering",
+        "warnings",
+        "types_of_magnetic_species",
+        "weighted_surface_energy",
+        "property_name",
+        "energy_per_atom",
+        "possible_species",
+        "vbm",
+        "origins",
+        "bandstructure",
+        "last_updated",
+        "e_ij_max",
+        "has_reconstructed",
+        "dos",
+        "builder_meta",
+        "dos_energy_down",
+        "e_total",
+        "shape_factor",
+        "composition_reduced",
+        "dos_energy_up",
+        "prop_origins",
+        "cbm",
+        "deprecation_reasons",
+        "e_ionic",
+        "homogeneous_poisson",
+        "grain_boundaries",
+        "e_electronic",
+        "equilibrium_reaction_energy_per_atom",
+        "composition",
+        "universal_anisotropy",
+        "uncorrected_energy_per_atom",
+        "surface_anisotropy",
+        "has_props",
+        "phonon_IDs",
+        "total_magnetization_normalized_formula_units",
+        "database_IDs",
+        "efermi",
+        "weighted_work_function",
+        "decomposes_to",
+        "formula_anonymous",
+        "weighted_surface_energy_EV_PER_ANG2",
+        "xas",
+        "task_ids",
+        "total_magnetization_normalized_vol",
+        "num_unique_magnetic_sites"
+      ],
+      "unavailable_fields": []
+    },
+    {
+      "elements": [
+        "N",
+        "Ti"
+      ],
+      "total_magnetization": 4e-07,
+      "chemsys": "N-Ti",
+      "formula_pretty": "TiN",
+      "structure": {
+        "@module": "pymatgen.core.structure",
+        "@class": "Structure",
+        "charge": 0.0,
+        "lattice": {
+          "matrix": [
+            [
+              2.59722322,
+              0.0,
+              1.49950824
+            ],
+            [
+              0.86574108,
+              2.44868455,
+              1.49950824
+            ],
+            [
+              1e-08,
+              1e-08,
+              2.99901445
+            ]
+          ],
+          "pbc": [
+            true,
+            true,
+            true
+          ],
+          "a": 2.9990154078188835,
+          "b": 2.99901460563902,
+          "c": 2.99901445,
+          "alpha": 59.99997908161427,
+          "beta": 59.99998798258061,
+          "gamma": 59.99998314017752,
+          "volume": 19.073073170918462
+        },
+        "properties": {},
+        "sites": [
+          {
+            "species": [
+              {
+                "element": "Ti",
+                "occu": 1.0
+              }
+            ],
+            "abc": [
+              0.0,
+              0.0,
+              -0.0
+            ],
+            "properties": {},
+            "label": "Ti",
+            "xyz": [
+              0.0,
+              0.0,
+              0.0
+            ]
+          },
+          {
+            "species": [
+              {
+                "element": "N",
+                "occu": 1.0
+              }
+            ],
+            "abc": [
+              0.5,
+              0.5,
+              0.5
+            ],
+            "properties": {},
+            "label": "N",
+            "xyz": [
+              1.7314821550000001,
+              1.22434228,
+              2.9990154650000003
+            ]
+          }
+        ]
+      },
+      "formation_energy_per_atom": -1.9426672827083333,
+      "band_gap": 0.0,
+      "density": 5.386845385005554,
+      "is_stable": true,
+      "energy_above_hull": 0.0,
+      "deprecated": false,
+      "nsites": 2,
+      "density_atomic": 9.536536585459233,
+      "is_magnetic": false,
+      "material_id": "mp-492",
+      "bulk_modulus": {
+        "voigt": 278.511,
+        "reuss": 278.511,
+        "vrh": 278.511
+      },
+      "theoretical": false,
+      "symmetry": {
+        "crystal_system": "Cubic",
+        "symbol": "Fm-3m",
+        "hall": "-F 4 2 3",
+        "number": 225,
+        "point_group": "m-3m",
+        "symprec": 0.1,
+        "angle_tolerance": 5.0,
+        "version": "2.7.0"
+      },
+      "is_gap_direct": false,
+      "is_metal": true,
+      "shear_modulus": {
+        "voigt": 195.627,
+        "reuss": 187.526,
+        "vrh": 191.577
+      },
+      "volume": 19.073073170918466,
+      "nelements": 2,
+      "fields_not_requested": [
+        "num_magnetic_sites",
+        "n",
+        "ordering",
+        "warnings",
+        "types_of_magnetic_species",
+        "weighted_surface_energy",
+        "property_name",
+        "energy_per_atom",
+        "possible_species",
+        "vbm",
+        "origins",
+        "bandstructure",
+        "last_updated",
+        "e_ij_max",
+        "has_reconstructed",
+        "dos",
+        "builder_meta",
+        "dos_energy_down",
+        "e_total",
+        "shape_factor",
+        "composition_reduced",
+        "dos_energy_up",
+        "prop_origins",
+        "cbm",
+        "deprecation_reasons",
+        "e_ionic",
+        "homogeneous_poisson",
+        "grain_boundaries",
+        "e_electronic",
+        "equilibrium_reaction_energy_per_atom",
+        "composition",
+        "universal_anisotropy",
+        "uncorrected_energy_per_atom",
+        "surface_anisotropy",
+        "has_props",
+        "phonon_IDs",
+        "total_magnetization_normalized_formula_units",
+        "database_IDs",
+        "efermi",
+        "weighted_work_function",
+        "decomposes_to",
+        "formula_anonymous",
+        "weighted_surface_energy_EV_PER_ANG2",
+        "xas",
+        "task_ids",
+        "total_magnetization_normalized_vol",
+        "num_unique_magnetic_sites"
+      ],
+      "unavailable_fields": []
+    },
+    {
+      "elements": [
+        "N",
+        "V"
+      ],
+      "total_magnetization": 0.0,
+      "chemsys": "N-V",
+      "formula_pretty": "VN",
+      "structure": {
+        "@module": "pymatgen.core.structure",
+        "@class": "Structure",
+        "charge": 0.0,
+        "lattice": {
+          "matrix": [
+            [
+              2.73389766,
+              -0.0,
+              0.0
+            ],
+            [
+              -1.36694934,
+              2.36762108,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              2.64135023
+            ]
+          ],
+          "pbc": [
+            true,
+            true,
+            true
+          ],
+          "a": 2.73389766,
+          "b": 2.733894671816528,
+          "c": 2.64135023,
+          "alpha": 90.0,
+          "beta": 90.0,
+          "gamma": 120.00004849845745,
+          "volume": 17.097020862487465
+        },
+        "properties": {},
+        "sites": [
+          {
+            "species": [
+              {
+                "element": "V",
+                "occu": 1.0
+              }
+            ],
+            "abc": [
+              1.834e-05,
+              3.768e-05,
+              -0.0
+            ],
+            "properties": {},
+            "label": "V",
+            "xyz": [
+              -1.3669680467999948e-06,
+              8.92119622944e-05,
+              0.0
+            ]
+          },
+          {
+            "species": [
+              {
+                "element": "N",
+                "occu": 1.0
+              }
+            ],
+            "abc": [
+              0.66668166,
+              0.33336232,
+              0.5
+            ],
+            "properties": {},
+            "label": "N",
+            "xyz": [
+              1.3669500269340467,
+              0.7892756561097056,
+              1.320675115
+            ]
+          }
+        ]
+      },
+      "formation_energy_per_atom": -1.3525279193749995,
+      "band_gap": 0.0,
+      "density": 6.308059422952523,
+      "is_stable": true,
+      "energy_above_hull": 0.0,
+      "deprecated": false,
+      "nsites": 2,
+      "density_atomic": 8.548510431243733,
+      "is_magnetic": false,
+      "material_id": "mp-1018027",
+      "bulk_modulus": {
+        "voigt": 336.359,
+        "reuss": 331.646,
+        "vrh": 334.002
+      },
+      "theoretical": true,
+      "symmetry": {
+        "crystal_system": "Hexagonal",
+        "symbol": "P-6m2",
+        "hall": "P -6 2",
+        "number": 187,
+        "point_group": "-6m2",
+        "symprec": 0.1,
+        "angle_tolerance": 5.0,
+        "version": "2.7.0"
+      },
+      "is_gap_direct": false,
+      "is_metal": true,
+      "shear_modulus": {
+        "voigt": 260.012,
+        "reuss": 250.946,
+        "vrh": 255.479
+      },
+      "volume": 17.097020862487465,
+      "nelements": 2,
+      "fields_not_requested": [
+        "num_magnetic_sites",
+        "n",
+        "ordering",
+        "warnings",
+        "types_of_magnetic_species",
+        "weighted_surface_energy",
+        "property_name",
+        "energy_per_atom",
+        "possible_species",
+        "vbm",
+        "origins",
+        "bandstructure",
+        "last_updated",
+        "e_ij_max",
+        "has_reconstructed",
+        "dos",
+        "builder_meta",
+        "dos_energy_down",
+        "e_total",
+        "shape_factor",
+        "composition_reduced",
+        "dos_energy_up",
+        "prop_origins",
+        "cbm",
+        "deprecation_reasons",
+        "e_ionic",
+        "homogeneous_poisson",
+        "grain_boundaries",
+        "e_electronic",
+        "equilibrium_reaction_energy_per_atom",
+        "composition",
+        "universal_anisotropy",
+        "uncorrected_energy_per_atom",
+        "surface_anisotropy",
+        "has_props",
+        "phonon_IDs",
+        "total_magnetization_normalized_formula_units",
+        "database_IDs",
+        "efermi",
+        "weighted_work_function",
+        "decomposes_to",
+        "formula_anonymous",
+        "weighted_surface_energy_EV_PER_ANG2",
+        "xas",
+        "task_ids",
+        "total_magnetization_normalized_vol",
+        "num_unique_magnetic_sites"
+      ],
+      "unavailable_fields": []
+    },
+    {
+      "elements": [
+        "N",
+        "Zr"
+      ],
+      "total_magnetization": 7e-07,
+      "chemsys": "N-Zr",
+      "formula_pretty": "ZrN",
+      "structure": {
+        "@module": "pymatgen.core.structure",
+        "@class": "Structure",
+        "charge": 0.0,
+        "lattice": {
+          "matrix": [
+            [
+              2.80989031,
+              0.0,
+              1.62229197
+            ],
+            [
+              0.93662977,
+              2.64918994,
+              1.62229197
+            ],
+            [
+              1e-08,
+              1e-08,
+              3.24458089
+            ]
+          ],
+          "pbc": [
+            true,
+            true,
+            true
+          ],
+          "a": 3.2445823753078575,
+          "b": 3.2445822381585487,
+          "c": 3.24458089,
+          "alpha": 59.99998242373324,
+          "beta": 59.999983870786565,
+          "gamma": 59.999993852927865,
+          "volume": 24.152443144810146
+        },
+        "properties": {},
+        "sites": [
+          {
+            "species": [
+              {
+                "element": "Zr",
+                "occu": 1.0
+              }
+            ],
+            "abc": [
+              0.5,
+              0.5,
+              0.5
+            ],
+            "properties": {},
+            "label": "Zr",
+            "xyz": [
+              1.873260045,
+              1.324594975,
+              3.244582415
+            ]
+          },
+          {
+            "species": [
+              {
+                "element": "N",
+                "occu": 1.0
+              }
+            ],
+            "abc": [
+              0.0,
+              -0.0,
+              -0.0
+            ],
+            "properties": {},
+            "label": "N",
+            "xyz": [
+              0.0,
+              0.0,
+              0.0
+            ]
+          }
+        ]
+      },
+      "formation_energy_per_atom": -1.975506446875002,
+      "band_gap": 0.0,
+      "density": 7.234865953399322,
+      "is_stable": true,
+      "energy_above_hull": 0.0,
+      "deprecated": false,
+      "nsites": 2,
+      "density_atomic": 12.076221572405073,
+      "is_magnetic": false,
+      "material_id": "mp-1352",
+      "bulk_modulus": {
+        "voigt": 247.481,
+        "reuss": 247.481,
+        "vrh": 247.481
+      },
+      "theoretical": false,
+      "symmetry": {
+        "crystal_system": "Cubic",
+        "symbol": "Fm-3m",
+        "hall": "-F 4 2 3",
+        "number": 225,
+        "point_group": "m-3m",
+        "symprec": 0.1,
+        "angle_tolerance": 5.0,
+        "version": "2.7.0"
+      },
+      "is_gap_direct": false,
+      "is_metal": true,
+      "shear_modulus": {
+        "voigt": 153.772,
+        "reuss": 141.401,
+        "vrh": 147.586
+      },
+      "volume": 24.152443144810146,
+      "nelements": 2,
+      "fields_not_requested": [
+        "num_magnetic_sites",
+        "n",
+        "ordering",
+        "warnings",
+        "types_of_magnetic_species",
+        "weighted_surface_energy",
+        "property_name",
+        "energy_per_atom",
+        "possible_species",
+        "vbm",
+        "origins",
+        "bandstructure",
+        "last_updated",
+        "e_ij_max",
+        "has_reconstructed",
+        "dos",
+        "builder_meta",
+        "dos_energy_down",
+        "e_total",
+        "shape_factor",
+        "composition_reduced",
+        "dos_energy_up",
+        "prop_origins",
+        "cbm",
+        "deprecation_reasons",
+        "e_ionic",
+        "homogeneous_poisson",
+        "grain_boundaries",
+        "e_electronic",
+        "equilibrium_reaction_energy_per_atom",
+        "composition",
+        "universal_anisotropy",
+        "uncorrected_energy_per_atom",
+        "surface_anisotropy",
+        "has_props",
+        "phonon_IDs",
+        "total_magnetization_normalized_formula_units",
+        "database_IDs",
+        "efermi",
+        "weighted_work_function",
+        "decomposes_to",
+        "formula_anonymous",
+        "weighted_surface_energy_EV_PER_ANG2",
+        "xas",
+        "task_ids",
+        "total_magnetization_normalized_vol",
+        "num_unique_magnetic_sites"
+      ],
+      "unavailable_fields": []
+    },
+    {
+      "elements": [
+        "N",
+        "Zr"
+      ],
+      "total_magnetization": 0.0005851,
+      "chemsys": "N-Zr",
+      "formula_pretty": "ZrN",
+      "structure": {
+        "@module": "pymatgen.core.structure",
+        "@class": "Structure",
+        "charge": 0.0,
+        "lattice": {
+          "matrix": [
+            [
+              1.604511,
+              -2.779094,
+              0.0
+            ],
+            [
+              1.604511,
+              2.779094,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              5.516919
+            ]
+          ],
+          "pbc": [
+            true,
+            true,
+            true
+          ],
+          "a": 3.209021503504924,
+          "b": 3.209021503504924,
+          "c": 5.516919,
+          "alpha": 90.0,
+          "beta": 90.0,
+          "gamma": 119.99998976390445,
+          "volume": 49.20084240566049
+        },
+        "properties": {},
+        "sites": [
+          {
+            "species": [
+              {
+                "element": "Zr",
+                "occu": 1.0
+              }
+            ],
+            "abc": [
+              0.666667,
+              0.333333,
+              0.74527
+            ],
+            "properties": {
+              "magmom": -0.009
+            },
+            "label": "Zr",
+            "xyz": [
+              1.604511,
+              -0.9263665193960001,
+              4.11159422313
+            ]
+          },
+          {
+            "species": [
+              {
+                "element": "Zr",
+                "occu": 1.0
+              }
+            ],
+            "abc": [
+              0.333333,
+              0.666667,
+              0.25473
+            ],
+            "properties": {
+              "magmom": 0.009
+            },
+            "label": "Zr",
+            "xyz": [
+              1.604511,
+              0.9263665193960001,
+              1.40532477687
+            ]
+          },
+          {
+            "species": [
+              {
+                "element": "N",
+                "occu": 1.0
+              }
+            ],
+            "abc": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "properties": {
+              "magmom": -0.0
+            },
+            "label": "N",
+            "xyz": [
+              0.0,
+              0.0,
+              0.0
+            ]
+          },
+          {
+            "species": [
+              {
+                "element": "N",
+                "occu": 1.0
+              }
+            ],
+            "abc": [
+              0.0,
+              0.0,
+              0.5
+            ],
+            "properties": {
+              "magmom": 0.0
+            },
+            "label": "N",
+            "xyz": [
+              0.0,
+              0.0,
+              2.7584595
+            ]
+          }
+        ]
+      },
+      "formation_energy_per_atom": -1.9263537143750042,
+      "band_gap": 0.0,
+      "density": 7.103117753922695,
+      "is_stable": false,
+      "energy_above_hull": 0.04915273249999785,
+      "deprecated": false,
+      "nsites": 4,
+      "density_atomic": 12.300210601415122,
+      "is_magnetic": false,
+      "material_id": "mp-1014160",
+      "bulk_modulus": null,
+      "theoretical": true,
+      "symmetry": {
+        "crystal_system": "Trigonal",
+        "symbol": "P-3m1",
+        "hall": "-P 3 2\"",
+        "number": 164,
+        "point_group": "-3m",
+        "symprec": 0.1,
+        "angle_tolerance": 5.0,
+        "version": "2.7.0"
+      },
+      "is_gap_direct": false,
+      "is_metal": true,
+      "shear_modulus": null,
+      "volume": 49.20084240566049,
+      "nelements": 2,
+      "fields_not_requested": [
+        "num_magnetic_sites",
+        "n",
+        "ordering",
+        "warnings",
+        "types_of_magnetic_species",
+        "weighted_surface_energy",
+        "property_name",
+        "energy_per_atom",
+        "possible_species",
+        "vbm",
+        "origins",
+        "bandstructure",
+        "last_updated",
+        "e_ij_max",
+        "has_reconstructed",
+        "dos",
+        "builder_meta",
+        "dos_energy_down",
+        "e_total",
+        "shape_factor",
+        "composition_reduced",
+        "dos_energy_up",
+        "prop_origins",
+        "cbm",
+        "deprecation_reasons",
+        "e_ionic",
+        "homogeneous_poisson",
+        "grain_boundaries",
+        "e_electronic",
+        "equilibrium_reaction_energy_per_atom",
+        "composition",
+        "universal_anisotropy",
+        "uncorrected_energy_per_atom",
+        "surface_anisotropy",
+        "has_props",
+        "phonon_IDs",
+        "total_magnetization_normalized_formula_units",
+        "database_IDs",
+        "efermi",
+        "weighted_work_function",
+        "decomposes_to",
+        "formula_anonymous",
+        "weighted_surface_energy_EV_PER_ANG2",
+        "xas",
+        "task_ids",
+        "total_magnetization_normalized_vol",
+        "num_unique_magnetic_sites"
+      ],
+      "unavailable_fields": []
+    },
+    {
+      "elements": [
+        "N",
+        "Zr"
+      ],
+      "total_magnetization": 1e-07,
+      "chemsys": "N-Zr",
+      "formula_pretty": "ZrN",
+      "structure": {
+        "@module": "pymatgen.core.structure",
+        "@class": "Structure",
+        "charge": 0.0,
+        "lattice": {
+          "matrix": [
+            [
+              1.59362338,
+              -2.76023524,
+              -0.0
+            ],
+            [
+              1.59362338,
+              2.76023524,
+              0.0
+            ],
+            [
+              -0.0,
+              0.0,
+              5.49017149
+            ]
+          ],
+          "pbc": [
+            true,
+            true,
+            true
+          ],
+          "a": 3.187245528261116,
+          "b": 3.187245528261116,
+          "c": 5.49017149,
+          "alpha": 90.0,
+          "beta": 90.0,
+          "gamma": 119.99997443209409,
+          "volume": 48.300062724138805
+        },
+        "properties": {},
+        "sites": [
+          {
+            "species": [
+              {
+                "element": "Zr",
+                "occu": 1.0
+              }
+            ],
+            "abc": [
+              0.666667,
+              0.333333,
+              0.75
+            ],
+            "properties": {},
+            "label": "Zr",
+            "xyz": [
+              1.59362338,
+              -0.92008025349016,
+              4.117628617499999
+            ]
+          },
+          {
+            "species": [
+              {
+                "element": "Zr",
+                "occu": 1.0
+              }
+            ],
+            "abc": [
+              0.333333,
+              0.666667,
+              0.25
+            ],
+            "properties": {},
+            "label": "Zr",
+            "xyz": [
+              1.59362338,
+              0.92008025349016,
+              1.3725428725
+            ]
+          },
+          {
+            "species": [
+              {
+                "element": "N",
+                "occu": 1.0
+              }
+            ],
+            "abc": [
+              -0.0,
+              -0.0,
+              0.5
+            ],
+            "properties": {},
+            "label": "N",
+            "xyz": [
+              0.0,
+              0.0,
+              2.745085745
+            ]
+          },
+          {
+            "species": [
+              {
+                "element": "N",
+                "occu": 1.0
+              }
+            ],
+            "abc": [
+              -0.0,
+              -0.0,
+              0.0
+            ],
+            "properties": {},
+            "label": "N",
+            "xyz": [
+              0.0,
+              0.0,
+              0.0
+            ]
+          }
+        ]
+      },
+      "formation_energy_per_atom": -1.9359097643750012,
+      "band_gap": 0.0,
+      "density": 7.235588475228648,
+      "is_stable": false,
+      "energy_above_hull": 0.039596682500000924,
+      "deprecated": false,
+      "nsites": 4,
+      "density_atomic": 12.075015681034701,
+      "is_magnetic": false,
+      "material_id": "mp-1093992",
+      "bulk_modulus": null,
+      "theoretical": true,
+      "symmetry": {
+        "crystal_system": "Hexagonal",
+        "symbol": "P6_3/mmc",
+        "hall": "-P 6c 2c",
+        "number": 194,
+        "point_group": "6/mmm",
+        "symprec": 0.1,
+        "angle_tolerance": 5.0,
+        "version": "2.7.0"
+      },
+      "is_gap_direct": false,
+      "is_metal": true,
+      "shear_modulus": null,
+      "volume": 48.300062724138805,
+      "nelements": 2,
+      "fields_not_requested": [
+        "num_magnetic_sites",
+        "n",
+        "ordering",
+        "warnings",
+        "types_of_magnetic_species",
+        "weighted_surface_energy",
+        "property_name",
+        "energy_per_atom",
+        "possible_species",
+        "vbm",
+        "origins",
+        "bandstructure",
+        "last_updated",
+        "e_ij_max",
+        "has_reconstructed",
+        "dos",
+        "builder_meta",
+        "dos_energy_down",
+        "e_total",
+        "shape_factor",
+        "composition_reduced",
+        "dos_energy_up",
+        "prop_origins",
+        "cbm",
+        "deprecation_reasons",
+        "e_ionic",
+        "homogeneous_poisson",
+        "grain_boundaries",
+        "e_electronic",
+        "equilibrium_reaction_energy_per_atom",
+        "composition",
+        "universal_anisotropy",
+        "uncorrected_energy_per_atom",
+        "surface_anisotropy",
+        "has_props",
+        "phonon_IDs",
+        "total_magnetization_normalized_formula_units",
+        "database_IDs",
+        "efermi",
+        "weighted_work_function",
+        "decomposes_to",
+        "formula_anonymous",
+        "weighted_surface_energy_EV_PER_ANG2",
+        "xas",
+        "task_ids",
+        "total_magnetization_normalized_vol",
+        "num_unique_magnetic_sites"
+      ],
+      "unavailable_fields": []
+    }
+  ]
+}

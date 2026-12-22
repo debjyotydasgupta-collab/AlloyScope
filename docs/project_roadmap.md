@@ -49,7 +49,15 @@ This roadmap outlines the structured, phase-by-phase development plan for **Allo
 
 ---
 
-## Phase 6: Validation and Documentation *(Current Phase — Completed)*
+## Phase 6: Validation and Documentation *(Completed)*
 - Expand end-to-end automated `pytest` coverage across data parsers, periodic geometry kernels, export pipelines, and configuration handling.
 - Audit scientific assumptions, units, and edge cases across metallic, intermetallic, and ceramic systems.
 - Finalise comprehensive user guides, architecture notes, reproducibility checks, and developer documentation.
+
+---
+
+## Phase 7: Expanded Dataset & Machine Learning Property Suite *(Current Phase — Completed)*
+- Expand curated Materials Project acquisition to 488 unique structures across pure metals, binary/ternary alloys, intermetallics, carbides, nitrides, and oxides.
+- Guard against diverged upstream DFT elastic-tensor singularities (`<= 0` or `> 600 GPa`) during data cleaning.
+- Implement compositional (`pymatgen`) + Phase 3 crystallographic feature engineering and leakage-free `scikit-learn` pipelines (`src/ml_models.py`) predicting Bulk Modulus ($K_{\text{VRH}}$), Formation Energy ($\Delta E_f$), and DFT Band Gap ($E_g$).
+- Add an interactive **ML Property Predictor** tab in `app.py`, educational notebook `notebooks/05_ml_property_prediction.ipynb`, and automated tests (`tests/test_ml_models.py`).

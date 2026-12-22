@@ -94,7 +94,7 @@ def add_derived_mechanical_ratios(df: pd.DataFrame) -> pd.DataFrame:
     if {"bulk_modulus_vrh_gpa", "shear_modulus_vrh_gpa"}.issubset(enriched.columns):
         k_vals = pd.to_numeric(enriched["bulk_modulus_vrh_gpa"], errors="coerce")
         g_vals = pd.to_numeric(enriched["shear_modulus_vrh_gpa"], errors="coerce")
-        valid = (k_vals > 0) & (g_vals > 0)
+        valid = (k_vals > 0) & (k_vals <= 600.0) & (g_vals > 0) & (g_vals <= 600.0)
         enriched["pugh_k_over_g_ratio"] = np.where(valid, k_vals / g_vals, np.nan)
     else:
         enriched["pugh_k_over_g_ratio"] = np.nan

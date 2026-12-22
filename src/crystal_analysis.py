@@ -654,12 +654,21 @@ def batch_analyze_structures(
         else Path(output_csv)
     )
 
+    meta_df: pd.DataFrame | None = None
+    allowed_ids: set[str] | None = None
+    if target_metadata_csv.exists():
+        meta_df = pd.read_csv(target_metadata_csv)
+        if "material_id" in meta_df.columns:
+            allowed_ids = set(meta_df["material_id"].astype(str))
+
     json_files = sorted(target_structures_dir.glob("*.json"))
     rows: list[dict[str, Any]] = []
 
     for json_path in json_files:
         # Filenames follow <material_id>_<formula>.json
         material_id = json_path.stem.split("_", 1)[0]
+        if allowed_ids is not None and material_id not in allowed_ids:
+            continue
         structure = Structure.from_file(json_path)
         report = analyze_crystal_structure(
             structure,
@@ -674,8 +683,7 @@ def batch_analyze_structures(
         analysis_df.to_csv(target_output_csv, index=False, encoding="utf-8")
         return analysis_df
 
-    if target_metadata_csv.exists():
-        meta_df = pd.read_csv(target_metadata_csv)
+    if meta_df is not None:
         merge_cols = [
             col
             for col in (
@@ -696,7 +704,7 @@ def batch_analyze_structures(
         analysis_df = analysis_df.merge(
             meta_df[merge_cols],
             on="material_id",
-            how="left",
+            how="inner",
         )
 
     sort_cols = [

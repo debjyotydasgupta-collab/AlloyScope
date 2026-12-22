@@ -318,6 +318,12 @@ def clean_materials_dataframe(df: pd.DataFrame) -> pd.DataFrame:
         valid_mask = cleaned[positive_col].isna() | (cleaned[positive_col] > 0)
         cleaned = cleaned[valid_mask]
 
+    # Guard against diverged DFT elastic-tensor singularities (e.g., |K| > 600 GPa or <= 0)
+    for modulus_col in ("bulk_modulus_vrh_gpa", "shear_modulus_vrh_gpa"):
+        if modulus_col in cleaned.columns:
+            vals = cleaned[modulus_col]
+            cleaned[modulus_col] = vals.where((vals > 0) & (vals <= 600.0))
+
     # Remove duplicate material_id rows deterministically
     cleaned = cleaned.drop_duplicates(subset=["material_id"], keep="first")
 
