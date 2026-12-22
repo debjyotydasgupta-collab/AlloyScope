@@ -1,0 +1,55 @@
+# AlloyScope Project Roadmap
+
+This roadmap outlines the structured, phase-by-phase development plan for **AlloyScope** — an interactive computational materials exploration and informatics platform.
+
+---
+
+## Phase 1: Environment Setup and Crystallography Fundamentals *(Completed)*
+- Inspect local Python tooling and configure an isolated virtual environment (`.venv`).
+- Install core scientific, crystallographic, plotting, and testing dependencies (`numpy`, `pandas`, `pymatgen`, `mp-api`, `matplotlib`, `plotly`, `streamlit`, `jupyter`, `python-dotenv`, `pytest`).
+- Establish a clean, modular repository structure (`data/`, `notebooks/`, `src/`, `tests/`, `outputs/`, `docs/`).
+- Prepare environment-variable-based configuration (`src/config.py`, `.env.example`) for future Materials Project API access without hardcoding credentials or requiring a key yet.
+- Construct idealised educational models of Simple Cubic (SC), Body-Centred Cubic (BCC), and Face-Centred Cubic (FCC) crystal structures at an illustrative lattice parameter ($a = 4.0\text{ \AA}$) using `pymatgen`.
+- Implement reusable Python helpers for structure creation, property extraction, and fractional-to-Cartesian coordinate transformation.
+- Build an interactive, beginner-friendly Jupyter notebook (`notebooks/01_crystallography_basics.ipynb`) explaining crystallography foundations and verifying NumPy matrix math against `pymatgen`.
+- Validate structure invariants and coordinate transforms with automated `pytest` tests.
+
+---
+
+## Phase 2: Materials Data Acquisition *(Completed)*
+- Configure authenticated access to the Materials Project database using `mp-api` (`MPRester`) and the `MP_API_KEY` environment variable.
+- Implement reproducible query helpers to retrieve crystal structures and metadata for pure metals, binary/ternary alloys, intermetallics, ceramics, carbides, and oxides.
+- Store raw API responses and downloaded CIF/JSON structures in `data/raw/` and `data/structures/`.
+- Parse and clean retrieved property records (space group, crystal system, density, formation energy per atom, band gap, energy above hull) into structured `pandas` tables in `data/processed/`.
+- Add rate-limit-aware caching, error handling, and unit tests using mocked API payloads.
+
+---
+
+## Phase 3: Computational Crystal Structure Analysis *(Completed)*
+- Implement crystal structure identification and symmetry inspection (space group number, Hermann–Mauguin symbol, Bravais lattice classification).
+- Compute all-pairs atomic distance matrices using periodic boundary conditions (Minimum Image Convention) and `pymatgen` periodic neighbour tools.
+- Perform nearest-neighbour shell analysis, radial distance sorting, and effective coordination number calculations.
+- Compute geometric descriptors such as atomic packing factor (APF) estimates, interatomic bond length distributions, and volumetric density comparisons.
+- Validate geometric invariants on known ideal and experimental benchmark structures.
+
+---
+
+## Phase 4: Scientific Visualisation and Property Analysis *(Completed)*
+- Create static publication-quality figures (`matplotlib`) saved to `outputs/figures/` (e.g., coordination distributions, structure–property scatter plots, phase stability / energy-above-hull comparisons).
+- Build interactive 3D crystal unit-cell and supercell visualisations (`plotly`) showing lattice vectors, unit-cell bounding boxes, and atomic sites coloured by species or coordination environment.
+- Implement side-by-side multi-material property and structural comparison utilities.
+- Export cleaned summary tables (`outputs/tables/`) to CSV and structures to CIF format.
+
+---
+
+## Phase 5: Streamlit Application Development *(Completed)*
+- Design and implement an interactive `streamlit` dashboard uniting data query/selection, crystallographic metrics, 3D Plotly structure viewer, and material comparison panels.
+- Add interactive controls for crystal family filtering, supercell expansion, nearest-neighbour cutoff inspection, and structure–property correlation plots.
+- Provide one-click CSV property table and CIF structure file downloads directly from the UI.
+
+---
+
+## Phase 6: Validation and Documentation *(Current Phase — Completed)*
+- Expand end-to-end automated `pytest` coverage across data parsers, periodic geometry kernels, export pipelines, and configuration handling.
+- Audit scientific assumptions, units, and edge cases across metallic, intermetallic, and ceramic systems.
+- Finalise comprehensive user guides, architecture notes, reproducibility checks, and developer documentation.

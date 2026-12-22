@@ -1,0 +1,79 @@
+{
+  "@module": "pymatgen.core.structure",
+  "@class": "Structure",
+  "charge": 0.0,
+  "lattice": {
+    "matrix": [
+      [
+        2.81075181,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        2.81075181,
+        -0.0
+      ],
+      [
+        0.0,
+        -0.0,
+        4.06642192
+      ]
+    ],
+    "pbc": [
+      true,
+      true,
+      true
+    ],
+    "a": 2.81075181,
+    "b": 2.81075181,
+    "c": 4.06642192,
+    "alpha": 90.0,
+    "beta": 90.0,
+    "gamma": 90.0,
+    "volume": 32.12605775377784
+  },
+  "properties": {},
+  "sites": [
+    {
+      "species": [
+        {
+          "element": "Ti",
+          "occu": 1.0
+        }
+      ],
+      "abc": [
+        0.5,
+        0.5,
+        0.5
+      ],
+      "properties": {},
+      "label": "Ti",
+      "xyz": [
+        1.405375905,
+        1.405375905,
+        2.03321096
+      ]
+    },
+    {
+      "species": [
+        {
+          "element": "Al",
+          "occu": 1.0
+        }
+      ],
+      "abc": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "properties": {},
+      "label": "Al",
+      "xyz": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    }
+  ]
+}

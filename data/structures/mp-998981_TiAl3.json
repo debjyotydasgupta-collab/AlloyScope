@@ -1,0 +1,119 @@
+{
+  "@module": "pymatgen.core.structure",
+  "@class": "Structure",
+  "charge": 0.0,
+  "lattice": {
+    "matrix": [
+      [
+        3.95567125,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        3.95567125,
+        0.0
+      ],
+      [
+        -0.0,
+        0.0,
+        3.95567125
+      ]
+    ],
+    "pbc": [
+      true,
+      true,
+      true
+    ],
+    "a": 3.95567125,
+    "b": 3.95567125,
+    "c": 3.95567125,
+    "alpha": 90.0,
+    "beta": 90.0,
+    "gamma": 90.0,
+    "volume": 61.89571334923711
+  },
+  "properties": {},
+  "sites": [
+    {
+      "species": [
+        {
+          "element": "Ti",
+          "occu": 1.0
+        }
+      ],
+      "abc": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "properties": {},
+      "label": "Ti",
+      "xyz": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "species": [
+        {
+          "element": "Al",
+          "occu": 1.0
+        }
+      ],
+      "abc": [
+        0.5,
+        0.5,
+        -0.0
+      ],
+      "properties": {},
+      "label": "Al",
+      "xyz": [
+        1.977835625,
+        1.977835625,
+        0.0
+      ]
+    },
+    {
+      "species": [
+        {
+          "element": "Al",
+          "occu": 1.0
+        }
+      ],
+      "abc": [
+        0.5,
+        0.0,
+        0.5
+      ],
+      "properties": {},
+      "label": "Al",
+      "xyz": [
+        1.977835625,
+        0.0,
+        1.977835625
+      ]
+    },
+    {
+      "species": [
+        {
+          "element": "Al",
+          "occu": 1.0
+        }
+      ],
+      "abc": [
+        0.0,
+        0.5,
+        0.5
+      ],
+      "properties": {},
+      "label": "Al",
+      "xyz": [
+        0.0,
+        1.977835625,
+        1.977835625
+      ]
+    }
+  ]
+}

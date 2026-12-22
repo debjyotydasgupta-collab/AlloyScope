@@ -1,0 +1,268 @@
+{
+  "query_name": "ternary_alloys",
+  "category": "Ternary Alloys",
+  "fetched_at_utc": "2026-12-22T16:38:52.504725+00:00",
+  "query_params": {
+    "name": "ternary_alloys",
+    "category": "Ternary Alloys",
+    "description": "Stainless-steel and titanium aerospace systems (Fe-Cr-Ni, Ti-Al-V).",
+    "chemsys": [
+      "Fe-Cr-Ni",
+      "Ti-Al-V"
+    ],
+    "formulas": null,
+    "elements": null,
+    "exclude_elements": null,
+    "num_elements": null,
+    "is_stable": null,
+    "energy_above_hull": [
+      0.0,
+      0.05
+    ],
+    "deprecated": false,
+    "chunk_size": 100,
+    "num_chunks": 1,
+    "fields": [
+      "material_id",
+      "formula_pretty",
+      "chemsys",
+      "elements",
+      "nelements",
+      "nsites",
+      "volume",
+      "density",
+      "density_atomic",
+      "symmetry",
+      "formation_energy_per_atom",
+      "energy_above_hull",
+      "is_stable",
+      "band_gap",
+      "is_gap_direct",
+      "is_metal",
+      "is_magnetic",
+      "total_magnetization",
+      "bulk_modulus",
+      "shear_modulus",
+      "theoretical",
+      "deprecated",
+      "structure"
+    ]
+  },
+  "record_count": 1,
+  "records": [
+    {
+      "density_atomic": 15.264660141507049,
+      "formula_pretty": "TiAl2V",
+      "structure": {
+        "@module": "pymatgen.core.structure",
+        "@class": "Structure",
+        "charge": 0.0,
+        "lattice": {
+          "matrix": [
+            [
+              2.756261,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              2.756261,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              8.037231
+            ]
+          ],
+          "pbc": [
+            true,
+            true,
+            true
+          ],
+          "a": 2.756261,
+          "b": 2.756261,
+          "c": 8.037231,
+          "alpha": 90.0,
+          "beta": 90.0,
+          "gamma": 90.0,
+          "volume": 61.058640566028195
+        },
+        "properties": {},
+        "sites": [
+          {
+            "species": [
+              {
+                "element": "Ti",
+                "occu": 1.0
+              }
+            ],
+            "abc": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "properties": {
+              "magmom": -0.004
+            },
+            "label": "Ti",
+            "xyz": [
+              0.0,
+              0.0,
+              0.0
+            ]
+          },
+          {
+            "species": [
+              {
+                "element": "Al",
+                "occu": 1.0
+              }
+            ],
+            "abc": [
+              0.5,
+              0.5,
+              0.260118
+            ],
+            "properties": {
+              "magmom": 0.0
+            },
+            "label": "Al",
+            "xyz": [
+              1.3781305,
+              1.3781305,
+              2.090628453258
+            ]
+          },
+          {
+            "species": [
+              {
+                "element": "Al",
+                "occu": 1.0
+              }
+            ],
+            "abc": [
+              0.5,
+              0.5,
+              0.739882
+            ],
+            "properties": {
+              "magmom": 0.0
+            },
+            "label": "Al",
+            "xyz": [
+              1.3781305,
+              1.3781305,
+              5.9466025467420005
+            ]
+          },
+          {
+            "species": [
+              {
+                "element": "V",
+                "occu": 1.0
+              }
+            ],
+            "abc": [
+              0.0,
+              0.0,
+              0.5
+            ],
+            "properties": {
+              "magmom": -0.002
+            },
+            "label": "V",
+            "xyz": [
+              0.0,
+              0.0,
+              4.0186155
+            ]
+          }
+        ]
+      },
+      "is_metal": true,
+      "elements": [
+        "Al",
+        "Ti",
+        "V"
+      ],
+      "shear_modulus": null,
+      "bulk_modulus": null,
+      "density": 4.154746489758438,
+      "total_magnetization": 0.0131663,
+      "nelements": 3,
+      "is_stable": false,
+      "is_magnetic": false,
+      "is_gap_direct": false,
+      "volume": 61.058640566028195,
+      "material_id": "mp-1217015",
+      "formation_energy_per_atom": -0.34388396791666764,
+      "theoretical": true,
+      "band_gap": 0.0,
+      "symmetry": {
+        "crystal_system": "Tetragonal",
+        "symbol": "P4/mmm",
+        "hall": "-P 4 2",
+        "number": 123,
+        "point_group": "4/mmm",
+        "symprec": 0.1,
+        "angle_tolerance": 5.0,
+        "version": "2.7.0"
+      },
+      "chemsys": "Al-Ti-V",
+      "deprecated": false,
+      "nsites": 4,
+      "energy_above_hull": 0.023320597916669072,
+      "fields_not_requested": [
+        "vbm",
+        "bandstructure",
+        "ordering",
+        "cbm",
+        "total_magnetization_normalized_vol",
+        "shape_factor",
+        "uncorrected_energy_per_atom",
+        "has_props",
+        "grain_boundaries",
+        "e_electronic",
+        "energy_per_atom",
+        "universal_anisotropy",
+        "deprecation_reasons",
+        "database_IDs",
+        "xas",
+        "dos_energy_up",
+        "num_unique_magnetic_sites",
+        "property_name",
+        "composition_reduced",
+        "weighted_surface_energy_EV_PER_ANG2",
+        "formula_anonymous",
+        "weighted_work_function",
+        "homogeneous_poisson",
+        "last_updated",
+        "n",
+        "e_total",
+        "e_ij_max",
+        "weighted_surface_energy",
+        "possible_species",
+        "builder_meta",
+        "total_magnetization_normalized_formula_units",
+        "origins",
+        "types_of_magnetic_species",
+        "num_magnetic_sites",
+        "prop_origins",
+        "equilibrium_reaction_energy_per_atom",
+        "phonon_IDs",
+        "dos_energy_down",
+        "efermi",
+        "decomposes_to",
+        "has_reconstructed",
+        "surface_anisotropy",
+        "task_ids",
+        "dos",
+        "composition",
+        "e_ionic",
+        "warnings"
+      ],
+      "unavailable_fields": []
+    }
+  ]
+}

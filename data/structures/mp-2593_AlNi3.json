@@ -1,0 +1,119 @@
+{
+  "@module": "pymatgen.core.structure",
+  "@class": "Structure",
+  "charge": 0.0,
+  "lattice": {
+    "matrix": [
+      [
+        3.5229346,
+        0.0,
+        -0.0
+      ],
+      [
+        0.0,
+        3.52311529,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        3.52311429
+      ]
+    ],
+    "pbc": [
+      true,
+      true,
+      true
+    ],
+    "a": 3.5229346,
+    "b": 3.52311529,
+    "c": 3.52311429,
+    "alpha": 90.0,
+    "beta": 90.0,
+    "gamma": 90.0,
+    "volume": 43.72785438535495
+  },
+  "properties": {},
+  "sites": [
+    {
+      "species": [
+        {
+          "element": "Al",
+          "occu": 1.0
+        }
+      ],
+      "abc": [
+        0.0,
+        -0.0,
+        -0.0
+      ],
+      "properties": {},
+      "label": "Al",
+      "xyz": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "species": [
+        {
+          "element": "Ni",
+          "occu": 1.0
+        }
+      ],
+      "abc": [
+        0.0,
+        0.5,
+        0.5
+      ],
+      "properties": {},
+      "label": "Ni",
+      "xyz": [
+        0.0,
+        1.761557645,
+        1.761557145
+      ]
+    },
+    {
+      "species": [
+        {
+          "element": "Ni",
+          "occu": 1.0
+        }
+      ],
+      "abc": [
+        0.5,
+        0.0,
+        0.5
+      ],
+      "properties": {},
+      "label": "Ni",
+      "xyz": [
+        1.7614673,
+        0.0,
+        1.761557145
+      ]
+    },
+    {
+      "species": [
+        {
+          "element": "Ni",
+          "occu": 1.0
+        }
+      ],
+      "abc": [
+        0.5,
+        0.5,
+        0.0
+      ],
+      "properties": {},
+      "label": "Ni",
+      "xyz": [
+        1.7614673,
+        1.761557645,
+        0.0
+      ]
+    }
+  ]
+}
