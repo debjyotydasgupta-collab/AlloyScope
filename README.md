@@ -2,6 +2,8 @@
 
 An interactive computational materials science and materials informatics platform for retrieving, analysing, and visualising crystallographic and physical properties of crystalline metals, alloys, intermetallic compounds, ceramics, carbides, and oxides.
 
+**Live Web App:** https://debjyotydasgupta-collab-alloyscope-app-jgyuwy.streamlit.app/
+
 ---
 
 ## Scientific Motivation
@@ -121,7 +123,9 @@ Over its full development lifecycle, AlloyScope will provide:
   ```
 
 ### Live Cloud Deployment (Streamlit Community Cloud)
-AlloyScope is configured for direct deployment on [Streamlit Community Cloud](https://share.streamlit.io/) from GitHub (`debjyotydasgupta-collab/AlloyScope`, branch `main`, main file `app.py`, Python `3.12`):
+**Live URL:** https://debjyotydasgupta-collab-alloyscope-app-jgyuwy.streamlit.app/
+
+AlloyScope is deployed on [Streamlit Community Cloud](https://share.streamlit.io/) from GitHub (`debjyotydasgupta-collab/AlloyScope`, branch `main`, main file `app.py`, Python `3.12`):
 - Cross-platform runtime dependencies live in `requirements.txt` (excluding OS-specific local packages).
 - Streamlit runtime/theme defaults live in `.streamlit/config.toml`.
 - Leave `MP_API_KEY` unset in Streamlit Cloud Secrets for public read-only hosting: all 5 interactive tabs operate directly on the committed 488-material DFT dataset (`data/processed/crystal_analysis_summary.csv` and `data/structures/`), with live API refreshes disabled safely.
