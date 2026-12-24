@@ -55,6 +55,7 @@ Over its full development lifecycle, AlloyScope will provide:
    ```powershell
    pip install -r requirements.txt
    ```
+   *(For local `pytest` checks and Jupyter notebooks, also install development tools with `pip install -r requirements-dev.txt`. The exact `.venv` freeze is preserved in `requirements-lock.txt`.)*
 
 4. **Configure `MP_API_KEY` for Phase 2 live queries:**
    Copy `.env.example` to `.env` and add your personal Materials Project API key from `https://next-gen.materialsproject.org/api`:
@@ -119,6 +120,12 @@ Over its full development lifecycle, AlloyScope will provide:
   .\.venv\Scripts\python.exe -m src.ml_models
   ```
 
+### Live Cloud Deployment (Streamlit Community Cloud)
+AlloyScope is configured for direct deployment on [Streamlit Community Cloud](https://share.streamlit.io/) from GitHub (`debjyotydasgupta-collab/AlloyScope`, branch `main`, main file `app.py`, Python `3.12`):
+- Cross-platform runtime dependencies live in `requirements.txt` (excluding OS-specific local packages).
+- Streamlit runtime/theme defaults live in `.streamlit/config.toml`.
+- Leave `MP_API_KEY` unset in Streamlit Cloud Secrets for public read-only hosting: all 5 interactive tabs operate directly on the committed 488-material DFT dataset (`data/processed/crystal_analysis_summary.csv` and `data/structures/`), with live API refreshes disabled safely.
+
 ### Validation & Notebooks
 - **Run all automated validation tests:**
   ```powershell
@@ -176,9 +183,13 @@ AlloyScope/
 │   ├── architecture_and_scientific_audit.md  # Units, architecture & audit
 │   ├── learning_notes.md           # Scientific & Python reference notes
 │   └── project_roadmap.md          # Seven-phase project plan
+├── .streamlit/
+│   └── config.toml                 # Streamlit headless, privacy & theme settings
 ├── .env.example                    # Template for MP_API_KEY (never commit .env)
 ├── .gitignore
-├── requirements.txt                # Tested pinned package versions
+├── requirements.txt                # Cross-platform runtime dependencies (cloud & local)
+├── requirements-dev.txt            # Local testing & Jupyter dependencies
+├── requirements-lock.txt           # Exact Windows .venv package freeze
 └── README.md
 ```
 

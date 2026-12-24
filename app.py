@@ -159,6 +159,11 @@ def _render_sidebar(full_df: pd.DataFrame) -> tuple[bool, pd.DataFrame]:
     with st.sidebar.expander("Materials Project Sync (Optional)", expanded=False):
         key_ready = get_mp_api_key(required=False) is not None
         st.write(f"`MP_API_KEY` Configured: **{key_ready}**")
+        if not key_ready:
+            st.caption(
+                "Public read-only mode: browsing the curated 488-material DFT "
+                "dataset (live Materials Project sync requires a configured `MP_API_KEY`)."
+            )
         presets = list(list_query_presets().keys())
         chosen_preset = st.selectbox("Query Preset", options=presets, index=0)
         if st.button("Refresh Selected Preset", disabled=not key_ready):
