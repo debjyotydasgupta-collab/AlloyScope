@@ -175,7 +175,9 @@ AlloyScope/
 │   ├── property_analysis.py        # Correlations, Pugh ratios, comparisons & exports
 │   ├── visualization.py            # Matplotlib figures & interactive 3D Plotly crystals
 │   ├── dashboard_helpers.py        # Filtering, neighbour cutoff, upload & sweep plots
+│   ├── diffraction_and_planes.py   # Simulated XRD & (h k l) plane geometry (Phase 9)
 │   ├── ml_models.py                # Compositional/structural ML pipelines (Phase 7)
+│   ├── phase_stability.py          # Convex hull phase diagrams (Phase 9)
 │   └── alloy_designer.py           # Custom alloy ML, GroupKFold & Vegard prototypes (Phase 8)
 ├── tests/
 │   ├── test_crystal_basics.py      # Phase 1 crystallography tests
@@ -185,7 +187,8 @@ AlloyScope/
 │   ├── test_streamlit_app.py       # Phase 5/8 helper & Streamlit AppTest suite
 │   ├── test_end_to_end.py          # Phase 6 full pipeline & consistency tests
 │   ├── test_ml_models.py           # Phase 7 ML featurization & CV tests
-│   └── test_alloy_designer.py      # Phase 8 composition ML, prototype & sweep tests
+│   ├── test_alloy_designer.py      # Phase 8 composition ML, prototype & sweep tests
+│   └── test_diffraction_and_phase_stability.py  # Phase 9 XRD, (hkl) & hull tests
 ├── outputs/
 │   ├── figures/                    # Exported Matplotlib PNGs & 3D Plotly HTMLs
 │   └── tables/                     # Exported summary & comparison CSVs
@@ -233,6 +236,11 @@ AlloyScope/
 - Implemented `src/alloy_designer.py` with 16 composition-only physical metallurgy descriptors (Hume-Rothery size mismatch $\delta$, Guo `VEC`, mixing entropy $\Delta S_{\text{mix}}/R$, electronegativity spread, composition-only packing density), `ExtraTreesRegressor` uncertainty estimates, 7-class `crystal_system` classification evaluated via unseen-chemistry `GroupKFold`, Vegard-scaled 3D prototype builder + `.cif` export, and binary/ternary composition sweeps.
 - Added Tab 6 (**Custom Alloy & Compound Designer**) and external `.cif`/`POSCAR`/`.json` upload in Tab 2 of `app.py`, plus deferred heavy ML training so initial page load stays fast on Streamlit Community Cloud.
 
+**Phase 9 — Diffraction, `(h k l)` Slip Planes & Thermodynamic Convex Hulls (Completed)**
+- Implemented simulated powder XRD (`Cu Kα`, `Mo Kα`, `Co Kα`, `Fe Kα`) with Gaussian peak broadening, Bragg `(h k l)` annotations, Phase 1 idealised proxy support, and experimental XRD `.csv` overlay (`src/diffraction_and_planes.py`).
+- Implemented exact reciprocal-space `(h k l)` crystal plane slicing (`go.Mesh3d` overlay inside Tab 2's 3D viewer) reporting interplanar spacing $d_{hkl}$ and planar atomic density.
+- Built local binary, ternary, and multicomponent thermodynamic convex hull analysis (`pymatgen.analysis.phase_diagram`) inside Tab 6 (`src/phase_stability.py`) showing $\Delta E_{\text{hull}}$ estimates and competing equilibrium decomposition phases.
+
 ---
 
 ## Future Development Roadmap
@@ -246,3 +254,4 @@ See [docs/project_roadmap.md](docs/project_roadmap.md) for full phase milestones
 - **Phase 6:** Validation and Documentation *(Completed)*
 - **Phase 7:** Expanded Dataset & Machine Learning Property Suite *(Completed)*
 - **Phase 8:** Custom Alloy & Compound Designer & GroupKFold Validation *(Completed)*
+- **Phase 9:** Powder XRD Simulation, `(h k l)` Planes & Convex Hull Stability *(Completed)*

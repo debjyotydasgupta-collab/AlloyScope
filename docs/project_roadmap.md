@@ -68,3 +68,10 @@ This roadmap outlines the structured, phase-by-phase development plan for **Allo
 - Acquire a deduplicated ground-state Materials Project catalog (`data/processed/ml_materials_catalog.csv` merging to `4,255` unique formulas across `2,723` chemical systems) and evaluate composition-only generalization honestly using `GroupKFold(groups=chemsys)`.
 - Implement physical-metallurgy descriptors (Hume-Rothery size mismatch $\delta$, Guo `VEC`, mixing entropy $\Delta S_{\text{mix}}/R$), multi-target property + uncertainty estimation ($K_{\text{VRH}}$, $G_{\text{VRH}}$, Pugh $K/G$, $\Delta E_f$, $E_g$), 7-class `crystal_system` prediction, nearest DFT analog search, binary/ternary sweeps, and Vegard-scaled 3D prototype structure synthesis (`src/alloy_designer.py`).
 - Upgrade `app.py` with Tab 6 (**Custom Alloy & Compound Designer**), external `.cif`/`POSCAR`/`.json` upload in Tab 2, `GroupKFold` reporting in Tab 5, and deferred ML training for fast cold boots on Streamlit Community Cloud.
+
+---
+
+## Phase 9: Powder XRD Simulation, `(h k l)` Slip Planes & Convex Hulls *(Completed)*
+- Implement `pymatgen` powder XRD simulation (`Cu Kα`, `Mo Kα`, `Co Kα`, `Fe Kα`) with Gaussian peak broadening, Bragg `(h k l)` reflection tables, and optional experimental XRD `.csv` overlay (`src/diffraction_and_planes.py`).
+- Add exact reciprocal-space `(h k l)` plane slicing inside `build_3d_crystal_figure` (`Mesh3d` plane overlay, $d_{hkl}$ spacing, and planar atomic packing density) integrated into Tab 2 of `app.py`.
+- Implement thermodynamic Convex Hull phase diagrams (`pymatgen.analysis.phase_diagram`) across the curated ground-state catalog (`src/phase_stability.py`), displaying catalog hull energy, estimated $\Delta E_{\text{hull}}$, and equilibrium decomposition phases inside Tab 6.

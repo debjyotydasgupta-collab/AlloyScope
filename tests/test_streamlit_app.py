@@ -160,3 +160,10 @@ def test_streamlit_apptest_loads_and_interacts() -> None:
     designer_btns[0].click().run()
     assert not at.exception
     assert any("Bulk Modulus K_VRH" == m.label for m in at.metric)
+    assert any("Estimated ΔE_hull" == m.label for m in at.metric)
+
+    # Toggle (h k l) plane overlay inside Tab 2
+    hkl_checks = [cb for cb in at.checkbox if cb.key == "tab2_show_hkl"]
+    assert len(hkl_checks) == 1
+    hkl_checks[0].check().run()
+    assert not at.exception

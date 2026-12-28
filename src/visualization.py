@@ -20,6 +20,7 @@ from pymatgen.core import Structure
 
 from src.config import FIGURES_DIR, STRUCTURES_DIR
 from src.crystal_analysis import analyze_crystal_structure, get_adaptive_neighbor_cutoff
+from src.diffraction_and_planes import compute_hkl_plane_geometry
 from src.property_analysis import load_analysis_dataset, load_structure_by_id
 
 # Consistent colour palette across all AlloyScope categories
@@ -320,6 +321,7 @@ def build_3d_crystal_figure(
     show_unit_cell: bool = True,
     show_lattice_vectors: bool = True,
     bond_rel_tol: float = 0.10,
+    hkl_plane: tuple[int, int, int] | None = None,
     html_output_path: Path | None = None,
 ) -> go.Figure:
     """Build an interactive 3D Plotly visualisation of a unit cell or supercell.
@@ -487,6 +489,48 @@ def build_3d_crystal_figure(
                 ),
             )
         )
+
+    # Optional crystallographic (h k l) plane sliced in the primary unit cell
+    if hkl_plane is not None:
+        plane_geom = compute_hkl_plane_geometry(structure, hkl=hkl_plane)
+        verts = plane_geom.vertices_cart
+        if len(verts) >= 3:
+            n_v = len(verts)
+            h_i, k_i, l_i = plane_geom.hkl
+            plane_label = f"Plane ({h_i} {k_i} {l_i}) | d={plane_geom.d_hkl_ang:.3f} A"
+            fig.add_trace(
+                go.Mesh3d(
+                    x=verts[:, 0],
+                    y=verts[:, 1],
+                    z=verts[:, 2],
+                    i=[0] * (n_v - 2),
+                    j=list(range(1, n_v - 1)),
+                    k=list(range(2, n_v)),
+                    name=plane_label,
+                    color="#14b8a6",
+                    opacity=0.32,
+                    showlegend=True,
+                    hovertext=(
+                        f"<b>{plane_label}</b><br>"
+                        f"Area: {plane_geom.polygon_area_ang2:.2f} A^2<br>"
+                        f"Planar density: {plane_geom.planar_density_per_ang2:.4f} atoms/A^2"
+                    ),
+                    hoverinfo="text",
+                )
+            )
+            ring = np.vstack([verts, verts[0:1]])
+            fig.add_trace(
+                go.Scatter3d(
+                    x=ring[:, 0],
+                    y=ring[:, 1],
+                    z=ring[:, 2],
+                    mode="lines",
+                    name=f"({h_i} {k_i} {l_i}) Border",
+                    line=dict(color="#0f766e", width=4),
+                    showlegend=False,
+                    hoverinfo="skip",
+                )
+            )
 
     cell_desc = "Unit Cell" if supercell == (1, 1, 1) else f"{supercell[0]}x{supercell[1]}x{supercell[2]} Supercell"
     fig_title = title or (

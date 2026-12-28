@@ -44,6 +44,12 @@ from src.dashboard_helpers import (
     structure_to_cif_string,
 )
 from src.data_acquisition import acquire_dataset
+from src.diffraction_and_planes import (
+    build_xrd_plotly,
+    compute_hkl_plane_geometry,
+    compute_simulated_xrd,
+    parse_experimental_xrd_csv,
+)
 from src.ml_models import (
     ML_TARGET_SPECS,
     MODEL_NAMES,
@@ -53,6 +59,10 @@ from src.ml_models import (
     train_and_evaluate_model,
 )
 from src.mp_client import MaterialsProjectError, get_query_preset, list_query_presets
+from src.phase_stability import (
+    analyze_convex_hull_stability,
+    build_phase_diagram_plotly,
+)
 from src.property_analysis import (
     compare_materials,
     compute_structure_property_correlations,
@@ -360,12 +370,25 @@ def _render_viewer_tab(filtered_df: pd.DataFrame, is_ideal_mode: bool) -> None:
         show_cell = st.checkbox("Show Unit-Cell Box", value=True)
         show_vectors = st.checkbox("Show Lattice Vectors (a1, a2, a3)", value=True)
 
+        st.markdown("**Crystallographic (h k l) Plane Overlay**")
+        show_hkl_plane = st.checkbox("Overlay (h k l) Plane", value=False, key="tab2_show_hkl")
+        active_hkl: tuple[int, int, int] | None = None
+        if show_hkl_plane:
+            hp1, hp2, hp3 = st.columns(3)
+            h_idx = int(hp1.number_input("h", min_value=-4, max_value=4, value=1, step=1, key="tab2_h"))
+            k_idx = int(hp2.number_input("k", min_value=-4, max_value=4, value=1, step=1, key="tab2_k"))
+            l_idx = int(hp3.number_input("l", min_value=-4, max_value=4, value=1, step=1, key="tab2_l"))
+            if (h_idx, k_idx, l_idx) == (0, 0, 0):
+                st.warning("Miller indices (h, k, l) cannot all be 0.")
+            else:
+                active_hkl = (h_idx, k_idx, l_idx)
+
         display_struct = base_structure.copy()
         if (nx, ny, nz) != (1, 1, 1):
             display_struct.make_supercell([nx, ny, nz])
 
         st.markdown("**Crystallographic Summary**")
-        st.write(
+        summary_md = (
             f"- **Space Group:** `{report.symmetry.spacegroup_symbol}` (#{report.symmetry.spacegroup_number})\n"
             f"- **Bravais Lattice:** {report.symmetry.bravais_lattice} (`{report.symmetry.pearson_symbol}`)\n"
             f"- **Unit-Cell Sites:** {report.geometric.num_sites} (conv: {report.symmetry.conventional_num_sites})\n"
@@ -374,6 +397,14 @@ def _render_viewer_tab(filtered_df: pd.DataFrame, is_ideal_mode: bool) -> None:
             f"- **Hard-Sphere APF:** `{f'{report.geometric.hard_sphere_apf:.4f}' if report.geometric.hard_sphere_apf is not None else 'N/A (multi-element)'}`\n"
             f"- **NumPy MIC == pymatgen:** `{report.pbc_distance_matrix_matches_pymatgen}`"
         )
+        if active_hkl is not None:
+            plane_info = compute_hkl_plane_geometry(base_structure, hkl=active_hkl)
+            summary_md += (
+                f"\n- **Plane ({active_hkl[0]} {active_hkl[1]} {active_hkl[2]}) d_hkl:** "
+                f"`{plane_info.d_hkl_ang:.4f} A` "
+                f"({plane_info.atoms_on_plane} atoms, `{plane_info.planar_density_per_ang2:.4f} atoms/A^2`)"
+            )
+        st.write(summary_md)
 
         cif_text = structure_to_cif_string(display_struct)
         st.download_button(
@@ -391,9 +422,55 @@ def _render_viewer_tab(filtered_df: pd.DataFrame, is_ideal_mode: bool) -> None:
             show_bonds=show_bonds,
             show_unit_cell=show_cell,
             show_lattice_vectors=show_vectors,
+            hkl_plane=active_hkl,
         )
         fig_3d.update_layout(height=560)
         st.plotly_chart(fig_3d, width="stretch")
+
+    st.divider()
+    with st.expander("Simulated Powder X-Ray Diffraction (XRD)", expanded=False):
+        xc1, xc2, xc3 = st.columns([1, 1.4, 1.2])
+        wavelength = xc1.selectbox(
+            "X-Ray Source",
+            options=["CuKa", "MoKa", "CoKa", "FeKa"],
+            index=0,
+            key="tab2_xrd_source",
+        )
+        t2_range = xc2.slider(
+            "2-Theta Range (deg)",
+            min_value=5,
+            max_value=120,
+            value=(10, 90),
+            step=5,
+            key="tab2_xrd_range",
+        )
+        exp_xrd_file = xc3.file_uploader(
+            "Overlay Experimental XRD CSV (2theta, intensity)",
+            type=["csv", "txt"],
+            key="tab2_exp_xrd_upload",
+        )
+        exp_xrd_df = None
+        if exp_xrd_file is not None:
+            try:
+                exp_xrd_df = parse_experimental_xrd_csv(exp_xrd_file.getvalue())
+            except Exception as exc:
+                st.warning(f"Could not parse experimental XRD CSV: {exc}")
+
+        xrd_res = compute_simulated_xrd(
+            base_structure,
+            two_theta_min=float(t2_range[0]),
+            two_theta_max=float(t2_range[1]),
+            wavelength=wavelength,
+        )
+        if xrd_res.used_dummy_proxy:
+            st.caption(
+                "Idealised `X0+` placeholder sites mapped to an `Fe` scattering proxy "
+                "to illustrate systematic SC / BCC / FCC Bragg absences."
+            )
+        xrd_fig = build_xrd_plotly(xrd_res, exp_df=exp_xrd_df)
+        st.plotly_chart(xrd_fig, width="stretch")
+        if not xrd_res.peaks_df.empty:
+            st.dataframe(xrd_res.peaks_df.head(20), width="stretch", hide_index=True)
 
     st.divider()
     st.markdown("**Nearest-Neighbour Cutoff Inspector (Periodic Boundary Conditions)**")
@@ -820,6 +897,40 @@ def _render_alloy_designer_tab() -> None:
             file_name=f"{pred.normalized_formula}_{pred.top_crystal_system}_prototype.cif",
             mime="chemical/x-cif",
         )
+
+    st.divider()
+    st.markdown("**Thermodynamic Convex Hull & Competing Equilibrium Phases (`PhaseDiagram`)**")
+    hull_report = analyze_convex_hull_stability(
+        pred.element_fractions,
+        predicted_ef_ev_atom=ef_est,
+        catalog_df=suite.catalog_df,
+    )
+    h1, h2, h3, h4 = st.columns(4)
+    h1.metric("ML Predicted ΔE_f", f"{hull_report.predicted_ef_ev_atom:+.3f} eV/at")
+    h2.metric("Catalog Hull Energy", f"{hull_report.hull_energy_ev_atom:+.3f} eV/at")
+    h3.metric("Estimated ΔE_hull", f"{hull_report.signed_e_above_hull_ev_atom:+.3f} eV/at")
+    h4.metric("Catalog Subspace Phases", f"{hull_report.n_catalog_entries} ({hull_report.n_stable_phases} on hull)")
+    st.write(hull_report.stability_note)
+
+    hd1, hd2 = st.columns([1.3, 1.0])
+    with hd1:
+        hull_fig = build_phase_diagram_plotly(hull_report)
+        st.plotly_chart(hull_fig, width="stretch")
+    with hd2:
+        st.markdown("**Equilibrium Competing Phases at Target Composition**")
+        st.dataframe(hull_report.decomposition_df, width="stretch", hide_index=True)
+
+    with st.expander("Simulated Prototype Powder XRD Pattern (Cu Kα)", expanded=False):
+        proto_xrd = compute_simulated_xrd(pred.candidate_structure, two_theta_min=15.0, two_theta_max=90.0)
+        st.plotly_chart(
+            build_xrd_plotly(
+                proto_xrd,
+                title=f"Estimated Prototype XRD (Cu Kα): {pred.normalized_formula}",
+            ),
+            width="stretch",
+        )
+        if not proto_xrd.peaks_df.empty:
+            st.dataframe(proto_xrd.peaks_df.head(15), width="stretch", hide_index=True)
 
     st.divider()
     st.markdown("**Most Chemically Similar Real Materials (Materials Project DFT Reference)**")
