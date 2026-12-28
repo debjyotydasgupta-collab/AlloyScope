@@ -56,8 +56,15 @@ This roadmap outlines the structured, phase-by-phase development plan for **Allo
 
 ---
 
-## Phase 7: Expanded Dataset & Machine Learning Property Suite *(Current Phase — Completed)*
+## Phase 7: Expanded Dataset & Machine Learning Property Suite *(Completed)*
 - Expand curated Materials Project acquisition to 488 unique structures across pure metals, binary/ternary alloys, intermetallics, carbides, nitrides, and oxides.
 - Guard against diverged upstream DFT elastic-tensor singularities (`<= 0` or `> 600 GPa`) during data cleaning.
 - Implement compositional (`pymatgen`) + Phase 3 crystallographic feature engineering and leakage-free `scikit-learn` pipelines (`src/ml_models.py`) predicting Bulk Modulus ($K_{\text{VRH}}$), Formation Energy ($\Delta E_f$), and DFT Band Gap ($E_g$).
 - Add an interactive **ML Property Predictor** tab in `app.py`, educational notebook `notebooks/05_ml_property_prediction.ipynb`, and automated tests (`tests/test_ml_models.py`).
+
+---
+
+## Phase 8: Custom Alloy & Compound Designer, GroupKFold Audit & Cloud UX *(Completed)*
+- Acquire a deduplicated ground-state Materials Project catalog (`data/processed/ml_materials_catalog.csv` merging to `4,255` unique formulas across `2,723` chemical systems) and evaluate composition-only generalization honestly using `GroupKFold(groups=chemsys)`.
+- Implement physical-metallurgy descriptors (Hume-Rothery size mismatch $\delta$, Guo `VEC`, mixing entropy $\Delta S_{\text{mix}}/R$), multi-target property + uncertainty estimation ($K_{\text{VRH}}$, $G_{\text{VRH}}$, Pugh $K/G$, $\Delta E_f$, $E_g$), 7-class `crystal_system` prediction, nearest DFT analog search, binary/ternary sweeps, and Vegard-scaled 3D prototype structure synthesis (`src/alloy_designer.py`).
+- Upgrade `app.py` with Tab 6 (**Custom Alloy & Compound Designer**), external `.cif`/`POSCAR`/`.json` upload in Tab 2, `GroupKFold` reporting in Tab 5, and deferred ML training for fast cold boots on Streamlit Community Cloud.

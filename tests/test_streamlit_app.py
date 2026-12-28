@@ -153,3 +153,10 @@ def test_streamlit_apptest_loads_and_interacts() -> None:
     at.sidebar.radio[0].set_value("Idealised Models (Phase 1, a = 4.0 A)").run()
     assert not at.exception
     assert at.metric[0].value == "3"
+
+    # Trigger Tab 6 Custom Alloy & Compound Designer prediction
+    designer_btns = [b for b in at.button if b.key == "run_alloy_designer_btn"]
+    assert len(designer_btns) == 1
+    designer_btns[0].click().run()
+    assert not at.exception
+    assert any("Bulk Modulus K_VRH" == m.label for m in at.metric)

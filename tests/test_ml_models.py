@@ -110,6 +110,7 @@ def test_train_evaluate_and_predict_from_structure(target_col: str) -> None:
     assert res.n_total >= 35
     assert np.isfinite(res.holdout_r2)
     assert np.isfinite(res.cv_mae_mean) and res.cv_mae_mean >= 0
+    assert res.group_cv_r2_mean is not None and np.isfinite(res.group_cv_r2_mean)
     assert set(res.predictions_df["split"]) == {"Train", "Test (Holdout)"}
     assert not res.feature_importances_df.empty
 

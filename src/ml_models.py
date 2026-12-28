@@ -37,7 +37,7 @@ from sklearn.impute import SimpleImputer
 from sklearn.inspection import permutation_importance
 from sklearn.linear_model import Ridge
 from sklearn.metrics import mean_absolute_error, r2_score, root_mean_squared_error
-from sklearn.model_selection import KFold, cross_validate, train_test_split
+from sklearn.model_selection import GroupKFold, KFold, cross_validate, train_test_split
 from sklearn.pipeline import Pipeline
 from sklearn.preprocessing import OneHotEncoder, StandardScaler
 
@@ -142,6 +142,8 @@ class MLTrainingResult:
     pipeline: Pipeline
     numeric_features: tuple[str, ...]
     categorical_features: tuple[str, ...]
+    group_cv_r2_mean: float | None = None
+    group_cv_mae_mean: float | None = None
 
 
 def _weighted_mean_and_std(
@@ -397,6 +399,37 @@ def train_and_evaluate_model(
         n_jobs=1,
     )
 
+    # GroupKFold by chemical system / formula exposes polymorph leakage cleanly
+    group_cv_r2: float | None = None
+    group_cv_mae: float | None = None
+    group_col = "chemsys" if "chemsys" in valid_df.columns else (
+        "formula" if "formula" in valid_df.columns else None
+    )
+    if group_col is not None:
+        groups = valid_df[group_col].astype(str)
+        n_group_splits = min(cv_folds, int(groups.nunique()))
+        if n_group_splits >= 2:
+            gkf = GroupKFold(n_splits=n_group_splits)
+            g_scores = cross_validate(
+                build_regression_pipeline(
+                    model_name=model_name,
+                    numeric_features=num_feats,
+                    categorical_features=cat_feats,
+                    random_state=random_state,
+                ),
+                X,
+                y,
+                groups=groups,
+                cv=gkf,
+                scoring={
+                    "r2": "r2",
+                    "neg_mae": "neg_mean_absolute_error",
+                },
+                n_jobs=1,
+            )
+            group_cv_r2 = float(np.mean(g_scores["test_r2"]))
+            group_cv_mae = float(-np.mean(g_scores["test_neg_mae"]))
+
     # Permutation importance on the held-out test set across input columns
     perm = permutation_importance(
         pipeline,
@@ -454,6 +487,8 @@ def train_and_evaluate_model(
         pipeline=pipeline,
         numeric_features=num_feats,
         categorical_features=cat_feats,
+        group_cv_r2_mean=group_cv_r2,
+        group_cv_mae_mean=group_cv_mae,
     )
 
 

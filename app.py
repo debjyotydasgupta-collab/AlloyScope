@@ -12,19 +12,35 @@ import pandas as pd
 import streamlit as st
 from pymatgen.core import Structure
 
+from src.alloy_designer import (
+    AlloyDesignSuite,
+    CustomAlloyPrediction,
+    predict_custom_alloy,
+    sweep_binary_composition,
+    sweep_ternary_composition,
+    train_alloy_design_suite,
+)
 from src.config import PROCESSED_DATA_DIR, STRUCTURES_DIR, get_mp_api_key
-from src.crystal_analysis import analyze_crystal_structure, batch_analyze_structures
+from src.crystal_analysis import (
+    CrystalAnalysisReport,
+    analyze_crystal_structure,
+    batch_analyze_structures,
+)
 from src.crystal_basics import build_ideal_cubic_structure
 from src.dashboard_helpers import (
     PLOTTABLE_NUMERIC_COLUMNS,
+    build_binary_sweep_plotly,
+    build_crystal_system_prob_plotly,
     build_feature_importance_plotly,
     build_ideal_models_dataframe,
     build_ml_parity_plotly,
     build_property_scatter_plotly,
+    build_ternary_sweep_plotly,
     compute_cutoff_neighbor_table,
     compute_pair_correlation_stats,
     dataframe_to_csv_bytes,
     filter_materials_dataframe,
+    parse_uploaded_structure_bytes,
     structure_to_cif_string,
 )
 from src.data_acquisition import acquire_dataset
@@ -91,6 +107,29 @@ def _cached_benchmark_target(n_rows_key: int, target_col: str) -> pd.DataFrame:
     full_df = _cached_load_analysis_df()
     bench_df, _ = benchmark_models_for_target(full_df, target_column=target_col)
     return bench_df
+
+
+@st.cache_data(show_spinner=False)
+def _cached_load_precomputed_benchmarks() -> pd.DataFrame:
+    bench_path = PROCESSED_DATA_DIR / "ml_benchmark_metrics.csv"
+    if not bench_path.exists():
+        return pd.DataFrame()
+    return pd.read_csv(bench_path)
+
+
+@st.cache_resource(show_spinner=False)
+def _cached_analyze_by_id(material_id: str, is_ideal_mode: bool) -> CrystalAnalysisReport:
+    struct = _cached_load_structure(material_id, is_ideal_mode=is_ideal_mode)
+    return analyze_crystal_structure(
+        struct,
+        identifier=material_id,
+        local_env_sites={0},
+    )
+
+
+@st.cache_resource(show_spinner=False)
+def _cached_train_alloy_suite() -> AlloyDesignSuite:
+    return train_alloy_design_suite(n_estimators=120, evaluate_cv=False)
 
 
 def _render_sidebar(full_df: pd.DataFrame) -> tuple[bool, pd.DataFrame]:
@@ -271,14 +310,37 @@ def _render_viewer_tab(filtered_df: pd.DataFrame, is_ideal_mode: bool) -> None:
             default_idx = idx
             break
 
-    chosen_label = st.selectbox("Select Structure", options=options, index=default_idx)
-    material_id = id_lookup[chosen_label]
-    base_structure = _cached_load_structure(material_id, is_ideal_mode=is_ideal_mode)
-    report = analyze_crystal_structure(
-        base_structure,
-        identifier=material_id,
-        local_env_sites={0},
-    )
+    uploaded_file = None
+    with st.expander("Upload External Crystal Structure (.cif, POSCAR, .json)", expanded=False):
+        uploaded_file = st.file_uploader(
+            "Analyze any custom crystal structure with AlloyScope's Phase 3 & 3D engine",
+            type=["cif", "json", "vasp", "poscar"],
+            key="tab2_cif_uploader",
+        )
+
+    if uploaded_file is not None:
+        try:
+            base_structure = parse_uploaded_structure_bytes(
+                uploaded_file.name, uploaded_file.getvalue()
+            )
+            material_id = uploaded_file.name.rsplit(".", 1)[0]
+            report = analyze_crystal_structure(
+                base_structure,
+                identifier=material_id,
+                local_env_sites={0},
+            )
+            st.success(
+                f"Loaded uploaded structure `{uploaded_file.name}` "
+                f"({base_structure.composition.reduced_formula}, {base_structure.num_sites} sites)."
+            )
+        except Exception as exc:
+            st.error(f"Could not parse uploaded file: {exc}")
+            return
+    else:
+        chosen_label = st.selectbox("Select Structure", options=options, index=default_idx)
+        material_id = id_lookup[chosen_label]
+        base_structure = _cached_load_structure(material_id, is_ideal_mode=is_ideal_mode)
+        report = _cached_analyze_by_id(material_id, is_ideal_mode=is_ideal_mode)
 
     ctrl_col, view_col = st.columns([1, 2.3])
     with ctrl_col:
@@ -485,6 +547,11 @@ def _render_ml_tab(
         "crystallographic features (d_NN, CN, ECoN, density, space group, crystal system)."
     )
 
+    precomp_df = _cached_load_precomputed_benchmarks()
+    if not precomp_df.empty:
+        with st.expander("Precomputed Full-Dataset ML Benchmark Summary (12 Runs)", expanded=False):
+            st.dataframe(precomp_df.round(4), width="stretch", hide_index=True)
+
     c1, c2 = st.columns(2)
     target_keys = list(ML_TARGET_SPECS.keys())
     chosen_target = c1.selectbox(
@@ -499,14 +566,29 @@ def _render_ml_tab(
         index=0,
     )
 
+    if st.button("Train Selected Model & Inspect Parity / Importances", key="run_tab5_ml_btn"):
+        st.session_state["tab5_ml_active"] = True
+
+    if not st.session_state.get("tab5_ml_active", False):
+        st.info(
+            "Click **Train Selected Model & Inspect Parity / Importances** above to fit "
+            "the live scikit-learn pipeline and plot holdout parity & permutation importances "
+            "(deferred until click so the initial page loads quickly)."
+        )
+        return
+
     with st.spinner(f"Training {chosen_model} for {ML_TARGET_SPECS[chosen_target].label}..."):
         result = _cached_train_ml_model(len(full_df), chosen_target, chosen_model)
 
-    m1, m2, m3, m4 = st.columns(4)
+    m1, m2, m3, m4, m5 = st.columns(5)
     m1.metric("Valid Materials", f"{result.n_total} ({result.n_train}/{result.n_test} split)")
     m2.metric("Holdout R²", f"{result.holdout_r2:.3f}")
     m3.metric(f"Holdout MAE ({result.unit})", f"{result.holdout_mae:.3f}")
     m4.metric("5-Fold CV R²", f"{result.cv_r2_mean:.3f} ± {result.cv_r2_std:.3f}")
+    m5.metric(
+        "GroupKFold (chemsys) R²",
+        f"{result.group_cv_r2_mean:.3f}" if result.group_cv_r2_mean is not None else "N/A",
+    )
 
     p1, p2 = st.columns(2)
     with p1:
@@ -561,12 +643,243 @@ def _render_ml_tab(
     )
 
 
+def _render_alloy_designer_tab() -> None:
+    """Tab 6: Custom Alloy & Compound Composer, Property + Crystal Structure ML."""
+    st.subheader("Custom Alloy & Compound Designer (ML + Metallurgy Studio)")
+    st.caption(
+        "Compose any hypothetical alloy or inorganic compound by selecting elements and ratios "
+        "or typing a formula. Predictions use composition-only ExtraTrees pipelines trained on "
+        "deduplicated Materials Project ground states (evaluated via unseen-chemistry GroupKFold), "
+        "combined with Hume-Rothery / VEC metallurgy rules and a Vegard-scaled 3D prototype generator."
+    )
+
+    presets: dict[str, dict[str, float]] = {
+        "304 Stainless Steel (Fe70Cr20Ni10)": {"Fe": 70.0, "Cr": 20.0, "Ni": 10.0},
+        "Ti-6Al-4V Aerospace Alloy (Ti86Al10V4)": {"Ti": 86.0, "Al": 10.0, "V": 4.0},
+        "Cantor HEA (Co20Cr20Fe20Mn20Ni20)": {"Co": 20.0, "Cr": 20.0, "Fe": 20.0, "Mn": 20.0, "Ni": 20.0},
+        "Ni3Al Superalloy Intermetallic (Ni75Al25)": {"Ni": 75.0, "Al": 25.0},
+        "TiC Refractory Carbide (Ti50C50)": {"Ti": 50.0, "C": 50.0},
+        "Al2O3 Corundum Oxide (Al40O60)": {"Al": 40.0, "O": 60.0},
+    }
+    element_pool = [
+        "Fe", "Cr", "Ni", "Co", "Mn", "Ti", "Al", "V", "Nb", "Mo", "W", "Ta",
+        "Zr", "Cu", "Mg", "Zn", "Sn", "Ag", "Au", "Li", "C", "N", "O", "Si", "B", "P", "S",
+    ]
+
+    ctrl1, ctrl2 = st.columns([1.2, 1.8])
+    with ctrl1:
+        input_mode = st.radio(
+            "Composition Input Mode",
+            options=["Element Picker (at.%)", "Chemical Formula"],
+            horizontal=True,
+            key="alloy_input_mode",
+        )
+    with ctrl2:
+        chosen_preset = st.selectbox(
+            "Load Example Alloy / Compound Preset",
+            options=["Custom"] + list(presets.keys()),
+            index=1,
+            key="alloy_preset_select",
+        )
+
+    composition_spec: dict[str, float] | str
+    if input_mode == "Chemical Formula":
+        default_formula = "CoCrFeMnNi" if chosen_preset == "Custom" else (
+            "".join(f"{el}{int(pct)}" if float(pct).is_integer() else f"{el}{pct}" for el, pct in presets[chosen_preset].items())
+        )
+        formula_text = st.text_input(
+            "Chemical Formula (supports decimals & parentheses, e.g. Fe0.6Cr0.2Ni0.2, TiC, Al2O3)",
+            value=default_formula,
+            key=f"alloy_formula_{chosen_preset}",
+        )
+        composition_spec = formula_text
+    else:
+        preset_map = presets.get(chosen_preset, {"Fe": 60.0, "Cr": 20.0, "Ni": 20.0})
+        default_elems = list(preset_map.keys())
+        selected_elems = st.multiselect(
+            "Select Elements (1 to 6)",
+            options=element_pool,
+            default=default_elems,
+            max_selections=6,
+            key=f"alloy_elem_{chosen_preset}",
+        )
+        if not selected_elems:
+            st.warning("Select at least one element above to compose an alloy or compound.")
+            return
+        amt_cols = st.columns(len(selected_elems))
+        raw_amounts: dict[str, float] = {}
+        for idx, sym in enumerate(selected_elems):
+            default_amt = float(preset_map.get(sym, round(100.0 / len(selected_elems), 2)))
+            raw_amounts[sym] = amt_cols[idx].number_input(
+                f"{sym} (at. weight)",
+                min_value=0.0,
+                max_value=1000.0,
+                value=default_amt,
+                step=1.0,
+                key=f"alloy_amt_{chosen_preset}_{sym}",
+            )
+        composition_spec = raw_amounts
+
+    if st.button("Predict Properties & Possible Crystal Structures", type="primary", key="run_alloy_designer_btn"):
+        st.session_state["tab6_designer_active"] = True
+
+    if not st.session_state.get("tab6_designer_active", False):
+        st.info(
+            "Configure elements above and click **Predict Properties & Possible Crystal Structures** "
+            "to train/load the composition-only ML ensemble (`~7s` on first click, cached thereafter)."
+        )
+        return
+
+    with st.spinner("Training / loading ground-state composition ML ensemble..."):
+        suite = _cached_train_alloy_suite()
+
+    try:
+        pred: CustomAlloyPrediction = predict_custom_alloy(composition_spec, suite=suite)
+    except Exception as exc:
+        st.error(f"Invalid composition input: {exc}")
+        return
+
+    st.success(
+        f"**Normalized Formula:** `{pred.normalized_formula}` | "
+        f"**Top Predicted Crystal System:** `{pred.top_crystal_system}` | "
+        f"**Electronic Character:** {pred.electronic_character} | "
+        f"**Mechanical Behaviour:** {pred.mechanical_character}"
+    )
+
+    k_est, k_std = pred.property_estimates.get("bulk_modulus_vrh_gpa", (float("nan"), 0.0))
+    g_est, g_std = pred.property_estimates.get("shear_modulus_vrh_gpa", (float("nan"), 0.0))
+    ef_est, ef_std = pred.property_estimates.get("formation_energy_ev_atom", (float("nan"), 0.0))
+    eg_est, eg_std = pred.property_estimates.get("band_gap_ev", (float("nan"), 0.0))
+
+    c1, c2, c3, c4, c5 = st.columns(5)
+    c1.metric("Bulk Modulus K_VRH", f"{k_est:.1f} ± {k_std:.1f} GPa")
+    c2.metric("Shear Modulus G_VRH", f"{g_est:.1f} ± {g_std:.1f} GPa")
+    c3.metric("Pugh Ratio (K / G)", f"{pred.pugh_k_over_g:.2f}" if pred.pugh_k_over_g is not None else "N/A")
+    c4.metric("Formation Energy ΔE_f", f"{ef_est:+.3f} ± {ef_std:.3f} eV/at")
+    c5.metric("Band Gap E_g", f"{eg_est:.2f} ± {eg_std:.2f} eV")
+
+    with st.expander("Model Honest Validation Metrics (Ground-State Unseen-Chemistry GroupKFold)", expanded=False):
+        cv_rows = [
+            {
+                "Target": m.target_label,
+                "Unique Formulas": m.n_formulas,
+                "Unique ChemSys": m.n_chemsys,
+                "Random 5-Fold R²": m.kfold_r2,
+                "GroupKFold (chemsys) R²": m.group_cv_r2,
+                "GroupKFold MAE": f"{m.group_cv_mae:.3f} {m.unit}" if m.group_cv_mae is not None else "N/A",
+            }
+            for m in suite.property_models.values()
+        ]
+        st.dataframe(pd.DataFrame(cv_rows).round(3), width="stretch", hide_index=True)
+        clf_info = suite.structure_classifier
+        if clf_info.group_cv_accuracy is not None:
+            st.caption(
+                f"Crystal System Classifier (7 classes across {clf_info.n_formulas} ground-state formulas): "
+                f"Stratified 5-Fold Accuracy = `{clf_info.stratified_accuracy:.3f}` | "
+                f"Unseen-Chemistry GroupKFold Accuracy = `{clf_info.group_cv_accuracy:.3f}`"
+            )
+
+    left_col, right_col = st.columns([1.05, 1.35])
+    with left_col:
+        st.markdown("**Physical Metallurgy & Hume-Rothery Rules**")
+        hr = pred.hume_rothery
+        st.write(hr.metallurgy_summary)
+        st.write(
+            f"- **Valence Electron Concentration (`VEC`):** `{hr.vec:.2f}`\n"
+            f"- **Atomic Size Mismatch (`δ`):** `{hr.delta_radius_pct:.2f}%` "
+            "(solid solution typically favoured for `δ < 6.6%`)\n"
+            f"- **Electronegativity Spread (`Δχ`):** `{hr.delta_electronegativity:.3f}`\n"
+            f"- **Mixing Entropy (`ΔS_mix / R`):** `{hr.mixing_entropy_r:.3f}`\n"
+            f"- **Vegard Phase Hint:** `{hr.suggested_metallic_lattice}`\n"
+            f"- **Solid-Solution Likelihood:** {hr.solid_solution_likelihood}"
+        )
+        prob_fig = build_crystal_system_prob_plotly(pred.crystal_system_probs)
+        st.plotly_chart(prob_fig, width="stretch")
+
+    with right_col:
+        st.markdown("**Estimated Candidate 3D Crystal Prototype**")
+        st.info(
+            f"**{pred.prototype_note}** — This 3D structure places your elements onto the "
+            "most likely lattice prototype scaled via Vegard atomic radii for geometry "
+            "inspection (not a DFT-relaxed minimum)."
+        )
+        proto_fig = build_3d_crystal_figure(
+            structure=pred.candidate_structure,
+            supercell=(1, 1, 1),
+            color_by="species",
+            show_bonds=True,
+            show_unit_cell=True,
+            show_lattice_vectors=True,
+            title=f"Estimated Prototype: {pred.normalized_formula} ({pred.top_crystal_system})",
+        )
+        proto_fig.update_layout(height=500)
+        st.plotly_chart(proto_fig, width="stretch")
+        st.download_button(
+            label=f"Download {pred.normalized_formula} Candidate Prototype (CIF)",
+            data=structure_to_cif_string(pred.candidate_structure).encode("utf-8"),
+            file_name=f"{pred.normalized_formula}_{pred.top_crystal_system}_prototype.cif",
+            mime="chemical/x-cif",
+        )
+
+    st.divider()
+    st.markdown("**Most Chemically Similar Real Materials (Materials Project DFT Reference)**")
+    st.dataframe(pred.similar_materials_df.round(4), width="stretch", hide_index=True)
+
+    with st.expander("Explore Binary / Ternary Composition Landscape (Sweeps)", expanded=False):
+        sweep_mode = st.radio(
+            "Sweep Type",
+            options=["Binary Curve (A–B)", "Ternary Heatmap (A–B–C)"],
+            horizontal=True,
+            key="alloy_sweep_mode",
+        )
+        sweep_props = {
+            "bulk_modulus_vrh_gpa": "Predicted Bulk Modulus K_VRH (GPa)",
+            "shear_modulus_vrh_gpa": "Predicted Shear Modulus G_VRH (GPa)",
+            "pugh_k_over_g_ratio": "Predicted Pugh Ductility Ratio (K / G)",
+            "formation_energy_ev_atom": "Predicted Formation Energy (eV/atom)",
+            "band_gap_ev": "Predicted Band Gap (eV)",
+            "vec": "Valence Electron Concentration (VEC)",
+        }
+        chosen_sweep_prop = st.selectbox(
+            "Property to Map",
+            options=list(sweep_props.keys()),
+            format_func=lambda k: sweep_props[k],
+            key="alloy_sweep_prop",
+        )
+        if sweep_mode.startswith("Binary"):
+            sc1, sc2 = st.columns(2)
+            sw_a = sc1.selectbox("Element A (0%)", options=element_pool, index=element_pool.index("Fe"), key="sw_bin_a")
+            sw_b = sc2.selectbox("Element B (100%)", options=element_pool, index=element_pool.index("Ni"), key="sw_bin_b")
+            if sw_a == sw_b:
+                st.warning("Pick two distinct elements.")
+            else:
+                bin_df = sweep_binary_composition(sw_a, sw_b, suite=suite, num_steps=21)
+                bin_fig = build_binary_sweep_plotly(
+                    bin_df, sw_a, sw_b, chosen_sweep_prop, sweep_props[chosen_sweep_prop]
+                )
+                st.plotly_chart(bin_fig, width="stretch")
+        else:
+            tc1, tc2, tc3 = st.columns(3)
+            tw_a = tc1.selectbox("Corner A", options=element_pool, index=element_pool.index("Fe"), key="sw_ter_a")
+            tw_b = tc2.selectbox("Corner B", options=element_pool, index=element_pool.index("Cr"), key="sw_ter_b")
+            tw_c = tc3.selectbox("Corner C", options=element_pool, index=element_pool.index("Ni"), key="sw_ter_c")
+            if len({tw_a, tw_b, tw_c}) < 3:
+                st.warning("Pick three distinct elements.")
+            else:
+                ter_df = sweep_ternary_composition(tw_a, tw_b, tw_c, suite=suite, step_pct=10)
+                ter_fig = build_ternary_sweep_plotly(
+                    ter_df, tw_a, tw_b, tw_c, chosen_sweep_prop, sweep_props[chosen_sweep_prop]
+                )
+                st.plotly_chart(ter_fig, width="stretch")
+
+
 def main() -> None:
     """Entry point for the AlloyScope Streamlit application."""
     st.title("AlloyScope — Computational Materials Explorer")
     st.caption(
         "Interactive crystallography, Materials Project DFT property analysis, "
-        "periodic nearest-neighbour inspection, 3D structure visualisation, and ML prediction."
+        "periodic nearest-neighbour inspection, 3D structure visualisation, ML prediction, "
+        "and custom alloy & compound design."
     )
 
     try:
@@ -585,13 +898,14 @@ def main() -> None:
         )
         return
 
-    tab_explore, tab_viewer, tab_corr, tab_compare, tab_ml = st.tabs(
+    tab_explore, tab_viewer, tab_corr, tab_compare, tab_ml, tab_designer = st.tabs(
         [
             "Dataset Explorer",
             "3D Viewer & Neighbours",
             "Structure–Property Analysis",
             "Material Comparison",
             "ML Property Predictor",
+            "Custom Alloy & Compound Designer",
         ]
     )
 
@@ -605,6 +919,8 @@ def main() -> None:
         _render_comparison_tab(filtered_df, is_ideal_mode=is_ideal_mode)
     with tab_ml:
         _render_ml_tab(full_df, filtered_df, is_ideal_mode=is_ideal_mode)
+    with tab_designer:
+        _render_alloy_designer_tab()
 
 
 if __name__ == "__main__":

@@ -364,3 +364,154 @@ def build_feature_importance_plotly(
         margin=dict(l=20, r=20, t=55, b=30),
     )
     return fig
+
+
+def parse_uploaded_structure_bytes(filename: str, raw_bytes: bytes) -> Structure:
+    """Parse an uploaded `.cif`, `.json` (pymatgen), or POSCAR/CONTCAR file."""
+    text = raw_bytes.decode("utf-8", errors="replace").strip()
+    if not text:
+        raise ValueError("Uploaded file is empty.")
+
+    lower_name = filename.strip().lower()
+    if lower_name.endswith(".cif"):
+        return Structure.from_str(text, fmt="cif")
+    if lower_name.endswith(".json"):
+        return Structure.from_str(text, fmt="json")
+    if lower_name.endswith((".vasp", ".poscar")) or "poscar" in lower_name or "contcar" in lower_name:
+        return Structure.from_str(text, fmt="poscar")
+
+    # Fallback auto-detection when extension is omitted or unusual
+    for fmt in ("cif", "poscar", "json"):
+        try:
+            return Structure.from_str(text, fmt=fmt)
+        except Exception:
+            continue
+    raise ValueError(
+        f"Could not parse '{filename}' as CIF, VASP POSCAR, or pymatgen JSON."
+    )
+
+
+def build_crystal_system_prob_plotly(probs_df: pd.DataFrame) -> go.Figure:
+    """Create a horizontal bar chart of predicted crystal-system probabilities."""
+    fig = go.Figure()
+    if probs_df.empty:
+        return fig
+
+    ordered = probs_df.iloc[::-1]
+    pcts = ordered["probability"].astype(float) * 100.0
+    fig.add_trace(
+        go.Bar(
+            x=pcts,
+            y=ordered["crystal_system"],
+            orientation="h",
+            text=[f"{p:.1f}%" for p in pcts],
+            textposition="auto",
+            marker=dict(color="#1f6feb", opacity=0.88),
+        )
+    )
+    fig.update_layout(
+        title="ML Crystal System Probability Distribution",
+        xaxis_title="Predicted Probability (%)",
+        yaxis_title="Crystal System",
+        xaxis=dict(range=[0, max(100.0, float(pcts.max()) + 10.0)]),
+        height=320,
+        margin=dict(l=20, r=20, t=48, b=30),
+    )
+    return fig
+
+
+def build_binary_sweep_plotly(
+    sweep_df: pd.DataFrame,
+    el_a: str,
+    el_b: str,
+    y_col: str,
+    y_label: str,
+) -> go.Figure:
+    """Plot predicted property trends across binary A_(1-x) B_x composition."""
+    fig = go.Figure()
+    if sweep_df.empty or y_col not in sweep_df.columns:
+        return fig
+
+    x_pct = sweep_df["fraction_b"].astype(float) * 100.0
+    hover = [
+        (
+            f"<b>{row['formula']}</b><br>"
+            f"{y_label}: {row[y_col]:.3g}<br>"
+            f"VEC: {row['vec']:.2f} | delta: {row['delta_radius_pct']:.2f}%<br>"
+            f"Hume-Rothery: {row['suggested_lattice']}"
+        )
+        for _, row in sweep_df.iterrows()
+    ]
+    fig.add_trace(
+        go.Scatter(
+            x=x_pct,
+            y=sweep_df[y_col],
+            mode="lines+markers",
+            text=hover,
+            hoverinfo="text",
+            line=dict(color="#1f6feb", width=2.8),
+            marker=dict(size=7, color="#0f172a"),
+        )
+    )
+    fig.update_layout(
+        title=f"Binary Sweep ({el_a}–{el_b}): {y_label}",
+        xaxis_title=f"Atomic % {el_b} (remainder {el_a})",
+        yaxis_title=y_label,
+        height=380,
+        margin=dict(l=20, r=20, t=50, b=35),
+    )
+    return fig
+
+
+def build_ternary_sweep_plotly(
+    sweep_df: pd.DataFrame,
+    el_a: str,
+    el_b: str,
+    el_c: str,
+    color_col: str,
+    color_label: str,
+) -> go.Figure:
+    """Plot an interactive Plotly ternary scatter map across an A-B-C alloy grid."""
+    fig = go.Figure()
+    if sweep_df.empty or color_col not in sweep_df.columns:
+        return fig
+
+    hover = [
+        (
+            f"<b>{el_a}{row[el_a]:.0f}-{el_b}{row[el_b]:.0f}-{el_c}{row[el_c]:.0f}</b><br>"
+            f"{color_label}: {row[color_col]:.3g}<br>"
+            f"VEC: {row['vec']:.2f} | delta: {row['delta_radius_pct']:.2f}%<br>"
+            f"{row['suggested_lattice']}"
+        )
+        for _, row in sweep_df.iterrows()
+    ]
+    fig.add_trace(
+        go.Scatterternary(
+            a=sweep_df[el_a],
+            b=sweep_df[el_b],
+            c=sweep_df[el_c],
+            mode="markers",
+            text=hover,
+            hoverinfo="text",
+            marker=dict(
+                size=11,
+                color=sweep_df[color_col],
+                colorscale="Viridis",
+                showscale=True,
+                colorbar=dict(title=color_label),
+                line=dict(color="#1e293b", width=0.5),
+            ),
+        )
+    )
+    fig.update_layout(
+        title=f"Ternary Composition Map ({el_a}–{el_b}–{el_c}): {color_label}",
+        ternary=dict(
+            sum=100,
+            aaxis=dict(title=f"{el_a} (%)"),
+            baxis=dict(title=f"{el_b} (%)"),
+            caxis=dict(title=f"{el_c} (%)"),
+        ),
+        height=480,
+        margin=dict(l=30, r=30, t=60, b=30),
+    )
+    return fig

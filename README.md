@@ -112,14 +112,18 @@ Over its full development lifecycle, AlloyScope will provide:
   .\.venv\Scripts\python.exe -m src.visualization --generate-all --material-id mp-631
   ```
 
-### Phase 5 & 7 — Interactive Streamlit Dashboard & ML Benchmarks
-- **Launch the AlloyScope web application (5 interactive tabs including ML Property Predictor):**
+### Phase 5, 7 & 8 — Interactive Streamlit Dashboard, ML Benchmarks & Custom Alloy Designer
+- **Launch the AlloyScope web application (6 interactive tabs including Custom Alloy & Compound Designer and external `.cif`/`POSCAR` upload):**
   ```powershell
   .\.venv\Scripts\python.exe -m streamlit run app.py
   ```
 - **Run the Phase 7 ML benchmark across all 4 models and 3 targets (`data/processed/ml_benchmark_metrics.csv`):**
   ```powershell
   .\.venv\Scripts\python.exe -m src.ml_models
+  ```
+- **Run the Phase 8 ground-state composition ML & `GroupKFold` validation suite (`data/processed/alloy_design_cv_metrics.csv`):**
+  ```powershell
+  .\.venv\Scripts\python.exe -m src.alloy_designer
   ```
 
 ### Live Cloud Deployment (Streamlit Community Cloud)
@@ -150,10 +154,10 @@ AlloyScope is deployed on [Streamlit Community Cloud](https://share.streamlit.io
 
 ```text
 AlloyScope/
-├── app.py                          # Interactive 5-tab Streamlit dashboard
+├── app.py                          # Interactive 6-tab Streamlit dashboard
 ├── data/
 │   ├── raw/                        # Raw API payloads & cache JSON (Phase 2)
-│   ├── processed/                  # Cleaned CSVs, analysis & ML metrics
+│   ├── processed/                  # Cleaned CSVs, analysis, ML & Phase 8 catalogs
 │   └── structures/                 # Exported CIF & JSON structures (Phase 2)
 ├── notebooks/
 │   ├── 01_crystallography_basics.ipynb
@@ -170,16 +174,18 @@ AlloyScope/
 │   ├── crystal_analysis.py         # Symmetry, PBC distance matrix, CN, ECoN & APF
 │   ├── property_analysis.py        # Correlations, Pugh ratios, comparisons & exports
 │   ├── visualization.py            # Matplotlib figures & interactive 3D Plotly crystals
-│   ├── dashboard_helpers.py        # Filtering, neighbour cutoff, ML plots & exports
-│   └── ml_models.py                # Compositional/structural ML pipelines (Phase 7)
+│   ├── dashboard_helpers.py        # Filtering, neighbour cutoff, upload & sweep plots
+│   ├── ml_models.py                # Compositional/structural ML pipelines (Phase 7)
+│   └── alloy_designer.py           # Custom alloy ML, GroupKFold & Vegard prototypes (Phase 8)
 ├── tests/
 │   ├── test_crystal_basics.py      # Phase 1 crystallography tests
 │   ├── test_data_acquisition.py    # Phase 2 mocked API & cleaning tests
 │   ├── test_crystal_analysis.py    # Phase 3 symmetry, MIC, CN & APF tests
 │   ├── test_visualisation_and_properties.py  # Phase 4 visuals & export tests
-│   ├── test_streamlit_app.py       # Phase 5 helper & Streamlit AppTest suite
+│   ├── test_streamlit_app.py       # Phase 5/8 helper & Streamlit AppTest suite
 │   ├── test_end_to_end.py          # Phase 6 full pipeline & consistency tests
-│   └── test_ml_models.py           # Phase 7 ML featurization & CV tests
+│   ├── test_ml_models.py           # Phase 7 ML featurization & CV tests
+│   └── test_alloy_designer.py      # Phase 8 composition ML, prototype & sweep tests
 ├── outputs/
 │   ├── figures/                    # Exported Matplotlib PNGs & 3D Plotly HTMLs
 │   └── tables/                     # Exported summary & comparison CSVs
@@ -222,6 +228,11 @@ AlloyScope/
 **Phase 7 — Expanded Dataset & Machine Learning Suite (Completed)**
 - Expanded curated dataset to 488 materials (7 categories) and implemented leakage-free `scikit-learn` pipelines (`src/ml_models.py`) combining compositional + crystallographic descriptors to predict Bulk Modulus ($K_{\text{VRH}}$), Formation Energy ($\Delta E_f$), and DFT Band Gap ($E_g$), integrated into Tab 5 of `app.py`, notebook `05_ml_property_prediction.ipynb`, and `tests/test_ml_models.py`.
 
+**Phase 8 — Custom Alloy & Compound Designer, GroupKFold Audit & Cloud Enhancements (Completed)**
+- Built a deduplicated `4,255`-formula (`2,723` chemical systems) ground-state ML catalog (`data/processed/ml_materials_catalog.csv`) preventing polymorph overload (e.g., removing the `145`-entry `SiO2` skew).
+- Implemented `src/alloy_designer.py` with 16 composition-only physical metallurgy descriptors (Hume-Rothery size mismatch $\delta$, Guo `VEC`, mixing entropy $\Delta S_{\text{mix}}/R$, electronegativity spread, composition-only packing density), `ExtraTreesRegressor` uncertainty estimates, 7-class `crystal_system` classification evaluated via unseen-chemistry `GroupKFold`, Vegard-scaled 3D prototype builder + `.cif` export, and binary/ternary composition sweeps.
+- Added Tab 6 (**Custom Alloy & Compound Designer**) and external `.cif`/`POSCAR`/`.json` upload in Tab 2 of `app.py`, plus deferred heavy ML training so initial page load stays fast on Streamlit Community Cloud.
+
 ---
 
 ## Future Development Roadmap
@@ -234,3 +245,4 @@ See [docs/project_roadmap.md](docs/project_roadmap.md) for full phase milestones
 - **Phase 5:** Streamlit Application Development *(Completed)*
 - **Phase 6:** Validation and Documentation *(Completed)*
 - **Phase 7:** Expanded Dataset & Machine Learning Property Suite *(Completed)*
+- **Phase 8:** Custom Alloy & Compound Designer & GroupKFold Validation *(Completed)*
